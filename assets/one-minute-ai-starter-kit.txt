@@ -1,0 +1,29 @@
+ONE MINUTE AI — THREE PROMPTS TO TRY
+By Amplify Labs AI
+
+1. Improve the question first
+
+Before answering, identify my real goal. Challenge one important assumption. Compare two or three approaches, including one I may have overlooked. Recommend the next step and explain what would change your recommendation.
+
+For consequential decisions, check important facts and sources rather than accepting the first plausible answer.
+Read more: https://amplifylabsai.com/blog/assess-mode-custom-instructions.html
+
+---
+
+2. Give AI a definition of excellent
+
+Define five criteria for an excellent result, with weights adding to 100. Identify non-negotiable requirements. Produce a first draft, review it against the criteria, revise the weakest areas, and explain what improved. Stop when further revision adds little.
+
+Use this for writing, presentations or plans. A model's self-score is not independent evidence; inspect the actual result.
+Read more: https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html
+
+---
+
+3. Turn repeated requests into a routine
+
+Help me design a weekly review of my upcoming commitments. Specify the authorized sources, timing, expected output, what counts as success, and when to notify me. Flag missing or stale data. Do not send messages or change records without permission.
+
+If your assistant supports scheduling and the necessary connections, test a real scheduled run. Otherwise reuse the prompt manually.
+Read more: https://amplifylabsai.com/blog/scheduled-ai-tasks.html
+
+Free weekly tips: https://amplifylabsai.com/newsletter.html
