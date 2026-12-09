@@ -1,5 +1,7 @@
 /* Native Michigan State of AI 2026 questionnaire.
- * Public live schema + confirmed submissions via the dedicated Apps Script bridge.
+ * Static-first: the questionnaire renders immediately from the versioned public snapshot
+ * (survey-schema.js, refreshed by scripts/sync-survey-schema.mjs). The Apps Script bridge connects in the
+ * background to verify the schema version and obtain a submission token; submissions are confirmed by the backend.
  * Answers remain in memory; never in URLs, browser storage or analytics. */
 (() => {
 'use strict';
@@ -12,22 +14,66 @@ $('survey-direct').href=fallbackUrl.toString();$('fallback-link').href=fallbackU
 const showFallback=()=>{$('native-loading').hidden=true;app.hidden=true;$('native-fallback').hidden=false;};
 if(location.protocol!=='https:'||!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(config.endpoint||'')||!window.crypto||!crypto.getRandomValues){showFallback();return;}
 const rand=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('');
-const channel=rand(), pending=new Map();let bridge=null,bridgeOrigin=null, schema=null,token=null,answers=Object.create(null),index=0,busy=false,uncertain=false,submitted=false,lockedPayload=null,ready=false,groups=[];
+const ATTEMPT_MS=90000, RETRY_DELAYS=[2000,5000,10000], TOKEN_SKEW_MS=60000, LEGACY_STARTUP_MS=80000;
+const snapshot=window.MSAI_SNAPSHOT, hasSnapshot=!!(snapshot&&typeof snapshot.version==='string'&&Array.isArray(snapshot.items)&&snapshot.items.length&&snapshot.gateId&&snapshot.teamPage&&snapshot.followupPage);
+const pending=new Map();let channel=null,bridge=null,bridgeOrigin=null,schema=null,token=null,answers=Object.create(null),index=0,busy=false,uncertain=false,submitted=false,lockedPayload=null,groups=[];
+let connected=false,attempts=0,attemptTimer=null,connectWaiters=[],connectFailed=false,legacyTimer=null;
 const trustedOrigin=o=>o==='https://script.google.com'||/^https:\/\/(?:[a-z0-9-]+\.)?googleusercontent\.com$/i.test(o);
 function descendant(w,target,depth=0){if(w===target)return true;if(depth>5)return false;try{for(let i=0;i<Math.min(w.length,10);i++){if(descendant(w.frames[i],target,depth+1))return true;}}catch(e){}return false;}
 function rpc(action,payload){return new Promise((resolve,reject)=>{if(!bridge)return reject(new Error('connection'));const id=rand(),timer=setTimeout(()=>{pending.delete(id);reject(new Error('timeout'));},action==='submit'?90000:75000);pending.set(id,{resolve,reject,timer});bridge.postMessage({kind:'msai-request',channel,rpc:id,action,payload},bridgeOrigin);});}
-const startupTimer=setTimeout(()=>{if(!schema)showFallback();},80000);
+const tokenExpiry=t=>{const n=Number(String(t).split('.')[1]);return Number.isFinite(n)?n:0;};
+const tokenFresh=()=>!!token&&tokenExpiry(token)-TOKEN_SKEW_MS>Date.now();
+function setConn(text){const c=$('native-conn');if(!c)return;c.textContent=text;c.hidden=!text;}
+function banner(text,error=false){const b=$('native-banner');if(!b)return;b.textContent=text;b.classList.toggle('is-error',error);b.hidden=!text;}
+function flushWaiters(ok){const w=connectWaiters;connectWaiters=[];w.forEach(f=>f(ok));}
+/* Resolves true when a verified schema+token session exists; false when the connection could not be established. */
+function whenConnected(){if(connected)return Promise.resolve(true);if(connectFailed)return Promise.resolve(false);return new Promise(r=>connectWaiters.push(r));}
+function connect(){
+  /* Each attempt gets a fresh channel and iframe; stale messages from earlier attempts are ignored. */
+  channel=rand();bridge=null;bridgeOrigin=null;attempts++;
+  const url=new URL(config.endpoint);url.searchParams.set('channel',channel);frame.src=url.toString();
+  clearTimeout(attemptTimer);attemptTimer=setTimeout(()=>retryConnect(),ATTEMPT_MS);
+}
+function retryConnect(){
+  if(connected)return;
+  const delay=RETRY_DELAYS[attempts-1];
+  if(delay===undefined){connectFailed=true;flushWaiters(false);setConn('');
+    if(!schema)showFallback();else{banner('We could not reach the secure submission service. Your answers are kept on this page. Reload to try again, or ',true);const l=el('a','','use the Google Form version');l.href=fallbackUrl.toString();$('native-banner').append(l,'.');}return;}
+  setConn('Reconnecting securely…');clearTimeout(attemptTimer);attemptTimer=setTimeout(connect,delay);
+}
 window.addEventListener('message',async e=>{
-  const d=e.data;if(!d||d.kind!=='msai-bridge'||d.channel!==channel||!trustedOrigin(e.origin)||!descendant(frame.contentWindow,e.source))return;
-  if(d.ready&&!ready){ready=true;bridge=e.source;bridgeOrigin=e.origin;
-    try{const result=await rpc('schema');if(!result.ok||!result.schema||!result.token)throw new Error('schema');
-      schema=result.schema;token=result.token;const sourceItem=schema.items.find(q=>q.id==='1407930597');if(sourceItem&&sourceItem.choices&&sourceItem.choices.includes(source))answers[sourceItem.id]=source;
-      buildGroups();if(!groups.length)throw new Error('empty');clearTimeout(startupTimer);$('native-loading').hidden=true;$('native-fallback').hidden=true;app.hidden=false;render(false);
-    }catch(err){clearTimeout(startupTimer);showFallback();}return;}
+  const d=e.data;if(!d||d.kind!=='msai-bridge'||d.channel!==channel||!channel||!trustedOrigin(e.origin)||!descendant(frame.contentWindow,e.source))return;
+  if(d.ready&&!bridge){bridge=e.source;bridgeOrigin=e.origin;
+    try{const result=await rpc('schema');if(!result||!result.ok||!result.schema||!result.token)throw new Error('schema');applyLive(result.schema,result.token);}
+    catch(err){bridge=null;clearTimeout(attemptTimer);retryConnect();}return;}
   if(e.source!==bridge||e.origin!==bridgeOrigin||!pending.has(d.rpc))return;
   const p=pending.get(d.rpc);clearTimeout(p.timer);pending.delete(d.rpc);p.resolve(d.result);
 });
-const bridgeUrl=new URL(config.endpoint);bridgeUrl.searchParams.set('channel',channel);frame.src=bridgeUrl.toString();
+const REVIEW_MESSAGE='The survey was just updated. We kept your answers to unchanged questions; please review each step, then submit again.';
+function prefillSource(){const q=schema.items.find(x=>x.id==='1407930597');if(q&&q.choices&&q.choices.includes(source)&&answers[q.id]===undefined)answers[q.id]=source;}
+const sameJson=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+/* Adopt the live schema. Answers survive only for questions that are byte-for-byte unchanged, so nothing is ever re-mapped. */
+function reconcile(live){
+  const old=new Map(schema.items.map(q=>[q.id,q])),next=new Map(live.items.map(q=>[q.id,q]));
+  const structural=schema.gateId!==live.gateId||schema.teamPage!==live.teamPage||schema.followupPage!==live.followupPage;
+  const hadAnswers=Object.keys(answers).length>0;let dropped=0;
+  for(const id of Object.keys(answers)){if(structural||!old.has(id)||!next.has(id)||!sameJson(old.get(id),next.get(id))){delete answers[id];dropped++;}}
+  schema=live;buildGroups();
+  if(!groups.length)throw new Error('empty');
+  if(!hadAnswers&&index===0&&Object.keys(answers).length===0){prefillSource();render(false);return;}
+  index=0;render(false);
+  banner(REVIEW_MESSAGE+(dropped?' '+dropped+(dropped===1?' answer to a changed question was':' answers to changed questions were')+' cleared.':''),true);
+}
+/* Called with each verified live schema + token. Returns 'same' when the visible questionnaire still matches the live version. */
+function applyLive(live,newToken){
+  clearTimeout(attemptTimer);
+  if(lockedPayload){connected=true;setConn('');flushWaiters(true);return 'same';}  // keep the original token/version for an unconfirmed submission
+  let outcome='same';
+  if(!schema){schema=live;prefillSource();buildGroups();if(!groups.length)throw new Error('empty');clearTimeout(legacyTimer);showApp();}
+  else if(live.version!==schema.version){reconcile(live);outcome='changed';}
+  token=newToken;connected=true;connectFailed=false;setConn('');flushWaiters(true);return outcome;
+}
+function showApp(){$('native-loading').hidden=true;$('native-fallback').hidden=true;app.hidden=false;render(false);}
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 function buildGroups(){
   const core=schema.items.filter(q=>q.section==='core'),team=schema.items.filter(q=>q.section===schema.teamPage&&q.type!=='section'),follow=schema.items.filter(q=>q.section===schema.followupPage&&q.type!=='section');
@@ -85,16 +131,37 @@ function render(scroll=true){
 }
 function validateVisible(){const group=getGroup();for(const q of group.items){if(q.id==='1928056931'&&answers[q.id]){const input=$('q-'+q.id);if(!input.checkValidity()){input.setAttribute('aria-invalid','true');message('Please enter a valid email address, or leave it blank.',true);input.focus();return false;}}}return true;}
 function setBusy(on){busy=on;$('native-back').disabled=on||uncertain;$('native-next').disabled=on;$('native-next').textContent=on?'Submitting securely…':uncertain?'Check submission status':'Submit response →';step.querySelectorAll('input,textarea,select,button').forEach(n=>{n.disabled=on||uncertain;});}
+async function freshSession(){const r=await rpc('schema');if(!r||!r.ok||!r.schema||!r.token)throw new Error('schema');return applyLive(r.schema,r.token)==='same';}
+const buildPayload=()=>({token,version:schema.version,answers:JSON.parse(JSON.stringify(answers)),honeypot:$('native-website').value});
 async function submit(){
   if(busy||submitted)return;
-  if(!lockedPayload){const copy=JSON.parse(JSON.stringify(answers));lockedPayload={token,version:schema.version,answers:copy,honeypot:$('native-website').value};}
-  setBusy(true);message('Sending your response securely…');
-  try{const result=await rpc('submit',lockedPayload);if(result?.ok===true&&result.receipt){submitted=true;app.hidden=true;$('native-done').hidden=false;$('native-confirmation').textContent=schema.confirmation||'Your response has been recorded.';answers=Object.create(null);lockedPayload=null;$('native-done').scrollIntoView({block:'start'});return;}
+  setBusy(true);let sent=false;
+  try{
+    if(!lockedPayload){
+      message(connected?'Sending your response securely…':'Connecting securely, then sending your response…');
+      if(!await whenConnected()){message('We could not reach the secure submission service. Your answers are still here. Try again in a moment, or use the Google Form version.',true);return;}
+      if(!tokenFresh()&&!await freshSession()){message(REVIEW_MESSAGE,true);return;}
+      lockedPayload=buildPayload();
+    }
+    message('Sending your response securely…');
+    sent=true;let result=await rpc('submit',lockedPayload);
+    if(result&&result.code==='session'){ // no ledger entry exists for this token, so a fresh token cannot duplicate a response
+      lockedPayload=null;sent=false;if(!await freshSession()){message(REVIEW_MESSAGE,true);return;}
+      lockedPayload=buildPayload();sent=true;result=await rpc('submit',lockedPayload);
+    }
+    if(result&&result.code==='changed'){lockedPayload=null;let same=false;try{same=await freshSession();}catch(e){}message(same?'The survey changed. Your answers are still here; reload the page to continue.':REVIEW_MESSAGE,true);return;}
+    if(result?.ok===true&&result.receipt){submitted=true;app.hidden=true;banner('');$('native-done').hidden=false;$('native-confirmation').textContent=schema.confirmation||'Your response has been recorded.';answers=Object.create(null);lockedPayload=null;$('native-done').scrollIntoView({block:'start'});return;}
     if(!result||['pending','transport','conflict'].includes(result.code)){uncertain=true;message(result?.message||'We could not confirm your response. Check the status without submitting a second response.',true);}
     else{uncertain=false;lockedPayload=null;message(result.message||'We could not save your response. Your answers are still here.',true);}
-  }catch(e){uncertain=true;message('We could not confirm whether the response was saved. Your answers are still here. Check submission status; please do not start another survey yet.',true);}
+  }catch(e){
+    if(sent){uncertain=true;message('We could not confirm whether the response was saved. Your answers are still here. Check submission status; please do not start another survey yet.',true);}
+    else{lockedPayload=null;message('We could not reach the secure submission service. Your answers are still here. Try again in a moment, or use the Google Form version.',true);}
+  }
   finally{if(!submitted)setBusy(false);}
 }
 $('native-back').addEventListener('click',()=>{if(!busy&&!uncertain&&index>0){index--;render();}});
 form.addEventListener('submit',e=>{e.preventDefault();if(busy)return;if(uncertain){submit();return;}if(!validateVisible())return;const gs=visibleGroups();if(index<gs.length-1){index++;render();}else submit();});
+if(hasSnapshot){schema=snapshot;prefillSource();buildGroups();showApp();setTimeout(()=>{if(!connected&&!connectFailed)setConn('Connecting securely in the background — you can keep answering.');},2500);}
+else legacyTimer=setTimeout(()=>{if(!schema)showFallback();},LEGACY_STARTUP_MS);
+connect();
 })();
