@@ -15,8 +15,8 @@ const rand=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toStri
 const channel=rand(), pending=new Map();let bridge=null,bridgeOrigin=null, schema=null,token=null,answers=Object.create(null),index=0,busy=false,uncertain=false,submitted=false,lockedPayload=null,ready=false,groups=[];
 const trustedOrigin=o=>o==='https://script.google.com'||/^https:\/\/(?:[a-z0-9-]+\.)?googleusercontent\.com$/i.test(o);
 function descendant(w,target,depth=0){if(w===target)return true;if(depth>5)return false;try{for(let i=0;i<Math.min(w.length,10);i++){if(descendant(w.frames[i],target,depth+1))return true;}}catch(e){}return false;}
-function rpc(action,payload){return new Promise((resolve,reject)=>{if(!bridge)return reject(new Error('connection'));const id=rand(),timer=setTimeout(()=>{pending.delete(id);reject(new Error('timeout'));},action==='submit'?45000:20000);pending.set(id,{resolve,reject,timer});bridge.postMessage({kind:'msai-request',channel,rpc:id,action,payload},bridgeOrigin);});}
-const startupTimer=setTimeout(()=>{if(!ready&&!schema)showFallback();},25000);
+function rpc(action,payload){return new Promise((resolve,reject)=>{if(!bridge)return reject(new Error('connection'));const id=rand(),timer=setTimeout(()=>{pending.delete(id);reject(new Error('timeout'));},action==='submit'?90000:75000);pending.set(id,{resolve,reject,timer});bridge.postMessage({kind:'msai-request',channel,rpc:id,action,payload},bridgeOrigin);});}
+const startupTimer=setTimeout(()=>{if(!schema)showFallback();},80000);
 window.addEventListener('message',async e=>{
   const d=e.data;if(!d||d.kind!=='msai-bridge'||d.channel!==channel||!trustedOrigin(e.origin)||!descendant(frame.contentWindow,e.source))return;
   if(d.ready&&!ready){ready=true;bridge=e.source;bridgeOrigin=e.origin;
