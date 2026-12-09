@@ -1,10 +1,11 @@
-/* Amplify Labs AI: consent-gated, production-only website measurement. */
+/* Amplify Labs AI: banner-free, production-only website measurement with regional consent defaults. */
 (function installAnalytics(win,doc){
   "use strict";
   const id="G-9QXDX2YK2J",key="amplify-analytics-consent-v1";
   if(!["amplifylabsai.com","www.amplifylabsai.com"].includes(win.location.hostname)||win.__amplifyAnalyticsInstalled)return;
   win.__amplifyAnalyticsInstalled=true;
   let active=false,choice=null;
+  const privacySignal=win.navigator?.globalPrivacyControl===true;
   try{choice=win.localStorage.getItem(key);}catch(_){}
   const disable="ga-disable-"+id;win[disable]=true;
   const url=new URL(win.location.href),cleanPage=url.origin+url.pathname;
@@ -19,9 +20,11 @@
   const denied={ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"};
   function event(name){if(active&&typeof win.gtag==="function")win.gtag("event",name,{send_to:id});}
   function start(){
-    if(active)return;active=true;win[disable]=false;win.dataLayer=win.dataLayer||[];
+    if(active||privacySignal||choice==="decline")return;active=true;win[disable]=false;win.dataLayer=win.dataLayer||[];
     win.gtag=function(){win.dataLayer.push(arguments);};
-    win.gtag("consent","default",{...denied,analytics_storage:"granted"});
+    win.gtag("consent","default",denied);
+    win.gtag("consent","default",{...denied,analytics_storage:"granted",region:["US"]});
+    if(choice==="allow")win.gtag("consent","update",{...denied,analytics_storage:"granted"});
     win.gtag("js",new Date());
     win.gtag("config",id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:cleanPage,page_referrer:referrer,...campaign});
     win.gtag("event","page_view",{send_to:id,page_location:cleanPage,page_referrer:referrer,page_title:doc.title});
@@ -31,7 +34,7 @@
   function stop(){
     const wasActive=active;active=false;win[disable]=true;
     if(wasActive&&typeof win.gtag==="function")win.gtag("consent","update",denied);
-    if(wasActive){
+    {
       for(const item of doc.cookie.split(";")){
         const name=item.split("=")[0].trim();
         if(name==="_ga"||name.startsWith("_ga_")){
@@ -39,7 +42,7 @@
           doc.cookie=name+"=; Max-Age=0; Path=/; Domain=amplifylabsai.com; SameSite=Lax";
         }
       }
-      win.location.reload();
+      if(wasActive)win.location.reload();
     }
   }
   function make(tag,cls,text){const el=doc.createElement(tag);if(cls)el.className=cls;if(text)el.textContent=text;return el;}
@@ -47,18 +50,19 @@
   style.textContent=".amplify-analytics-panel{position:fixed;bottom:16px;right:16px;width:min(420px,calc(100% - 32px));box-sizing:border-box;z-index:10000;padding:16px;border:1px solid #a5b8ad;border-radius:12px;background:#fff;color:#15332a;box-shadow:0 8px 28px #10251f26;font:14px/1.45 system-ui,sans-serif}.amplify-analytics-panel[hidden]{display:none!important}.amplify-analytics-panel p{margin:0 0 12px;color:#15332a}.amplify-analytics-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.amplify-analytics-actions button{font:600 14px/1.2 system-ui,sans-serif;padding:10px 12px;border:1px solid #245743;border-radius:7px;background:#fff;color:#15332a;cursor:pointer}.amplify-analytics-actions a{color:#245743;text-decoration:underline}.amplify-analytics-settings{font:inherit;background:transparent;color:inherit;border:0;text-decoration:underline;cursor:pointer;padding:8px 0;display:inline-block}.amplify-analytics-actions button:focus-visible,.amplify-analytics-settings:focus-visible,.amplify-analytics-actions a:focus-visible{outline:2px solid #187c59;outline-offset:3px}";
   doc.head.appendChild(style);
   const panel=make("section","amplify-analytics-panel");panel.id="amplify-analytics-preferences";panel.setAttribute("aria-label","Analytics preferences");
-  panel.appendChild(make("p","","May we use optional Google Analytics to understand which pages and resources are useful? You can change your choice at any time."));
+  panel.appendChild(make("p","","Choose whether to allow Google Analytics cookies or turn analytics off entirely. Without a choice, analytics cookies are enabled in the United States and disabled elsewhere; limited cookieless measurement may occur. You can change your choice at any time."));
   const actions=make("div","amplify-analytics-actions"),allow=make("button","","Allow analytics"),decline=make("button","","No thanks"),privacy=make("a","","Privacy information");
   allow.type=decline.type="button";privacy.href="/privacy.html";
+  if(privacySignal){allow.disabled=true;panel.appendChild(make("p","","Your browser privacy signal is active. Analytics is off."));}
   actions.appendChild(allow);actions.appendChild(decline);actions.appendChild(privacy);panel.appendChild(actions);doc.body.appendChild(panel);
   const settings=make("button","amplify-analytics-settings","Analytics preferences");settings.type="button";settings.setAttribute("aria-controls",panel.id);
   (doc.querySelector("footer .wrap")||doc.querySelector("footer")||doc.body).appendChild(settings);
   function show(on){panel.hidden=!on;settings.setAttribute("aria-expanded",String(on));}
-  show(choice!=="allow"&&choice!=="decline");
-  allow.addEventListener("click",()=>{save("allow");show(false);start();});
+  show(false);
+  allow.addEventListener("click",()=>{if(privacySignal)return;save("allow");show(false);if(active)win.gtag("consent","update",{...denied,analytics_storage:"granted"});else start();});
   decline.addEventListener("click",()=>{save("decline");show(false);stop();});
   settings.addEventListener("click",()=>{show(panel.hidden);if(!panel.hidden)allow.focus();});
-  if(choice==="allow")start();
+  if(privacySignal||choice==="decline")stop();else start();
   doc.addEventListener("click",(e)=>{
     if(!active)return;
     const a=e.target&&typeof e.target.closest==="function"?e.target.closest("a[href]"):null;if(!a)return;
