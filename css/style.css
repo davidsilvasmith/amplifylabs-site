@@ -1,16 +1,16 @@
 /* Amplify Labs AI - Professional Dark Theme */
 :root {
-  --primary-bg: #0a0a0a;
-  --secondary-bg: #1a1a1a;
-  --tertiary-bg: #2a2a2a;
-  --accent-blue: #00a8ff;
-  --accent-green: #00d2d3;
+  --primary-bg: #060a36;
+  --secondary-bg: #0b1250;
+  --tertiary-bg: #12206e;
+  --accent-blue: #5aa9f5;
+  --accent-green: #7fd6f5; /* legacy variable name: sky/cyan brand accent */
   --text-primary: #ffffff;
-  --text-secondary: #cccccc;
-  --text-muted: #888888;
-  --border-color: #333333;
+  --text-secondary: #d3dbee;
+  --text-muted: #a3aed0;
+  --border-color: #2a3480;
   --gradient: linear-gradient(135deg, var(--accent-blue), var(--accent-green));
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --shadow: 0 10px 30px rgba(0, 0, 20, 0.35);
   --transition: all 0.3s ease;
 }
 
@@ -21,7 +21,7 @@
 }
 
 body {
-  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background-color: var(--primary-bg);
   color: var(--text-primary);
   line-height: 1.6;
@@ -35,13 +35,15 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 1rem;
 }
 
+h1, h2, h3, h4, h5, h6, p, li { overflow-wrap: break-word; }
+
 h1 { font-size: 3.5rem; }
 h2 { font-size: 2.5rem; }
 h3 { font-size: 2rem; }
 h4 { font-size: 1.5rem; }
 
 @media (max-width: 768px) {
-  h1 { font-size: 2.5rem; }
+  h1 { font-size: 2.2rem; }
   h2 { font-size: 2rem; }
   h3 { font-size: 1.5rem; }
 }
@@ -77,7 +79,7 @@ header {
   position: fixed;
   top: 0;
   width: 100%;
-  background: rgba(10, 10, 10, 0.95);
+  background: rgba(6, 10, 54, 0.95);
   backdrop-filter: blur(20px);
   z-index: 1000;
   border-bottom: 1px solid var(--border-color);
@@ -91,12 +93,13 @@ nav {
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: 700;
-  background: var(--gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: auto;
+  height: 30px;
 }
 
 .nav-links {
@@ -158,7 +161,7 @@ nav {
   min-height: 100vh;
   display: flex;
   align-items: center;
-  background: radial-gradient(ellipse at center, rgba(0, 168, 255, 0.1) 0%, transparent 50%);
+  background: radial-gradient(ellipse at center, rgba(62, 166, 229, 0.12) 0%, transparent 50%);
   position: relative;
 }
 
@@ -407,7 +410,7 @@ nav {
 .form-group textarea:focus {
   outline: none;
   border-color: var(--accent-blue);
-  box-shadow: 0 0 0 3px rgba(0, 168, 255, 0.1);
+  box-shadow: 0 0 0 3px rgba(62, 166, 229, 0.12);
 }
 
 textarea {
