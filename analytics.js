@@ -72,10 +72,12 @@
     if(raw.startsWith("tel:")){event("contact_phone_intent");return;}
     let u;try{u=new URL(raw,win.location.href);}catch(_){return;}
     if(u.hostname==="prodigious-builder-5756.kit.com"){event("newsletter_signup_intent");return;}
+    if(u.hostname==="buy.stripe.com"||u.hostname==="checkout.stripe.com"){event("founding_checkout_intent");return;}
     if((u.hostname==="docs.google.com"&&u.pathname.startsWith("/forms/"))||u.hostname==="forms.gle"){event("survey_open_intent");return;}
     if(u.origin!==url.origin)return;
     if(u.pathname==="/newsletter.html"&&url.pathname!==u.pathname)event("newsletter_visit_intent");
     else if((u.pathname==="/services.html"||u.pathname==="/contact.html")&&url.pathname!==u.pathname)event("business_visit_intent");
     else if(["/state-of-ai/2026/","/state-of-ai/2026/index.html","/survey/","/survey/index.html"].includes(u.pathname))event("survey_open_intent");
+    else if(["/founding-customers/","/founding-customers/index.html"].includes(u.pathname)&&url.pathname!==u.pathname)event("founding_program_visit_intent");
   },true);
 })(window, document);

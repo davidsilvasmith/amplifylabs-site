@@ -1,0 +1,321 @@
+/* Founding Customer Program styles; inherits design tokens from ../lab.css */
+.fc-hero {
+  padding: clamp(38px, 6vw, 72px) 0 clamp(34px, 5vw, 56px);
+}
+.fc-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: clamp(24px, 5vw, 56px);
+  align-items: center;
+}
+.fc-hero h1 {
+  font-size: clamp(2.8rem, 6.2vw, 5.2rem);
+  line-height: 1.03;
+  margin-bottom: 16px;
+}
+.fc-hero h1 em {
+  color: var(--mint);
+  font-style: italic;
+}
+.fc-lead {
+  font-size: 1.15rem;
+  max-width: 640px;
+  margin-bottom: 22px;
+}
+.fc-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin-bottom: 22px;
+}
+.fc-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: .74rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  opacity: .92;
+}
+.fc-status-card {
+  border: 1px solid #4e7366;
+  background: var(--night);
+  border-radius: 9px;
+  padding: clamp(20px, 3.2vw, 30px);
+}
+.fc-status-card h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+  color: #fff;
+  margin-bottom: 10px;
+}
+.fc-status-card p {
+  font-size: .95rem;
+  margin-bottom: 14px;
+}
+.fc-status-card .fc-status-meta {
+  border-top: 1px solid #3f6154;
+  padding-top: 13px;
+  margin-top: 16px;
+  font-size: .84rem;
+}
+.fc-status-card .button {
+  width: 100%;
+  justify-content: space-between;
+}
+.fc-film-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+}
+.fc-film-player {
+  aspect-ratio: 16 / 9;
+  background: var(--deep);
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 32px #00000018;
+}
+.fc-film-player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+.fc-caption {
+  margin-top: 12px;
+  font-size: .9rem;
+  color: var(--muted);
+}
+.fc-callout {
+  margin-top: 22px;
+  padding: 20px 24px;
+  border-left: 4px solid var(--accent);
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-radius: 0 8px 8px 0;
+}
+.fc-callout > strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+.fc-tiers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+.fc-tier {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: clamp(22px, 3vw, 30px);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.fc-tier-price {
+  font-family: var(--serif);
+  font-size: clamp(2.1rem, 3.8vw, 3rem);
+  line-height: 1.05;
+  color: var(--ink);
+  margin: 4px 0 8px;
+}
+.fc-tier-support {
+  font-size: .85rem;
+  color: var(--accent);
+  font-weight: 650;
+  margin-bottom: 14px;
+}
+.fc-tier ul {
+  margin: 0 0 20px;
+  padding-left: 1.25rem;
+  color: var(--muted);
+  font-size: .93rem;
+  flex: 1;
+}
+.fc-tier li {
+  margin-bottom: 8px;
+}
+.fc-tier .button {
+  width: 100%;
+  justify-content: center;
+}
+.fc-terms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.fc-term-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 24px;
+}
+.fc-term-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+.fc-term-card p, .fc-term-card li {
+  color: var(--muted);
+  font-size: .94rem;
+}
+.fc-term-card ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+.fc-term-card li {
+  margin-bottom: 8px;
+}
+.fc-waitlist-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(24px, 5vw, 56px);
+  align-items: start;
+}
+.fc-form-shell {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: clamp(22px, 4vw, 36px);
+  min-width: 0;
+}
+.fc-field {
+  margin-bottom: 16px;
+}
+.fc-field label {
+  display: block;
+  font-weight: 700;
+  font-size: .92rem;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+.fc-field input,
+.fc-field select,
+.fc-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 13px;
+  border: 1px solid #7d9689;
+  border-radius: 5px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+.fc-field textarea {
+  min-height: 104px;
+  resize: vertical;
+}
+.fc-field input:focus-visible,
+.fc-field select:focus-visible,
+.fc-field textarea:focus-visible,
+.fc-consent input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.fc-field [aria-invalid="true"] {
+  border-color: #a83838;
+}
+.fc-consent {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  margin: 18px 0;
+  cursor: pointer;
+}
+.fc-consent input {
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  flex: none;
+  accent-color: var(--accent);
+}
+.fc-consent span {
+  font-size: .91rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.fc-honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.fc-bridge {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  border: 0;
+  pointer-events: none;
+}
+.fc-message {
+  padding: 14px 16px;
+  border-left: 4px solid var(--accent);
+  background: var(--paper);
+  color: var(--ink);
+  margin: 14px 0;
+  border-radius: 4px;
+  font-size: .93rem;
+}
+.fc-message.is-error {
+  border-color: #a83838;
+  background: #fff1ed;
+  color: #6b221e;
+}
+.fc-done {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--paper);
+}
+.fc-done h3 {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+.fc-privacy-note {
+  margin-top: 16px;
+  font-size: .84rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.fc-submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.fc-submit-row .button {
+  cursor: pointer;
+}
+@media (max-width: 950px) {
+  .fc-hero-grid,
+  .fc-tiers,
+  .fc-terms-grid,
+  .fc-waitlist-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .fc-submit-row .button,
+  .fc-hero .actions .button {
+    width: 100%;
+    justify-content: center;
+  }
+}
