@@ -11,11 +11,11 @@
 @media(max-width:800px){.hero{grid-template-columns:1fr;gap:16px;padding:26px 0 20px}.art{max-width:480px}.art svg{max-height:300px}.recovery{padding-top:18px}.best{margin-top:18px}.searchform{margin-top:17px}}@media(max-width:480px){.hero{gap:10px;padding-top:22px}h1{font-size:2.55rem}.art{max-width:330px}.art svg{max-height:195px}.art figcaption{font-size:.7rem}.lead{margin-top:9px}.best .result .title{font-size:1.06rem}.best .result{padding:13px 39px 13px 13px}.best h2{font-size:.95rem}.searchform{margin-top:14px}.actions{margin-top:11px}.demo-note{margin-top:8px}.recovery-head{gap:5px}.result{min-height:88px}}
 
 /* Cinematic vector explorer: the search never waits for the art. */
-.art .sweep{transform-origin:253px 282px;animation:explorer-scan 4.4s cubic-bezier(.42,0,.2,1) 1 both}.head-turn{transform-box:view-box;transform-origin:175px 204px;animation:explorer-head 4.4s cubic-bezier(.42,0,.2,1) 1 both}.gaze{transform-box:view-box;animation:explorer-gaze 4.4s ease-in-out 1 both}.art svg{overflow:visible}.art figcaption{margin-top:9px}
-@keyframes explorer-scan{0%{transform:rotate(-3deg)}32%{transform:rotate(34deg)}65%{transform:rotate(0deg)}100%{transform:rotate(16deg)}}
+.art .sweep{transform-origin:293px 285px;animation:explorer-scan 4.4s cubic-bezier(.42,0,.2,1) 1 both}.head-turn{transform-box:view-box;transform-origin:175px 204px;animation:explorer-head 4.4s cubic-bezier(.42,0,.2,1) 1 both}.gaze{transform-box:view-box;animation:explorer-gaze 4.4s ease-in-out 1 both}.art svg{overflow:visible}.art figcaption{margin-top:9px}
+@keyframes explorer-scan{0%{transform:rotate(-5deg)}32%{transform:rotate(38deg)}65%{transform:rotate(0deg)}100%{transform:rotate(29deg)}}
 @keyframes explorer-head{0%{transform:rotate(-2deg)}32%{transform:rotate(3deg)}65%{transform:rotate(-3deg)}100%{transform:rotate(1deg)}}
 @keyframes explorer-gaze{0%,65%{transform:translate(0,-2px)}32%{transform:translate(2px,3px)}100%{transform:translate(2px,0)}}
-@media(prefers-reduced-motion:reduce){.art .sweep{animation:none!important;transform:rotate(16deg)}.head-turn,.gaze{animation:none!important;transform:none}}
+@media(prefers-reduced-motion:reduce){.art .sweep{animation:none!important;transform:rotate(29deg)}.head-turn,.gaze{animation:none!important;transform:none}}
 @media(max-width:800px){.art svg{max-height:340px}.art{max-width:490px}}@media(max-width:480px){.art{max-width:360px}.art svg{max-height:240px}.art figcaption{margin-top:5px}}
 /* Separate search results; the original recommendation is never overwritten by typing. */
 .manual-search{margin:13px 0 18px}.manual-search h2{font-size:1rem;margin-bottom:8px;color:#dce9ff;font-weight:650}.manual-search .results{display:grid;grid-template-columns:1fr;gap:7px;max-height:320px;overflow:auto;padding:3px 4px 4px 3px;overscroll-behavior:contain}.manual-search .result{min-height:0;padding:10px 35px 10px 12px;background:#101c3c}.manual-search .result .category{margin-bottom:4px;font-size:9px}.manual-search .result .title{margin-bottom:4px;font-size:.98rem}.manual-search .result .path{font-size:10px}.manual-search .result .arrow{top:50%;bottom:auto;transform:translateY(-50%)}.manual-search .results:empty{display:none}
@@ -39,7 +39,7 @@
   <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8cdcff"/><stop offset=".45" stop-color="#e6f8ff"/><stop offset="1" stop-color="#3690bd" stop-opacity=".15"/></linearGradient>
   <linearGradient id="torch" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cde2f6"/><stop offset=".18" stop-color="#748ea9"/><stop offset=".42" stop-color="#263d57"/><stop offset=".8" stop-color="#111b2e"/><stop offset="1" stop-color="#526b84"/></linearGradient>
   <radialGradient id="joint"><stop stop-color="#1b2c44"/><stop offset=".5" stop-color="#101b2c"/><stop offset=".72" stop-color="#778da2"/><stop offset=".88" stop-color="#32475c"/><stop offset="1" stop-color="#adbfcd"/></radialGradient>
-  <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="64" y1="0" x2="470" y2="0"><stop stop-color="#e2fcff" stop-opacity=".65"/><stop offset=".15" stop-color="#a0eaff" stop-opacity=".24"/><stop offset=".65" stop-color="#62bcfc" stop-opacity=".08"/><stop offset="1" stop-color="#418ee8" stop-opacity=".01"/></linearGradient>
+  <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="147" y1="-31" x2="480" y2="-31"><stop stop-color="#e2fcff" stop-opacity=".65"/><stop offset=".15" stop-color="#a0eaff" stop-opacity=".24"/><stop offset=".65" stop-color="#62bcfc" stop-opacity=".08"/><stop offset="1" stop-color="#418ee8" stop-opacity=".01"/></linearGradient>
   <radialGradient id="light"><stop stop-color="#f6ffff"/><stop offset=".24" stop-color="#c1f7ff"/><stop offset=".56" stop-color="#5dcfff" stop-opacity=".42"/><stop offset="1" stop-color="#5dcfff" stop-opacity="0"/></radialGradient>
   <radialGradient id="ground"><stop stop-color="#010511" stop-opacity=".88"/><stop offset="1" stop-color="#010511" stop-opacity="0"/></radialGradient>
   <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30466e" stop-opacity=".8"/><stop offset="1" stop-color="#0a1831" stop-opacity=".92"/></linearGradient>
@@ -53,30 +53,57 @@
     <g transform="translate(504 311)"><rect width="124" height="65" rx="11" fill="url(#tile)"/><path d="M1 17H123" opacity=".55"/><path d="M13 29h21v16H13zm0 0 10.5 8L34 29"/><text x="44" y="41" fill="currentColor" stroke="none" font-size="12" font-family="system-ui,sans-serif">Contact</text></g>
     <circle cx="376" cy="162" r="3" fill="currentColor"/><circle cx="490" cy="235" r="3" fill="currentColor"/><circle cx="576" cy="162" r="3" fill="currentColor"/><circle cx="575" cy="347" r="3" fill="currentColor"/>
   </g>
-  <mask id="scan-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="444"><g class="sweep"><g transform="translate(301 247) rotate(-24)"><path d="M64 -14L470 -142V142L64 14Z" fill="white"/></g></g></mask>
+  <mask id="scan-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="444"><g class="sweep"><g transform="translate(293 285) rotate(-32) scale(.84)"><path d="M147 -46L480 -154V92L147 -16Z" fill="white"/></g></g></mask>
 </defs>
 <g clip-path="url(#scene-crop)">
   <rect width="640" height="444" fill="url(#scene)"/>
   <g fill="none" stroke="#6a9ed4" opacity=".13" stroke-width="1"><circle cx="177" cy="173" r="144"/><circle cx="177" cy="173" r="169" stroke-dasharray="2 9"/><path d="M9 365H631M18 379H628M36 396H608M67 419H575M122 443H517M180 365L77 444M231 365L173 444M283 365L269 444M335 365L365 444M388 365L460 444M440 365L555 444"/></g>
   <g fill="#95c7f8" opacity=".32"><circle cx="50" cy="75" r="1.4"/><circle cx="316" cy="63" r="1"/><circle cx="392" cy="127" r="1.5"/><circle cx="608" cy="76" r="1.2"/><circle cx="601" cy="288" r="1.3"/><circle cx="392" cy="327" r="1.2"/></g>
   <g color="#627fa9" opacity=".72"><use href="#page-grid"/></g>
-  <g class="sweep"><g id="beam-axis" transform="translate(301 247) rotate(-24)"><path d="M64 -14L470 -142V142L64 14Z" fill="url(#beam)"/><path d="M64 -14L470 -142M64 14L470 142" stroke="#b6edff" stroke-opacity=".13" fill="none"/></g></g>
+  <g class="sweep"><g id="beam-axis" transform="translate(293 285) rotate(-32) scale(.84)"><path d="M147 -46L480 -154V92L147 -16Z" fill="url(#beam)"/><path d="M147 -46L480 -154M147 -16L480 92" stroke="#b6edff" stroke-opacity=".13" fill="none"/></g></g>
   <g mask="url(#scan-mask)" color="#d4f5ff"><use href="#page-grid"/></g>
   <ellipse cx="182" cy="407" rx="189" ry="38" fill="url(#ground)"/>
-  <!-- Far shoulder and arm. The silhouette leans into the search. -->
-  <path d="M97 212Q75 205 57 229Q44 247 50 273L61 321Q64 338 81 339L99 325L96 282L114 245Z" fill="url(#armor)" stroke="#4c6a88" stroke-width="1.3"/>
-  <path d="M57 274L79 278L91 316L78 332L65 326Z" fill="url(#chassis)" stroke="#425d78"/><path d="M64 289L75 315" stroke="#96b6cc" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
-  <!-- Waist, torso and layered chest panels. -->
-  <path d="M111 335Q159 314 215 329L227 382L211 406Q169 418 116 397L105 379Z" fill="url(#chassis)" stroke="#4c6881" stroke-width="1.3"/>
-  <path d="M121 365Q167 381 217 359L222 381Q178 407 117 385Z" fill="url(#armor)" stroke="#5c758d"/>
-  <path d="M108 202Q145 186 180 193L216 202Q247 212 255 244L243 318Q231 347 209 359Q161 381 111 352L86 328L78 253Q80 219 108 202Z" fill="url(#helmet)" stroke="#a0b7ca" stroke-width="1.5"/>
-  <path d="M106 212Q139 202 164 205L214 218Q228 230 234 252L224 310Q217 330 194 342Q156 353 119 331L104 314L95 249Q95 229 106 212Z" fill="url(#chassis)" stroke="#324c64" stroke-width="1.4"/>
-  <path d="M112 220L160 230L209 219Q224 227 228 247L215 284Q191 310 164 311Q135 301 110 276L102 248Q101 231 112 220Z" fill="url(#porcelain)" stroke="#c0d3e0" stroke-opacity=".78"/>
-  <path d="M112 220L160 230L209 219M108 249L124 263M213 239L219 248M164 311L164 336" fill="none" stroke="#e9f7ff" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M113 286Q137 311 164 316Q193 310 217 287L211 310Q191 335 165 338Q140 331 120 311Z" fill="#18283d" stroke="#4b657c"/>
-  <path d="M130 319L137 325M142 325L149 329M186 329L194 325M198 322L205 316" stroke="#7796af" stroke-opacity=".65" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M159 258l9-15 10 22h-6l-4-10-5 10-10 3z" fill="#0c3157" opacity=".92"/>
-  <path d="M160 276h15" stroke="#81def8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Frontal torso and lateral shoulder yoke. Both shoulder pivots are outside the chest shell. -->
+  <path d="M64 216Q101 204 130 208L199 208Q231 205 267 216L271 241Q230 253 202 245H127Q97 253 60 241Z" fill="url(#chassis)" stroke="#536d87" stroke-width="1.6"/>
+  <path d="M69 220L112 214M219 214L258 220" fill="none" stroke="#9bb9ce" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+  <!-- Robot's right arm (viewer left), relaxed at its side; separate shoulder, upper arm, elbow and wrist. -->
+  <g id="right-arm" aria-hidden="true">
+    <path d="M49 234L73 237L72 284Q70 296 57 297Q44 295 43 281Z" fill="url(#chassis)" stroke="#68849e" stroke-width="1.3"/>
+    <path d="M52 244L66 246L64 280Q63 287 55 287L50 279Z" fill="url(#porcelain)" stroke="#a5bacb"/>
+    <path d="M56 250L54 274" stroke="#e0eff8" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="57" cy="291" r="13" fill="url(#joint)" stroke="#839fb7" stroke-width="1.1"/>
+    <path d="M47 293Q56 286 67 291L77 329Q79 339 69 342L59 340L44 307Z" fill="url(#armor)" stroke="#809ab0" stroke-width="1.25"/>
+    <path d="M51 300L62 297L71 327L64 333L54 316Z" fill="url(#porcelain)" stroke="#97afc2"/>
+    <circle cx="57" cy="291" r="7" fill="#172b42" stroke="#87a8c1"/><circle cx="57" cy="291" r="2.3" fill="#75d4f1"/>
+    <g transform="translate(69 343) rotate(-16)"><rect x="-9" y="-6" width="18" height="12" rx="4" fill="url(#joint)"/><path d="M-10 3Q-10 -1-3 -2L7 0Q12 4 11 13L8 23Q4 27 0 22L-3 17Q-8 23-12 17L-13 9Z" fill="url(#armor)" stroke="#a5bbcc"/><path d="M-8 7L-7 15M-3 6L-2 17M2 6L3 17M7 6L8 14" stroke="#263e55" stroke-linecap="round" stroke-width="1.2"/></g>
+    <circle cx="64" cy="228" r="25" fill="url(#chassis)" stroke="#65829b" stroke-width="1.5"/>
+    <path d="M40 232Q39 211 54 205Q71 199 82 212L88 228L82 241Q64 235 47 244Z" fill="url(#helmet)" stroke="#a6bfd0" stroke-width="1.35"/>
+    <path d="M45 225Q49 208 62 207Q75 208 81 217" fill="none" stroke="#ecf8ff" opacity=".6" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <!-- Robot's left arm (viewer right). Its shoulder joint sits on the lateral yoke,
+       not on the front chest panel. Upper arm and elbow remain fixed; the forearm scans. -->
+  <g id="left-upper-arm" aria-hidden="true">
+    <path d="M253 233Q264 225 277 230L303 272Q310 286 300 297Q289 305 276 293L250 250Z" fill="url(#chassis)" stroke="#8da6bb" stroke-width="1.4"/>
+    <path d="M259 238L271 235L296 273Q301 280 294 286L285 288L262 254Z" fill="url(#porcelain)" stroke="#a5bdce" stroke-width="1.1"/>
+    <path d="M265 244L287 276" stroke="#e5f5ff" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M275 243L296 275" stroke="#405b73" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="293" cy="285" r="17" fill="url(#joint)" stroke="#9eb6c9" stroke-width="1.3"/>
+    <circle cx="265" cy="228" r="25" fill="url(#chassis)" stroke="#65829b" stroke-width="1.5"/>
+    <path d="M241 229Q242 211 255 205Q273 199 284 213L290 228L286 241Q269 233 249 242Z" fill="url(#helmet)" stroke="#b1c8d9" stroke-width="1.4"/>
+    <path d="M247 225Q250 210 263 207Q276 207 283 218" fill="none" stroke="#edf8ff" stroke-width="1.5" opacity=".72" stroke-linecap="round"/>
+    <path d="M249 242Q267 234 286 241" fill="none" stroke="#415e77" stroke-width="2"/>
+  </g>
+  <!-- Front-facing, bilaterally symmetric chest; the torso overlays the inner yoke only. -->
+  <path d="M116 337Q164 319 212 337L224 382L208 406Q164 418 120 406L105 382Z" fill="url(#chassis)" stroke="#4c6881" stroke-width="1.3"/>
+  <path d="M120 365Q164 381 208 365L215 384Q164 405 113 384Z" fill="url(#armor)" stroke="#5c758d"/>
+  <path id="torso-shell" d="M112 205Q136 194 164 198Q192 194 216 205Q237 219 241 247L234 315Q226 344 202 356Q164 375 126 356Q102 344 94 315L87 247Q91 219 112 205Z" fill="url(#helmet)" stroke="#a0b7ca" stroke-width="1.5"/>
+  <path d="M112 215Q137 204 164 212Q191 204 216 215Q229 228 232 248L222 310Q215 330 194 341Q164 357 134 341Q113 330 106 310L96 248Q99 228 112 215Z" fill="url(#chassis)" stroke="#324c64" stroke-width="1.4"/>
+  <path d="M112 224L164 235L216 224Q224 234 224 248L214 280Q194 305 164 313Q134 305 114 280L104 248Q104 234 112 224Z" fill="url(#porcelain)" stroke="#c0d3e0" stroke-opacity=".78"/>
+  <path d="M112 224L164 235L216 224M110 250L126 263M202 263L218 250M164 313V336" fill="none" stroke="#e9f7ff" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M115 288Q136 312 164 318Q192 312 213 288L207 311Q190 335 164 340Q138 335 121 311Z" fill="#18283d" stroke="#4b657c"/>
+  <path d="M131 319L138 325M143 325L150 329M178 329L185 325M190 325L197 319" stroke="#7796af" stroke-opacity=".65" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M155 260l9-16 10 22h-6l-4-10-5 10-10 3z" fill="#0c3157" opacity=".92"/>
+  <path d="M156 277h16" stroke="#81def8" stroke-width="2" stroke-linecap="round"/>
   <!-- Neck gimbal, inset beneath the head. -->
   <path d="M142 174L192 179L201 211Q176 231 143 207Z" fill="url(#chassis)" stroke="#69849c"/>
   <path d="M148 191L190 197M147 198L194 204M148 205L190 211" stroke="#829bb0" stroke-width="2" stroke-opacity=".65"/>
@@ -99,32 +126,48 @@
     <path d="M103 117L108 140" stroke="#83d8f1" stroke-width="1.8" stroke-linecap="round"/>
     <path d="M127 77L140 64M149 60L173 54" fill="none" stroke="#e6f7ff" stroke-width="1.3" opacity=".75" stroke-linecap="round"/>
   </g>
-  <!-- Near arm. Fixed elbow; forearm, grip, flashlight and beam share one rotation. -->
-  <path d="M225 223Q245 211 260 223Q277 237 273 258L266 281Q264 297 247 301L234 290L225 265Q211 249 225 223Z" fill="url(#armor)" stroke="#9bb5c9" stroke-width="1.4"/>
-  <path d="M229 226Q244 215 256 223L267 235L265 248Q247 236 229 244Z" fill="url(#porcelain)" stroke="#c7dce7" stroke-opacity=".65"/>
-  <path d="M237 251Q251 248 264 259L259 280L246 291L233 276Z" fill="url(#chassis)" stroke="#58738d"/>
-  <circle cx="253" cy="282" r="17" fill="url(#joint)" stroke="#9eb6c9" stroke-width="1.2"/>
-  <g class="sweep">
-    <path d="M244 268Q254 261 266 263L300 244Q311 241 320 252L323 263Q322 275 313 279L269 295Q253 303 243 289Z" fill="url(#chassis)" stroke="#7893a9" stroke-width="1.3"/>
-    <path d="M266 268L299 249Q308 245 315 254L316 267Q315 274 305 277L270 289Q262 291 259 283Z" fill="url(#porcelain)" stroke="#b9cfdd" stroke-width="1.2"/>
-    <path d="M273 269L303 253" stroke="#e6f8ff" stroke-opacity=".7" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M272 281L306 266" stroke="#334e64" stroke-width="1.1"/>
-    <circle cx="253" cy="282" r="11" fill="url(#joint)"/><circle cx="253" cy="282" r="3" fill="#88d9ed" opacity=".8"/>
-    <g id="flashlight-axis" transform="translate(301 247) rotate(-24)">
-      <rect x="-5" y="-11" width="50" height="22" rx="9" fill="url(#torch)" stroke="#839db7" stroke-width="1.1"/>
-      <path d="M35-11H43L49-18H59Q64-18 64-13V13Q64 18 59 18H49L43 11H35Z" fill="url(#torch)" stroke="#a6c5dc" stroke-width="1.1"/>
-      <path d="M41-9V9M46-13V13M51-15V15" stroke="#d6ebf4" opacity=".3" stroke-width="1.2"/>
-      <ellipse cx="61" cy="0" rx="6.5" ry="17" fill="#9ddff9" stroke="#d5f9ff" stroke-width="1.4"/>
-      <ellipse cx="63" cy="0" rx="3.4" ry="13.5" fill="#f1ffff"/>
-      <ellipse cx="64" cy="0" rx="27" ry="29" fill="url(#light)" opacity=".64"/>
-      <!-- Fingers wrap around the barrel; thumb above. -->
-      <path d="M4 6Q-1 1 3-6L11-9Q17-10 21-5L22 8Q20 16 13 17L6 14Z" fill="url(#armor)" stroke="#b3ccdc"/>
-      <path d="M11-9L18-11Q23-10 24-6L23 3Q21 7 17 7L13 4Z" fill="url(#porcelain)" stroke="#b3ccdc"/>
-      <path d="M4 3L12 5M4 8L12 11M7 13L12 15" stroke="#0e2236" stroke-width="1.3" stroke-linecap="round"/>
-      <path d="M5 1L11 3M5 6L11 9" stroke="#c7e0ed" stroke-width="1" stroke-linecap="round" opacity=".6"/>
+  <!-- Moving left forearm attaches at the lateral elbow pivot (293,285). -->
+  <g class="sweep"><g id="flashlight-axis" transform="translate(293 285) rotate(-32) scale(.84)">
+    <!-- Forearm shell: the centerline runs from elbow (0,0) to wrist (61,0). -->
+    <path d="M0 -14Q9 -17 17 -13L53 -10Q61 -8 62 0Q61 9 53 11L17 14Q5 17 -2 12Z" fill="url(#chassis)" stroke="#8aa6bc" stroke-width="1.3"/>
+    <path d="M14 -10L49 -8Q54 -7 55 -2L53 6L16 10Q11 7 12 0Z" fill="url(#porcelain)" stroke="#b4cada" stroke-width="1.1"/>
+    <path d="M18 -7L47 -5" fill="none" stroke="#f2fbff" stroke-width="1.4" stroke-linecap="round" opacity=".65"/>
+    <path d="M18 6L48 4" fill="none" stroke="#263e56" stroke-width="1.1"/>
+    <circle r="12" fill="url(#joint)" stroke="#9eb6c9" stroke-width=".8"/><circle r="4" fill="#0b2032"/><circle r="2.5" fill="#8ce9fa"/>
+    <!-- Wrist cuff, aligned with the forearm, not the torch body. -->
+    <path d="M53 -9L66 -8L69 6L57 10L52 6Z" fill="url(#armor)" stroke="#96b2c6" stroke-width="1.2"/>
+    <path d="M58 -7L60 8M63 -6L65 7" stroke="#d0e3eb" stroke-opacity=".53" stroke-width="1.2"/>
+    <rect x="65" y="-6" width="9" height="12" rx="3" fill="#17283d" stroke="#748fa4"/>
+    <!-- Palm and web of thumb sit behind the handle. -->
+    <path id="grip-palm" d="M69 -7Q74 -18 83 -18L93 -12L95 11Q89 21 78 17L70 10L67 3Z" fill="url(#armor)" stroke="#adc5d5" stroke-width="1.2"/>
+    <path d="M71 -5Q75 -12 80 -12L84 -4L81 11Q74 11 71 7Z" fill="url(#porcelain)" stroke="#a1bdce" stroke-width=".9"/>
+    <!-- Rigid, separate pistol handle descends from the searchlight. -->
+    <path id="torch-handle" d="M92 -22L108 -20L99 25Q98 28 94 28L82 26Q78 25 79 21L87 -17Z" fill="url(#torch)" stroke="#a1bbd0" stroke-width="1.2"/>
+    <path d="M92 -16L101 -15L94 23L86 22Z" fill="#0a1628" stroke="#4d657b" stroke-width=".8"/>
+    <path d="M84 25L95 27" stroke="#b3c9d9" opacity=".7" stroke-width="1.1"/>
+    <!-- Cylindrical flashlight above the hand; no fingers on its optical housing. -->
+    <rect x="62" y="-43" width="67" height="24" rx="6" fill="url(#torch)" stroke="#95b2ca" stroke-width="1.1"/>
+    <path d="M64 -40H116" stroke="#e2f2ff" opacity=".48" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M68 -41V-21M73 -41V-21M78 -41V-21" stroke="#344e67" stroke-width="1.2"/>
+    <path d="M115 -43L125 -46L131 -51H142Q147 -51 147 -45V-17Q147 -11 142 -11H131L125 -16L115 -19Z" fill="url(#torch)" stroke="#b1c9db" stroke-width="1.2"/>
+    <path d="M126 -45V-17M132 -49V-13M137 -49V-13" stroke="#bcd6e8" opacity=".38" stroke-width="1.3"/>
+    <ellipse cx="146" cy="-31" rx="6.2" ry="19" fill="#75bedc" stroke="#c8eaf7" stroke-width="1.4"/>
+    <ellipse cx="148" cy="-31" rx="3.8" ry="15" fill="#ecffff"/>
+    <ellipse cx="149" cy="-31" rx="28" ry="29" fill="url(#light)" opacity=".64"/>
+    <path d="M93 -38h13" stroke="#85ddf6" stroke-width="2" stroke-linecap="round"/>
+    <!-- Four separate curled fingers cross the FRONT of the handle, stacked along its length. -->
+    <g id="grip-fingers" stroke="#b5c9d8" stroke-width=".8">
+      <path d="M82 -12Q85 -16 91 -14L101 -11Q105 -9 104 -5Q103 -1 98 -2L85 -5Q81 -7 82 -12Z" fill="url(#porcelain)"/>
+      <path d="M80 -3Q84 -6 89 -5L100 -2Q104 0 102 4Q101 7 96 7L83 4Q79 2 80 -3Z" fill="url(#porcelain)"/>
+      <path d="M79 6Q82 3 87 5L98 8Q102 10 100 13Q98 17 93 15L81 13Q77 11 79 6Z" fill="url(#armor)"/>
+      <path d="M79 15Q81 12 85 14L95 17Q98 18 96 22Q94 25 90 23L81 20Q77 19 79 15Z" fill="url(#armor)"/>
     </g>
-  </g>
-  <path d="M84 351Q135 381 179 372" fill="none" stroke="#84bada" stroke-opacity=".18" stroke-width="1.2"/>
+    <!-- Dark flexion seams and polished knuckles; the thumb opposes the fingers on the back of the handle. -->
+    <path d="M90 -12L89 -5M88 -3L87 4M86 6L85 13M85 15L84 20" stroke="#334e62" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M76 -14Q80 -21 87 -20L94 -17Q97 -14 94 -11L87 -10L80 -5Q75 -4 74 -8Z" fill="url(#porcelain)" stroke="#c2d7e5" stroke-width="1.1"/>
+    <path d="M83 -17L88 -12" stroke="#536b80" stroke-width="1" stroke-linecap="round"/>
+  </g></g>
+  <path d="M100 352Q151 382 202 359" fill="none" stroke="#84bada" stroke-opacity=".18" stroke-width="1.2"/>
 </g>
 <g fill="none" stroke="#6186b7" stroke-opacity=".3"><path d="M19 452H134m373 0h114"/><path d="M19 452v-8m602 8v-8"/></g>
 <g fill="#9db5d7" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1"><text x="19" y="466">CHIEF OF STAFF</text><text x="621" y="466" text-anchor="end">LOCAL SEARCH</text></g>
