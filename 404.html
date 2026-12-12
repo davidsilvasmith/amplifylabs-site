@@ -9,6 +9,14 @@
 /* Recovery comes before decoration. */
 [hidden]{display:none!important}.hero{grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);gap:24px;align-items:center;padding:44px 0 30px}.hero-copy{padding:0}.kicker{margin-bottom:12px}h1{font-size:clamp(2.5rem,5vw,4.15rem);max-width:620px}.lead{margin:14px 0 0;max-width:520px}.best{margin:22px 0 0}.best h2{font-size:1.05rem;letter-spacing:0;font-weight:650;margin-bottom:9px;color:#dce9ff}.best .result{min-height:0;padding:15px 46px 16px 16px;background:linear-gradient(120deg,#20395e,#111d42);border-color:#71d4fa;box-shadow:0 5px 28px #0003}.best .result .title{font-size:1.22rem;line-height:1.3;margin-bottom:6px}.best .result .path{font-size:11px}.best .result .arrow{top:50%;bottom:auto;transform:translateY(-50%);font-size:1.55rem}.best .category{color:#b4e9fd}.searchform{margin:20px 0 8px}.searchform button{white-space:nowrap}.status{margin-bottom:0;min-height:1.4em}.actions{margin-top:16px}.art{align-self:center}.art figcaption{color:#a5b8dd;font-size:.78rem;margin-top:1px;text-align:center}.art .caption-link{color:#bce7ff;text-underline-offset:3px}.recovery{padding-top:22px}.recovery-head{margin-bottom:16px}.recovery-head h2{font-size:1.35rem}.recovery-head p{margin-top:5px}.result{min-height:116px}.privacy{white-space:normal}.foot{padding:18px 0 24px}.foot nav{gap:15px}.searchform input{border-color:#64799f}.navlinks a:hover,.foot a:hover{color:#99e7ff}a:focus-visible,button:focus-visible,input:focus-visible{outline-offset:3px}.demo-note{font-size:.76rem;color:#9aaccb;margin-top:12px;max-width:530px}.result .why{font-size:.77rem;color:#b6c9e6;margin-bottom:7px}.best .why{font-size:.78rem}.art .sweep{animation-fill-mode:both}
 @media(max-width:800px){.hero{grid-template-columns:1fr;gap:16px;padding:26px 0 20px}.art{max-width:480px}.art svg{max-height:300px}.recovery{padding-top:18px}.best{margin-top:18px}.searchform{margin-top:17px}}@media(max-width:480px){.hero{gap:10px;padding-top:22px}h1{font-size:2.55rem}.art{max-width:330px}.art svg{max-height:195px}.art figcaption{font-size:.7rem}.lead{margin-top:9px}.best .result .title{font-size:1.06rem}.best .result{padding:13px 39px 13px 13px}.best h2{font-size:.95rem}.searchform{margin-top:14px}.actions{margin-top:11px}.demo-note{margin-top:8px}.recovery-head{gap:5px}.result{min-height:88px}}
+
+/* Cinematic vector explorer: the search never waits for the art. */
+.art .sweep{transform-origin:253px 282px;animation:explorer-scan 4.4s cubic-bezier(.42,0,.2,1) 1 both}.head-turn{transform-box:view-box;transform-origin:175px 204px;animation:explorer-head 4.4s cubic-bezier(.42,0,.2,1) 1 both}.gaze{transform-box:view-box;animation:explorer-gaze 4.4s ease-in-out 1 both}.art svg{overflow:visible}.art figcaption{margin-top:9px}
+@keyframes explorer-scan{0%{transform:rotate(-19deg)}32%{transform:rotate(13deg)}65%{transform:rotate(-20deg)}100%{transform:rotate(-8deg)}}
+@keyframes explorer-head{0%{transform:rotate(-2deg)}32%{transform:rotate(3deg)}65%{transform:rotate(-3deg)}100%{transform:rotate(1deg)}}
+@keyframes explorer-gaze{0%,65%{transform:translate(0,-2px)}32%{transform:translate(2px,3px)}100%{transform:translate(2px,0)}}
+@media(prefers-reduced-motion:reduce){.art .sweep{animation:none!important;transform:rotate(-8deg)}.head-turn,.gaze{animation:none!important;transform:none}}
+@media(max-width:800px){.art svg{max-height:340px}.art{max-width:490px}}@media(max-width:480px){.art{max-width:360px}.art svg{max-height:240px}.art figcaption{margin-top:5px}}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="/"><img src="/mark.svg" alt="" width="29" height="29"><span>Amplify Labs <em>AI</em></span></a><div class="navlinks"><a href="/#work">Research</a><a href="/blog/">Insights</a><a href="/services.html">Work with us</a><a href="/contact.html">Contact</a></div></nav></header>
@@ -17,58 +25,108 @@
 <section id="best" class="best" aria-labelledby="best-heading" hidden><h2 id="best-heading">Is this close to what you wanted?</h2><div id="best-result"></div></section>
 <form class="searchform" id="search-form" role="search" hidden><label for="search" class="sr">Search this website</label><input id="search" type="search" autocomplete="off" spellcheck="false" maxlength="160" placeholder="Search our site, e.g. AI memory"><button type="submit">Search</button></form>
 <p class="status" id="search-status" role="status" aria-live="polite">Try these links to find your way back.</p><div class="actions"><a class="btn" href="/">Back to home <span aria-hidden="true">&rarr;</span></a><a class="btn secondary" href="/blog/">Explore insights</a></div><p class="demo-note">Search runs in your browser. No external AI calls or search tracking.</p></div>
-<figure class="art" id="art"><svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<figure class="art" id="art"><svg viewBox="0 0 640 470" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
 <defs>
-<linearGradient id="beam" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#b9f5ff" stop-opacity=".72"/><stop offset=".24" stop-color="#72e0ff" stop-opacity=".25"/><stop offset="1" stop-color="#388eff" stop-opacity=".025"/></linearGradient>
-<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#82a4d8"/><stop offset=".13" stop-color="#d0e1fa"/><stop offset=".3" stop-color="#5c80b9"/><stop offset=".53" stop-color="#26385e"/><stop offset=".82" stop-color="#142139"/><stop offset="1" stop-color="#4a6a97"/></linearGradient>
-<linearGradient id="handle" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#526b9a"/><stop offset=".25" stop-color="#26395d"/><stop offset=".7" stop-color="#101a34"/><stop offset="1" stop-color="#3b527c"/></linearGradient>
-<linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#b3f8ff"/><stop offset="1" stop-color="#398ef7"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#69d4fa" stop-opacity=".18"/><stop offset="1" stop-color="#69d4fa" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#6589c1" stroke-opacity=".16" stroke-width=".6"/></pattern>
-<filter id="glow" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="7"/></filter>
-<g id="map" fill="none" stroke="currentColor" stroke-width="1.3">
-<path d="M264 197Q309 124 369 105M264 197Q362 203 429 187M264 197Q330 282 410 294M369 105Q486 89 540 123M429 187Q507 204 540 123M429 187Q528 247 558 278M410 294Q475 319 558 278" stroke-dasharray="4 6"/><circle cx="264" cy="197" r="4" fill="currentColor"/><circle cx="369" cy="105" r="4" fill="currentColor"/><circle cx="429" cy="187" r="4" fill="currentColor"/><circle cx="410" cy="294" r="4" fill="currentColor"/><circle cx="540" cy="123" r="4" fill="currentColor"/><circle cx="558" cy="278" r="4" fill="currentColor"/>
-<g transform="translate(298 44)"><rect width="143" height="60" rx="7" fill="#101c3d" fill-opacity=".85"/><path d="M0 17H143" stroke-opacity=".65"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="17" cy="9" r="2" fill="currentColor"/><path d="M13 28h16v20H13z M17 34h8m-8 5h8"/><text x="39" y="42" stroke="none" fill="currentColor" font-family="system-ui,sans-serif" font-size="12">Insights</text></g>
-<g transform="translate(465 62)"><rect width="143" height="60" rx="7" fill="#101c3d" fill-opacity=".85"/><path d="M0 17H143" stroke-opacity=".65"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="17" cy="9" r="2" fill="currentColor"/><path d="M19 27v7l-6 12h19l-6-12v-7M17 27h11M17 40h12"/><text x="43" y="42" stroke="none" fill="currentColor" font-family="system-ui,sans-serif" font-size="12">Research</text></g>
-<g transform="translate(379 121)"><rect width="100" height="68" rx="8" stroke-dasharray="5 4" fill="#13214a" fill-opacity=".7"/><path d="M40 15h13l10 10v29H40zM53 15v10h10"/><text x="51" y="46" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="16" stroke="none" fill="currentColor">?</text></g>
-<g transform="translate(337 236)"><rect width="151" height="60" rx="7" fill="#101c3d" fill-opacity=".85"/><path d="M0 17H151" stroke-opacity=".65"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="17" cy="9" r="2" fill="currentColor"/><path d="M12 34l11-6 11 6-11 6zM12 41l11 6 11-6"/><text x="45" y="42" stroke="none" fill="currentColor" font-family="system-ui,sans-serif" font-size="12">Work with us</text></g>
-<g transform="translate(499 217)"><rect width="119" height="60" rx="7" fill="#101c3d" fill-opacity=".85"/><path d="M0 17H119" stroke-opacity=".65"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="17" cy="9" r="2" fill="currentColor"/><path d="M12 29h19v16H12zM12 29l9.5 8 9.5-8"/><text x="39" y="42" stroke="none" fill="currentColor" font-family="system-ui,sans-serif" font-size="12">Contact</text></g></g>
-<linearGradient id="chief-shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f3f5"/><stop offset=".38" stop-color="#a1aeb3"/><stop offset=".68" stop-color="#434c6f"/><stop offset="1" stop-color="#222636"/></linearGradient>
-<linearGradient id="chief-glass" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#171f3d"/><stop offset=".45" stop-color="#161a2c"/><stop offset="1" stop-color="#090c16"/></linearGradient>
-<linearGradient id="robot-arm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c9d7e2"/><stop offset=".35" stop-color="#70819a"/><stop offset="1" stop-color="#293655"/></linearGradient>
-<mask id="light-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="390"><g class="sweep"><path d="M306 216L638 105V359L306 248Z" fill="white"/></g></mask>
+  <radialGradient id="scene" cx=".36" cy=".42" r=".65"><stop stop-color="#284774" stop-opacity=".68"/><stop offset=".64" stop-color="#14254c" stop-opacity=".32"/><stop offset="1" stop-color="#0a102a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="porcelain" x1=".08" y1="0" x2=".95" y2="1"><stop stop-color="#f6fbff"/><stop offset=".19" stop-color="#cfdfee"/><stop offset=".48" stop-color="#8198b0"/><stop offset=".75" stop-color="#394a64"/><stop offset="1" stop-color="#1b293e"/></linearGradient>
+  <linearGradient id="helmet" x1=".06" y1=".1" x2=".98" y2=".72"><stop stop-color="#8b9fb6"/><stop offset=".2" stop-color="#e6eef4"/><stop offset=".42" stop-color="#bacbda"/><stop offset=".76" stop-color="#586d88"/><stop offset="1" stop-color="#253752"/></linearGradient>
+  <linearGradient id="armor" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#c6d8e5"/><stop offset=".25" stop-color="#8097ac"/><stop offset=".6" stop-color="#34475e"/><stop offset="1" stop-color="#172337"/></linearGradient>
+  <linearGradient id="chassis" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#344b64"/><stop offset=".48" stop-color="#132235"/><stop offset="1" stop-color="#080e20"/></linearGradient>
+  <linearGradient id="visor" x1=".17" y1="0" x2=".8" y2="1"><stop stop-color="#27455b"/><stop offset=".2" stop-color="#0e2236"/><stop offset=".55" stop-color="#030a17"/><stop offset=".85" stop-color="#070e20"/><stop offset="1" stop-color="#173451"/></linearGradient>
+  <linearGradient id="glass-sheen" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#d9f5ff" stop-opacity=".47"/><stop offset=".45" stop-color="#80c6fa" stop-opacity=".09"/><stop offset="1" stop-color="#89c9f2" stop-opacity="0"/></linearGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8cdcff"/><stop offset=".45" stop-color="#e6f8ff"/><stop offset="1" stop-color="#3690bd" stop-opacity=".15"/></linearGradient>
+  <linearGradient id="torch" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cde2f6"/><stop offset=".18" stop-color="#748ea9"/><stop offset=".42" stop-color="#263d57"/><stop offset=".8" stop-color="#111b2e"/><stop offset="1" stop-color="#526b84"/></linearGradient>
+  <radialGradient id="joint"><stop stop-color="#1b2c44"/><stop offset=".5" stop-color="#101b2c"/><stop offset=".72" stop-color="#778da2"/><stop offset=".88" stop-color="#32475c"/><stop offset="1" stop-color="#adbfcd"/></radialGradient>
+  <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="363" y1="248" x2="675" y2="248"><stop stop-color="#e2fcff" stop-opacity=".65"/><stop offset=".15" stop-color="#a0eaff" stop-opacity=".24"/><stop offset=".65" stop-color="#62bcfc" stop-opacity=".08"/><stop offset="1" stop-color="#418ee8" stop-opacity=".01"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#f6ffff"/><stop offset=".24" stop-color="#c1f7ff"/><stop offset=".56" stop-color="#5dcfff" stop-opacity=".42"/><stop offset="1" stop-color="#5dcfff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ground"><stop stop-color="#010511" stop-opacity=".88"/><stop offset="1" stop-color="#010511" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30466e" stop-opacity=".8"/><stop offset="1" stop-color="#0a1831" stop-opacity=".92"/></linearGradient>
+  <clipPath id="scene-crop"><rect width="640" height="444" rx="20"/></clipPath>
+  <clipPath id="visor-crop"><path d="M138 97Q149 77 183 75Q226 74 250 93Q265 110 261 140L254 167Q243 189 218 194L166 184Q136 172 132 139Q130 114 138 97Z"/></clipPath>
+  <g id="page-grid" stroke="currentColor" fill="none" stroke-width="1.1" stroke-linejoin="round">
+    <path d="M376 162Q443 146 491 99M376 162Q426 233 490 235M490 235Q552 202 576 162M490 235Q543 302 575 347" stroke-dasharray="3 7" opacity=".65"/>
+    <g transform="translate(420 57)"><rect width="151" height="64" rx="11" fill="url(#tile)" stroke-opacity=".8"/><path d="M1 19H150" opacity=".5"/><circle cx="13" cy="10" r="2" fill="currentColor"/><circle cx="21" cy="10" r="2" fill="currentColor" opacity=".45"/><path d="M15 31h17v20H15z M20 37h7m-7 5h7"/><text x="44" y="45" fill="currentColor" stroke="none" font-size="12" font-family="system-ui,sans-serif">Insights</text></g>
+    <g transform="translate(515 136)"><rect width="112" height="58" rx="10" fill="url(#tile)"/><path d="M1 16H111" opacity=".5"/><path d="M16 25v8l-6 12h19l-6-12v-8M14 25h11M14 40h11"/><text x="38" y="37" fill="currentColor" stroke="none" font-size="11.5" font-family="system-ui,sans-serif">Research</text></g>
+    <g transform="translate(419 191)"><rect width="132" height="88" rx="13" fill="url(#tile)" stroke-dasharray="4 4"/><path d="M47 15h25l13 13v44H47zM72 15v13h13"/><path d="M60 40c0-9 18-9 18 0 0 6-9 7-9 12m0 7v2" stroke-width="2.6" stroke-linecap="round"/></g>
+    <g transform="translate(504 311)"><rect width="124" height="65" rx="11" fill="url(#tile)"/><path d="M1 17H123" opacity=".55"/><path d="M13 29h21v16H13zm0 0 10.5 8L34 29"/><text x="44" y="41" fill="currentColor" stroke="none" font-size="12" font-family="system-ui,sans-serif">Contact</text></g>
+    <circle cx="376" cy="162" r="3" fill="currentColor"/><circle cx="490" cy="235" r="3" fill="currentColor"/><circle cx="576" cy="162" r="3" fill="currentColor"/><circle cx="575" cy="347" r="3" fill="currentColor"/>
+  </g>
+  <mask id="scan-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="444"><g class="sweep"><path d="M361 233L750 102V393L361 261Z" fill="white"/></g></mask>
 </defs>
-<rect x="1" y="1" width="638" height="388" rx="20" fill="url(#grid)" opacity=".54"/><ellipse cx="400" cy="188" rx="260" ry="190" fill="url(#halo)"/>
-<g fill="none" stroke="#6685bb" opacity=".23"><circle cx="145" cy="152" r="105"/><circle cx="145" cy="152" r="145" stroke-dasharray="3 8"/><path d="M20 152H620M145 24V363" stroke-dasharray="2 8"/></g>
-<g color="#536d9b" opacity=".66"><use href="#map"/></g>
-<g class="sweep"><path d="M306 216L638 105V359L306 248Z" fill="url(#beam)"/><path d="M306 216L638 105M306 248L638 359" stroke="#a1ecff" stroke-opacity=".16" stroke-width="1"/><path d="M306 232H638" stroke="#b2efff" stroke-opacity=".15" stroke-dasharray="4 10"/></g>
-<g mask="url(#light-mask)" color="#b2edff"><use href="#map"/></g>
-<!-- Chief of Staff portrait geometry adapted from the site's About page; new articulated arm. -->
-<ellipse cx="143" cy="335" rx="119" ry="15" fill="#000b20" opacity=".65"/>
-<path d="M67 199Q83 181 112 176L179 176Q205 183 219 208L207 295L192 326H93L72 304Z" fill="url(#chief-shell)" stroke="#8aaab8" stroke-width="1.7"/>
-<path d="M83 225L110 203H179L200 225L194 284L178 303H111L95 282Z" fill="#263452" stroke="#7188a7" stroke-width="1.2"/>
-<path d="M109 204L122 218H168L181 204M145 220V299M102 288L125 305H164L187 288" stroke="#a0b4c8" stroke-opacity=".43" fill="none" stroke-width="1.2"/>
-<path d="M107 178V194L145 207L181 194V178Z" fill="#222a4c" stroke="#8aaab8" stroke-width="1.5"/>
-<circle cx="145" cy="252" r="15" fill="#0d1735" stroke="#7c9bc4"/><circle cx="145" cy="252" r="5" fill="#76dcfa"/><circle cx="145" cy="252" r="12" stroke="#5ec8f2" opacity=".45" fill="none"/>
-<path d="M85 210L59 234L48 282L70 293L88 252Z" fill="url(#robot-arm)" stroke="#91a8bd" stroke-width="1.4"/><circle cx="63" cy="244" r="12" fill="#2c3c5b" stroke="#9bb1c7"/><path d="M48 281L44 300L58 312L72 301L70 283" fill="url(#chief-shell)" stroke="#8aaab8"/>
-<g transform="translate(25 -3) scale(1.5)">
-<path d="M39 49Q40 35 56 27L80 19L104 27Q120 35 121 49L117 88Q115 105 99 116L80 124L61 116Q45 105 43 88Z" fill="url(#chief-shell)" stroke="#a1bdc9" stroke-width="1.4"/>
-<path d="M48 48Q80 32 112 48L109 82Q105 99 80 110Q55 99 51 82Z" fill="url(#chief-glass)" stroke="#626e9d" stroke-width="1.3"/>
-<path d="M59 66H73M87 66H101" stroke="#5ec8f2" stroke-width="4.5" stroke-linecap="round" opacity=".16"/>
-<path d="M59 66H73M87 66H101" stroke="#d0ebf7" stroke-width="2.1" stroke-linecap="round"/>
-<path d="M80 25V38M80 95V107M51 41L59 38M101 38L109 41" fill="none" stroke="#d9ebf2" stroke-width="1.1" opacity=".8"/><path d="M71 86H89" stroke="#6879bc" stroke-width="1.3" stroke-linecap="round"/>
+<g clip-path="url(#scene-crop)">
+  <rect width="640" height="444" fill="url(#scene)"/>
+  <g fill="none" stroke="#6a9ed4" opacity=".13" stroke-width="1"><circle cx="177" cy="173" r="144"/><circle cx="177" cy="173" r="169" stroke-dasharray="2 9"/><path d="M9 365H631M18 379H628M36 396H608M67 419H575M122 443H517M180 365L77 444M231 365L173 444M283 365L269 444M335 365L365 444M388 365L460 444M440 365L555 444"/></g>
+  <g fill="#95c7f8" opacity=".32"><circle cx="50" cy="75" r="1.4"/><circle cx="316" cy="63" r="1"/><circle cx="392" cy="127" r="1.5"/><circle cx="608" cy="76" r="1.2"/><circle cx="601" cy="288" r="1.3"/><circle cx="392" cy="327" r="1.2"/></g>
+  <g color="#627fa9" opacity=".72"><use href="#page-grid"/></g>
+  <g class="sweep"><path d="M361 233L750 102V393L361 261Z" fill="url(#beam)"/><path d="M361 233L750 102M361 261L750 393" stroke="#b6edff" stroke-opacity=".13" fill="none"/></g>
+  <g mask="url(#scan-mask)" color="#d4f5ff"><use href="#page-grid"/></g>
+  <ellipse cx="182" cy="407" rx="189" ry="38" fill="url(#ground)"/>
+  <!-- Far shoulder and arm. The silhouette leans into the search. -->
+  <path d="M97 212Q75 205 57 229Q44 247 50 273L61 321Q64 338 81 339L99 325L96 282L114 245Z" fill="url(#armor)" stroke="#4c6a88" stroke-width="1.3"/>
+  <path d="M57 274L79 278L91 316L78 332L65 326Z" fill="url(#chassis)" stroke="#425d78"/><path d="M64 289L75 315" stroke="#96b6cc" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+  <!-- Waist, torso and layered chest panels. -->
+  <path d="M111 335Q159 314 215 329L227 382L211 406Q169 418 116 397L105 379Z" fill="url(#chassis)" stroke="#4c6881" stroke-width="1.3"/>
+  <path d="M121 365Q167 381 217 359L222 381Q178 407 117 385Z" fill="url(#armor)" stroke="#5c758d"/>
+  <path d="M108 202Q145 186 180 193L216 202Q247 212 255 244L243 318Q231 347 209 359Q161 381 111 352L86 328L78 253Q80 219 108 202Z" fill="url(#helmet)" stroke="#a0b7ca" stroke-width="1.5"/>
+  <path d="M106 212Q139 202 164 205L214 218Q228 230 234 252L224 310Q217 330 194 342Q156 353 119 331L104 314L95 249Q95 229 106 212Z" fill="url(#chassis)" stroke="#324c64" stroke-width="1.4"/>
+  <path d="M112 220L160 230L209 219Q224 227 228 247L215 284Q191 310 164 311Q135 301 110 276L102 248Q101 231 112 220Z" fill="url(#porcelain)" stroke="#c0d3e0" stroke-opacity=".78"/>
+  <path d="M112 220L160 230L209 219M108 249L124 263M213 239L219 248M164 311L164 336" fill="none" stroke="#e9f7ff" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M113 286Q137 311 164 316Q193 310 217 287L211 310Q191 335 165 338Q140 331 120 311Z" fill="#18283d" stroke="#4b657c"/>
+  <path d="M130 319L137 325M142 325L149 329M186 329L194 325M198 322L205 316" stroke="#7796af" stroke-opacity=".65" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M159 258l9-15 10 22h-6l-4-10-5 10-10 3z" fill="#0c3157" opacity=".92"/>
+  <path d="M160 276h15" stroke="#81def8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Neck gimbal, inset beneath the head. -->
+  <path d="M142 174L192 179L201 211Q176 231 143 207Z" fill="url(#chassis)" stroke="#69849c"/>
+  <path d="M148 191L190 197M147 198L194 204M148 205L190 211" stroke="#829bb0" stroke-width="2" stroke-opacity=".65"/>
+  <!-- Head: sculpted asymmetric shell, smoked visor and directional eyes. -->
+  <g class="head-turn">
+    <path d="M105 66Q137 42 180 44Q230 44 251 72Q274 98 271 137L263 172Q249 197 218 206Q181 211 139 193Q111 183 98 153L92 113Q91 83 105 66Z" fill="url(#chassis)" stroke="#83a8c8" stroke-width="1.3"/>
+    <path d="M108 64Q137 39 181 42Q224 42 248 64Q270 88 272 123L266 154Q262 173 252 184Q240 194 218 198L165 192Q136 184 121 164Q107 142 103 111Q99 82 108 64Z" fill="url(#helmet)" stroke="#c7dce9" stroke-width="1.3"/>
+    <path d="M111 66Q143 43 180 44Q222 45 244 66" fill="none" stroke="#f2faff" stroke-width="2" stroke-linecap="round" opacity=".78"/>
+    <path d="M106 83Q116 60 139 54L160 51L144 69Q127 83 122 103L116 131Q110 135 106 127L102 105Z" fill="url(#porcelain)" opacity=".88"/>
+    <path d="M138 97Q149 77 183 75Q226 74 250 93Q265 110 261 140L254 167Q243 189 218 194L166 184Q136 172 132 139Q130 114 138 97Z" fill="url(#visor)" stroke="#172e48" stroke-width="2.5"/>
+    <path d="M138 97Q151 78 182 77Q225 75 249 94Q258 104 260 115" fill="none" stroke="url(#rim)" stroke-width="1.4" opacity=".85"/>
+    <g clip-path="url(#visor-crop)"><path d="M126 97Q170 71 245 87L259 107Q214 91 145 123Z" fill="url(#glass-sheen)"/><path d="M127 163Q178 202 257 173L254 185Q202 211 131 186Z" fill="#1c5879" opacity=".28"/>
+      <g class="gaze"><path d="M166 127Q176 121 188 124M218 125Q230 122 239 127" fill="none" stroke="#68d8ff" opacity=".23" stroke-width="12" stroke-linecap="round"/><path d="M166 127Q176 121 188 124M218 125Q230 122 239 127" fill="none" stroke="#c9f5ff" stroke-width="4.3" stroke-linecap="round"/><path d="M166 126Q176 121 188 123M218 124Q230 121 239 126" fill="none" stroke="#f7ffff" stroke-width="1.4" stroke-linecap="round"/></g>
+      <path d="M196 160q12 3 22-1" stroke="#6fabc1" stroke-width="1.2" opacity=".7" fill="none" stroke-linecap="round"/>
+    </g>
+    <path d="M143 173Q170 199 218 199Q238 196 251 185L244 200Q228 213 209 213Q162 205 140 185Z" fill="url(#armor)" stroke="#718ba3"/>
+    <path d="M173 201L210 209L236 204" fill="none" stroke="#a3b9c9" stroke-width="1.1" opacity=".8"/>
+    <ellipse cx="111" cy="129" rx="21" ry="32" fill="url(#armor)" stroke="#a8bfd3" stroke-width="1.5" transform="rotate(-12 111 129)"/>
+    <ellipse cx="106" cy="129" rx="12" ry="22" fill="url(#joint)" transform="rotate(-12 106 129)"/>
+    <path d="M103 117L108 140" stroke="#83d8f1" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M127 77L140 64M149 60L173 54" fill="none" stroke="#e6f7ff" stroke-width="1.3" opacity=".75" stroke-linecap="round"/>
+  </g>
+  <!-- Near arm. Fixed elbow; forearm, grip, flashlight and beam share one rotation. -->
+  <path d="M225 223Q245 211 260 223Q277 237 273 258L266 281Q264 297 247 301L234 290L225 265Q211 249 225 223Z" fill="url(#armor)" stroke="#9bb5c9" stroke-width="1.4"/>
+  <path d="M229 226Q244 215 256 223L267 235L265 248Q247 236 229 244Z" fill="url(#porcelain)" stroke="#c7dce7" stroke-opacity=".65"/>
+  <path d="M237 251Q251 248 264 259L259 280L246 291L233 276Z" fill="url(#chassis)" stroke="#58738d"/>
+  <circle cx="253" cy="282" r="17" fill="url(#joint)" stroke="#9eb6c9" stroke-width="1.2"/>
+  <g class="sweep">
+    <path d="M244 268Q254 261 266 263L300 244Q311 241 320 252L323 263Q322 275 313 279L269 295Q253 303 243 289Z" fill="url(#chassis)" stroke="#7893a9" stroke-width="1.3"/>
+    <path d="M266 268L299 249Q308 245 315 254L316 267Q315 274 305 277L270 289Q262 291 259 283Z" fill="url(#porcelain)" stroke="#b9cfdd" stroke-width="1.2"/>
+    <path d="M273 269L303 253" stroke="#e6f8ff" stroke-opacity=".7" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M272 281L306 266" stroke="#334e64" stroke-width="1.1"/>
+    <circle cx="253" cy="282" r="11" fill="url(#joint)"/><circle cx="253" cy="282" r="3" fill="#88d9ed" opacity=".8"/>
+    <g transform="translate(301 247)">
+      <rect x="-5" y="-11" width="50" height="22" rx="9" fill="url(#torch)" stroke="#839db7" stroke-width="1.1"/>
+      <path d="M35-11H43L49-18H59Q64-18 64-13V13Q64 18 59 18H49L43 11H35Z" fill="url(#torch)" stroke="#a6c5dc" stroke-width="1.1"/>
+      <path d="M41-9V9M46-13V13M51-15V15" stroke="#d6ebf4" opacity=".3" stroke-width="1.2"/>
+      <ellipse cx="61" cy="0" rx="6.5" ry="17" fill="#9ddff9" stroke="#d5f9ff" stroke-width="1.4"/>
+      <ellipse cx="63" cy="0" rx="3.4" ry="13.5" fill="#f1ffff"/>
+      <ellipse cx="64" cy="0" rx="27" ry="29" fill="url(#light)" opacity=".64"/>
+      <!-- Fingers wrap around the barrel; thumb above. -->
+      <path d="M4 6Q-1 1 3-6L11-9Q17-10 21-5L22 8Q20 16 13 17L6 14Z" fill="url(#armor)" stroke="#b3ccdc"/>
+      <path d="M11-9L18-11Q23-10 24-6L23 3Q21 7 17 7L13 4Z" fill="url(#porcelain)" stroke="#b3ccdc"/>
+      <path d="M4 3L12 5M4 8L12 11M7 13L12 15" stroke="#0e2236" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M5 1L11 3M5 6L11 9" stroke="#c7e0ed" stroke-width="1" stroke-linecap="round" opacity=".6"/>
+    </g>
+  </g>
+  <path d="M84 351Q135 381 179 372" fill="none" stroke="#84bada" stroke-opacity=".18" stroke-width="1.2"/>
 </g>
-<circle cx="203" cy="217" r="18" fill="url(#chief-shell)" stroke="#a1bdc9" stroke-width="1.5"/><path d="M202 216L232 239L224 260L192 236Z" fill="url(#robot-arm)" stroke="#9bb1c7" stroke-width="1.4"/>
-<g class="sweep">
-<path d="M224 240L254 226L268 238L254 259L224 260Z" fill="url(#robot-arm)" stroke="#9bb1c7" stroke-width="1.4"/><circle cx="224" cy="250" r="11" fill="#293655" stroke="#9bb1c7" stroke-width="1.3"/>
-<ellipse cx="306" cy="232" rx="17" ry="27" fill="#4dcbff" opacity=".6" filter="url(#glow)"/>
-<rect x="239" y="220" width="46" height="24" rx="6" fill="url(#handle)" stroke="#6883b2" stroke-width="1.1"/>
-<path d="M277 220H282L290 212H304V252H290L282 244H277Z" fill="url(#metal)" stroke="#9ab9ea" stroke-width="1.2"/><rect x="298" y="210" width="8" height="44" rx="3" fill="url(#metal)" stroke="#a6c6ec"/>
-<ellipse cx="306" cy="232" rx="5" ry="18" fill="url(#lens)" stroke="#e7fdff" stroke-width="1.1"/>
-<path d="M246 230Q247 222 253 223H264Q271 223 271 230V244Q269 250 261 250H253Q246 249 246 241Z" fill="url(#chief-shell)" stroke="#b0c4d8" stroke-width="1.2"/><path d="M250 231H266M250 237H266M250 243H263" stroke="#344663" stroke-width="1.1"/>
-</g>
-<path d="M19 349H185m16 0h25M519 349h102M19 349v-11m602 11v-11" stroke="#7595c7" stroke-opacity=".35" fill="none"/><text x="19" y="371" fill="#869ac1" font-size="9.5" font-family="ui-monospace,monospace" letter-spacing="1">CHIEF OF STAFF / SEARCHING</text><text x="621" y="371" text-anchor="end" fill="#869ac1" font-size="9.5" font-family="ui-monospace,monospace" letter-spacing="1">LOCAL INDEX</text>
-</svg><figcaption>Our <a class="caption-link" href="/about.html#ai-team">AI Chief of Staff</a>, on the case. Animated illustration.</figcaption></figure></section>
+<g fill="none" stroke="#6186b7" stroke-opacity=".3"><path d="M19 452H134m373 0h114"/><path d="M19 452v-8m602 8v-8"/></g>
+<g fill="#9db5d7" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1"><text x="19" y="466">CHIEF OF STAFF</text><text x="621" y="466" text-anchor="end">LOCAL SEARCH</text></g>
+</svg><figcaption>Our <a class="caption-link" href="/about.html#ai-team">AI Chief of Staff</a>, on the case.</figcaption></figure></section>
 <section class="recovery" aria-labelledby="recovery-title"><div class="recovery-head"><div><h2 id="recovery-title">Explore the lab</h2><p id="recovery-description">Research, ideas and useful next steps.</p></div><span class="privacy">Local search / No external requests</span></div>
 <ul id="results" class="results"><li><a class="result" href="/blog/"><span class="category">Insights</span><span class="title">Explore our field notes and articles</span><span class="path">/blog/</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li><li><a class="result" href="/#work"><span class="category">Research</span><span class="title">See what we're building</span><span class="path">/#work</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li><li><a class="result" href="/services.html"><span class="category">Business</span><span class="title">Work with Amplify Labs AI</span><span class="path">/services.html</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li></ul></section></main><footer class="foot"><div class="wrap"><span>&copy; 2026 Amplify Labs AI &middot; Independent applied AI research in Michigan.</span><nav aria-label="Footer navigation"><a href="/newsletter.html">Free AI tips</a><a href="/tools.html">Free tools</a><a href="/contact.html">Report a broken link</a></nav></div></footer>
 <script>
