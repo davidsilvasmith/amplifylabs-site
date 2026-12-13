@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The new software engineer engineers the system that writes the software. | Amplify Labs AI</title>
+  <meta name="description" content="AI can write the code. Someone still has to make the engineering organization work. Here is what I have actually had to learn from operating an AI engineering system.">
+  <meta name="theme-color" content="#060a36">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The new software engineer engineers the system that writes the software.">
+  <meta property="og:description" content="AI can write the code. Someone still has to make the engineering organization work. Here is what I have actually had to learn.">
+  <meta property="og:url" content="https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html">
+  <meta property="og:image" content="https://amplifylabsai.com/assets/field-notes/engineering-the-ai-engineering-system/role-shift-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Conceptual diagram comparing the traditional engineering loop with an AI-led engineering system where human judgment and release approval remain preserved.">
+  <meta property="article:published_time" content="2026-12-13">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The new software engineer engineers the system that writes the software.">
+  <meta name="twitter:description" content="AI can write the code. Someone still has to make the engineering organization work. Here is what I have actually had to learn.">
+  <meta name="twitter:image" content="https://amplifylabsai.com/assets/field-notes/engineering-the-ai-engineering-system/role-shift-preview.jpg">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../lab.css">
+  <link rel="canonical" href="https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html">
+  <script defer src="/analytics.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The new software engineer engineers the system that writes the software.","description":"AI can write the code. Someone still has to make the engineering organization work. Here is what I have actually had to learn.","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html"},"image":"https://amplifylabsai.com/assets/field-notes/engineering-the-ai-engineering-system/role-shift-preview.jpg","inLanguage":"en-US"}</script>
+  <style>
+    .series-figure{margin:28px 0;padding:clamp(16px,3vw,28px);background:var(--white);border:1px solid var(--line);border-radius:8px}
+    .series-figure h3{margin:0 0 16px;font-size:1.22rem}
+    .series-figure figcaption{font-size:.86rem;line-height:1.55;color:var(--muted);margin-top:16px}
+    .role-diagram{display:grid;gap:14px}
+    .role-lane{background:#0b123b;color:#eef4ff;border:1px solid #35447a;border-radius:8px;padding:16px}
+    .role-lane.ai-lane{background:#091545;border-color:#3ea6e5}
+    .role-lane-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+    .role-lane-tag{font-family:var(--mono);font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:#9bc0e0}
+    .role-lane.ai-lane .role-lane-tag{color:#5ec8f2}
+    .role-guard{font-size:.78rem;color:#dff3ff;background:#162b70;border:1px solid #4d88c9;border-radius:999px;padding:3px 10px}
+    .role-flow{display:flex;align-items:stretch;gap:8px;list-style:none;margin:0;padding:0}
+    .role-step{flex:1;min-width:0;background:#152157;border:1px solid #4e619e;border-radius:6px;padding:10px 11px;font-size:.88rem;line-height:1.35;display:flex;align-items:center;justify-content:center;text-align:center}
+    .role-lane.ai-lane .role-step{background:#122566;border-color:#539fd0}
+    .role-step.is-human{background:#1f3b94;border-color:#7fd4f7;color:#ffffff;font-weight:650}
+    .role-arrow{display:flex;align-items:center;justify-content:center;color:#7cc5e4;font-weight:700;font-size:1.05rem;flex:0 0 auto}
+    .role-arrow-mobile{display:none}
+    .evidence-table{width:100%;border-collapse:collapse;font-size:.92rem;text-align:left}
+    .evidence-table caption{text-align:left;font-weight:700;font-size:1.08rem;margin-bottom:12px;color:var(--ink)}
+    .evidence-table th,.evidence-table td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+    .evidence-table thead th{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid #9aa8c7}
+    .evidence-table tbody th{font-weight:700;color:var(--ink)}
+    .evidence-table tbody tr:last-child th,.evidence-table tbody tr:last-child td{border-bottom:0}
+    .series-links li{margin:0 0 10px}
+    @media(max-width:720px){
+      .role-flow{flex-direction:column;gap:6px}
+      .role-step{justify-content:flex-start;text-align:left;padding:10px 12px}
+      .role-arrow-desktop{display:none}
+      .role-arrow-mobile{display:inline}
+      .evidence-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+      .evidence-table,.evidence-table caption,.evidence-table tbody,.evidence-table tr,.evidence-table th,.evidence-table td{display:block;width:100%}
+      .evidence-table tr{border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:12px;background:var(--paper)}
+      .evidence-table tr:last-child{margin-bottom:0}
+      .evidence-table tbody th{padding:0 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px;font-size:1rem}
+      .evidence-table td{padding:5px 0;border-bottom:0}
+      .evidence-table td::before{content:attr(data-label) ": ";font-weight:700;color:var(--ink)}
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+      <div class="links">
+        <a href="../index.html#work">Research</a>
+        <a href="../research/state-of-ai.html">State of AI</a>
+        <a href="../services.html">Work with us</a>
+        <a href="../about.html">About</a>
+        <a href="../tools.html">Free tools</a>
+        <a href="../blog/index.html">Insights</a>
+        <a class="navcta" href="../contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="detail-hero">
+      <div class="wrap">
+        <a class="crumb" href="index.html#autonomous-organization">← The Autonomous Organization</a>
+        <span class="eyebrow">The Autonomous Organization / Synthesis / December 13, 2026</span>
+        <h1>The new software engineer engineers the system that writes the software.</h1>
+        <p>AI can write the code. Someone still has to make the engineering organization work. Here's what I've actually had to learn.</p>
+        <p>By David Silva Smith · Amplify Labs AI · AI-assisted synthesis · <time datetime="2026-12-13">December 13, 2026</time></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap detail">
+        <article class="detail-copy">
+          <p>I used to debug software. Now I also debug the organization that builds it.</p>
+          <p>During a mobile operating-system experiment, I found myself waiting about 45 minutes for an AI engineering team to compile a kernel. I had built the system so it could work while I did other things. Somehow, it had made me the intern.</p>
+          <p>The answer wasn't to type faster or write a better function. It was to change the way the organization worked: prepare builds in advance, separate work that needed the physical phone from work that didn't, and bring me into the process only when there was a decision or an action that actually required me.</p>
+          <p>That is a small example of a much larger change in my work as a software engineer. I still care about architecture, maintainability, testing, security and the experience of the person using the software. But increasingly, I spend my time designing the system that does the engineering.</p>
+          <p>This is not just using a coding assistant to autocomplete a function. It is operating a system that can investigate, implement, test, review, document, recover from failures and continue a project across many sessions. It is also a system that can waste an extraordinary amount of time if nobody engineers how it works.</p>
+
+          <figure class="series-figure" aria-labelledby="role-shift-title">
+            <h3 id="role-shift-title">How the engineering loop shifts</h3>
+            <div class="role-diagram" role="img" aria-label="Conceptual comparison of two overlapping modes of engineering. Traditional loop: human engineer edits code, builds and tests, then fixes. AI-led loop: human engineer sets priorities, operating rules and tools; AI workers plan, implement and verify; evidence and review flow back so the human and system improve the workflow, with human judgment and release approval preserved.">
+              <div class="role-lane">
+                <div class="role-lane-head">
+                  <span class="role-lane-tag">Traditional loop</span>
+                </div>
+                <ol class="role-flow">
+                  <li class="role-step is-human">Human engineer</li>
+                  <li class="role-arrow" aria-hidden="true"><span class="role-arrow-desktop">→</span><span class="role-arrow-mobile">↓</span></li>
+                  <li class="role-step">Edit code</li>
+                  <li class="role-arrow" aria-hidden="true"><span class="role-arrow-desktop">→</span><span class="role-arrow-mobile">↓</span></li>
+                  <li class="role-step">Build &amp; test</li>
+                  <li class="role-arrow" aria-hidden="true"><span class="role-arrow-desktop">→</span><span class="role-arrow-mobile">↓</span></li>
+                  <li class="role-step">Fix</li>
+                </ol>
+              </div>
+              <div class="role-lane ai-lane">
+                <div class="role-lane-head">
+                  <span class="role-lane-tag">AI-led engineering system</span>
+                  <span class="role-guard">Human judgment &amp; release approval preserved</span>
+                </div>
+                <ol class="role-flow">
+                  <li class="role-step is-human">Human engineer</li>
+                  <li class="role-arrow" aria-hidden="true"><span class="role-arrow-desktop">→</span><span class="role-arrow-mobile">↓</span></li>
+                  <li class="role-step">Priorities, operating rules &amp; tools</li>
+                  <li class="role-arrow" aria-hidden="true"><span class="role-arrow-desktop">→</span><span class="role-arrow-mobile">↓</span></li>
+                  <li class="role-step">AI workers plan, implement &amp; verify</li>
+                  <li class="role-arrow" aria-hidden="true"><span class="role-arrow-desktop">→</span><span class="role-arrow-mobile">↓</span></li>
+                  <li class="role-step">Evidence &amp; review</li>
+                  <li class="role-arrow" aria-hidden="true"><span class="role-arrow-desktop">→</span><span class="role-arrow-mobile">↓</span></li>
+                  <li class="role-step is-human">Human &amp; system improve workflow</li>
+                </ol>
+              </div>
+            </div>
+            <figcaption>Two overlapping modes of engineering, not a prediction that humans will stop writing code. Conceptual illustration.</figcaption>
+          </figure>
+
+          <h2 id="debugging-workforce">1. Debugging the workforce, not just the application</h2>
+          <p>When an ordinary program fails, I look at its logs, inputs, state and dependencies. An AI organization needs the same discipline. One service supporting our Operations Manager began failing one minute after its last successful run. Repeated retries got nowhere. A separate coding agent traced the blockage to a conflict involving two lines of a shared project document. The workers were not necessarily bad at software engineering; their coordination mechanism was stuck.</p>
+          <p>I have had to think about what happens when a model loses access, its usage allowance runs out, a command-line tool reads the wrong configuration, a task is interrupted, or two workers change the same files. In one campaign, an environment-isolation problem meant a tool used the wrong configuration even though its home directory had been changed. In another, conflicting operating instructions made workers refuse to use an authorized resource. These weren't problems that more eloquent prompts alone could reliably solve. They required diagnosing the execution environment and making the operating rules consistent.</p>
+          <p>The lesson: measure whether useful work is being delivered, not whether the worker is alive. A heartbeat is not an accomplishment. A scheduled run that works when launched manually is not proof that it works unattended. Preserve checkpoints, classify failures, avoid repeating identical attempts, and allow independent work to continue around a blocked task. See <a href="who-manages-the-ai-manager.html">what happened when our AI manager stalled</a> and <a href="scheduled-ai-tasks.html">how we verify scheduled AI tasks</a>.</p>
+
+          <h2 id="routing-intelligence">2. Choosing the right intelligence for the job</h2>
+          <p>My engineering system can use different models. That introduces a new design decision: which model should do which work, and when should the system change course?</p>
+          <p>In an early display investigation, one model spent roughly eight hours and 25 commits across five cycles; a stronger diagnostic model then identified three plausible causes in about 48 minutes. It did not finish the fix, and this was not a controlled comparison. But it changed how we handle stalls: if two cycles produce no new evidence, consider escalating to stronger reasoning rather than ordering more of the same. If the missing dependency is physical access or a human decision, no amount of model switching will solve it.</p>
+          <p>I want cheaper, faster intelligence doing routine, well-defined work, and the most capable available reasoning focused on genuine uncertainty. A model that is great at one type of work is not automatically the right choice for everything. Usage limits, failed retries and the cost of rework belong in the design as much as model quality. Read the broader field notes in <a href="lessons-from-autonomous-ai-engineering.html">I built an AI workforce. Then it made me wait 45 minutes.</a></p>
+
+          <h2 id="parallel-engineering">3. Making parallel engineering actually parallel</h2>
+          <p>More workers are only useful if they can work independently. I have had to separate offline investigation and builds from physical-device verification, use isolated copies of source code, coordinate access to the phone and make completed build artifacts reusable. Otherwise two agents can spend time doing essentially the same build, or a worker can block everyone else while it waits for the same device.</p>
+          <p>Across five cycles, one audit estimated unnecessary full kernel recompilation was consuming roughly 40% of wall-clock time. The response was to introduce persistent build caches, targeted builds and periodic bottleneck reviews. That estimate is not a general savings benchmark. It is a good example of a new kind of optimization: the software being developed may be fine, but the factory building it is wasting time.</p>
+          <p>The goal is not maximum worker count. It is maximum verified progress, with the least needless contention and human interruption.</p>
+
+          <h2 id="economics-of-thinking">4. Engineering the economics of thinking</h2>
+          <p>It is surprisingly easy to make an AI process look more sophisticated while making it less efficient. We tested an engineering playbook called Pstack on two small deliberately introduced defects. Both ordinary runs and both playbook-assisted runs fixed their bugs. In the synthetic image-motion comparison, the ordinary run used about 20,000 tokens and 63 seconds; the structured run used about 69,000 tokens and 178 seconds. (On the camera-utility defect, both also passed: 60,000 tokens and 46 seconds ordinary versus 81,000 tokens and 125 seconds structured.) It provided additional diagnostic evidence on the motion test, but the tests did not establish better correctness. These were small tests, one run per method per task, not a verdict on difficult engineering work or on Pstack itself.</p>
+          <p>The conclusion was to keep the extra process available, not mandatory. A complex or high-risk change can justify more investigation and review. A simple fix with a dependable test may not. See <a href="pstack-ai-engineering-experiment.html">the full Pstack experiment and measurements</a>.</p>
+          <p>I also want to measure what the agents spend time doing: computation, waiting, retrying, reviewing and redoing work. Token count is not itself a dollar amount. The metric that matters is total cost and time per verified, useful outcome, including my own time.</p>
+
+          <h2 id="definition-of-done">5. Teaching the system what 'done' means</h2>
+          <p>A compiler succeeding does not mean a phone works. A display driver can register successfully while the screen remains black. A generated pull request is not an accepted contribution. A worker saying it finished is not evidence of any of those things.</p>
+          <p>On the mobile project, we distinguish simulated results, offline tests, successful builds, physical-device verification and upstream acceptance. These are different claims. I want each one to have appropriate evidence.</p>
+          <p>There is a particularly rewarding example from December 12–13. A focused experiment on an experimental phone found that unnecessary screen redraws were consuming processor capacity while the phone was idle. A 60-second screen-on measurement fell from 92.48% to 1.01% after a targeted change, and a rebuilt test image recorded 2.9%. That is evidence for a specific performance improvement in that test configuration. It is not a battery-life measurement, a commercially ready phone or a claim that the change has been accepted upstream. Explore <a href="ai-idle-processor-reduction.html">the idle-processing measurement</a> and <a href="ai-engineering-team-overnight.html">the overnight field notes</a>.</p>
+          <p>As the volume of proposed changes grows, human review becomes a scarce resource. I want the system to prepare the evidence, consolidate redundant work, and route the decisions that really need a person to the right person. I don't want it to impersonate that person's approval or circumvent the open-source project's standards. The goal is to improve the work going into the review queue, not to remove the guardrails. Read more on <a href="ai-human-review-bottleneck.html">handling the human review bottleneck</a>.</p>
+
+          <h2 id="institutional-memory">6. Building institutional memory and a system that improves itself</h2>
+          <p>One of the most frustrating things about working with AI is having to teach it the same lesson twice. I have been building a shared, persistent knowledge system that can carry instructions, tested techniques, project state, review feedback and known failure modes across models and sessions. The important part is that the next worker actually uses what the previous one learned.</p>
+          <p>It is not enough to write a note about a problem. I want the organization to periodically assess how it is working, learn what went wrong, record the lesson, implement a fix and verify that it helped. In a December 13 test-process experiment, a run using twelve workers fell from 70.808 seconds to 64.393 seconds, roughly 9.1%; a separate verification run executed 1,455 tests with zero failures and four pre-existing skips. One modest improvement, not a generalized productivity claim. What interests me is making that kind of improvement a normal part of how the organization operates. See <a href="ai-organization-continuous-improvement.html">continuous improvement in an AI organization</a> and <a href="portable-ai-memory.html">how we keep AI memory portable across models</a>.</p>
+
+          <figure class="series-figure">
+            <table class="evidence-table">
+              <caption>Three separate internal experiments (distinct metrics and denominators)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Experiment</th>
+                  <th scope="col">Measured observation</th>
+                  <th scope="col">Denominator &amp; scope</th>
+                  <th scope="col">What it does not prove</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Kernel build audit</th>
+                  <td data-label="Measured observation">~40% of wall-clock time spent on unnecessary full kernel recompilation</td>
+                  <td data-label="Denominator &amp; scope">Estimated across five mobile-OS engineering cycles before adding persistent caches and targeted builds</td>
+                  <td data-label="What it does not prove">Not a general time-savings benchmark across projects</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pstack playbook test (image-motion defect)</th>
+                  <td data-label="Measured observation">Ordinary: 20k tokens / 63 s (passed)<br>Pstack-assisted: 69k tokens / 178 s (passed)</td>
+                  <td data-label="Denominator &amp; scope">1 trial per method on 1 small deliberately introduced defect with the same coding model</td>
+                  <td data-label="What it does not prove">Did not show higher correctness; not a verdict on hard tasks or native Cursor Pstack</td>
+                </tr>
+                <tr>
+                  <th scope="row">Test-process refinement (Dec 13)</th>
+                  <td data-label="Measured observation">70.808 s → 64.393 s (~9.1% faster); separate verification: 1,455 executed, 0 failures, 4 pre-existing skips</td>
+                  <td data-label="Denominator &amp; scope">12 workers in one recorded comparison, paired with an independent test-suite run</td>
+                  <td data-label="What it does not prove">One modest process improvement; not a generalized productivity study</td>
+                </tr>
+              </tbody>
+            </table>
+            <figcaption>Each row reports a separate internal engineering observation in its own units. These measurements are not combined on a single axis and do not measure overall human productivity.</figcaption>
+          </figure>
+
+          <h2 id="getting-easier">So is software engineering getting easier?</h2>
+          <p>Some things are absolutely getting easier. Writing the first implementation, exploring a new idea and generating a test can take much less of my direct effort. But the work is shifting rather than simply disappearing.</p>
+          <p>I find myself thinking about architecture at two levels: the software I want to exist, and the organization that produces and maintains it. I'm debugging communication between workers, managing scarce resources, designing verification and recovery mechanisms, deciding how much autonomy is appropriate, and choosing which problems are worth solving in the first place.</p>
+          <p>There is a trap here: an AI organization can produce enormous amounts of code nobody needs. More commits, more agents and more tokens are not measures of value. A capable engineer must still understand the problem, judge design trade-offs, recognize bad evidence, take responsibility for quality and decide when to intervene. Sometimes the fastest and safest path is to write or inspect the code yourself.</p>
+          <p>The opportunity for an experienced software engineer is not merely to become a better prompter. It is to learn how to design, operate, and improve a system that turns human intent into reliable software.</p>
+
+          <h2 id="one-minute-ai">One Minute AI: try this on a project you already have</h2>
+          <p>Start with one bounded project. Ask your assistant:</p>
+          <div class="list-panel">
+            <p id="editorial-prompt">Define the outcome and the evidence that would prove it. Identify what can be done independently, what needs scarce tools or human review, and which actions are outside your authority. Choose a proportionate approach. Track progress, time, rework and recurring failures. If you stall, diagnose why before repeating the same attempt. At the end, show the verified result, what remains uncertain, and one improvement to the process that would help next time.</p>
+            <button class="button outline" type="button" data-editorial-copy="editorial-prompt" hidden>Copy prompt</button>
+            <span role="status" style="display:block;font-size:.85rem;margin-top:6px"></span>
+          </div>
+          <p>Use the resulting plan as a starting point, not permission to hand off unlimited access. Check the outcome yourself and retain the lessons that actually improve your next run.</p>
+          <p>The most interesting software I'm working on may not be the software my AI engineers are writing. It may be the engineering organization itself.</p>
+
+          <section class="list-panel" aria-labelledby="next-steps-title">
+            <h2 id="next-steps-title" style="margin-top:0">Keep learning or untangle a bottleneck</h2>
+            <p>Get one practical AI technique each week in <strong>One Minute AI</strong>, or talk with us about repeatable engineering or operational bottlenecks in your organization.</p>
+            <div class="actions">
+              <a class="button darkbutton" href="../newsletter.html">Get free One Minute AI tips →</a>
+              <a class="button outline" href="../services.html#inquiry">Discuss an engineering or operational bottleneck →</a>
+            </div>
+          </section>
+
+          <p class="note"><strong>Research status &amp; disclosure:</strong> AI-assisted drafting and editorial synthesis of David Silva Smith's reported experiences and Amplify Labs AI's documented engineering experiments. Individual results are from different experiments, not an independently replicated productivity or cost study. No claim of commercial phone readiness, upstream acceptance or universal job displacement.</p>
+        </article>
+
+        <aside class="sidebar">
+          <span class="eyebrow">The Autonomous Organization</span>
+          <h3>Design the system that builds the software.</h3>
+          <p>Six practical disciplines from operating multi-model AI engineering teams on real systems.</p>
+          <h3>In this article</h3>
+          <ol>
+            <li><a href="#debugging-workforce">Debugging the workforce</a></li>
+            <li><a href="#routing-intelligence">Choosing the right intelligence</a></li>
+            <li><a href="#parallel-engineering">Making parallel work parallel</a></li>
+            <li><a href="#economics-of-thinking">Economics of thinking</a></li>
+            <li><a href="#definition-of-done">Teaching what 'done' means</a></li>
+            <li><a href="#institutional-memory">Institutional memory &amp; kaizen</a></li>
+            <li><a href="#one-minute-ai">One Minute AI prompt</a></li>
+          </ol>
+          <h3>Related research</h3>
+          <ul class="series-links">
+            <li><a href="../research/orchestration.html">Autonomous Engineering &amp; Orchestration →</a></li>
+            <li><a href="index.html#autonomous-organization">The Autonomous Organization series →</a></li>
+            <li><a href="lessons-from-autonomous-ai-engineering.html">I built an AI workforce. Then it made me wait 45 minutes.</a></li>
+            <li><a href="ai-autonomy-permission-boundaries.html">Teaching AI to know when not to act</a></li>
+            <li><a href="portable-ai-memory.html">Portable AI memory across models</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+          <p>Independent applied AI research and engineering. Based in Michigan. Built for the real world.</p>
+        </div>
+        <div class="footlinks">
+          <a href="../tools.html">Free tools</a>
+          <a href="../index.html#work">Projects</a>
+          <a href="../research/state-of-ai.html">Business research</a>
+          <a href="../services.html">Collaborate</a>
+          <a href="../blog/index.html">Insights</a>
+          <a href="mailto:hello@amplifylabsai.com">Email us</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amplify Labs AI. Research illustrations are conceptual, not live dashboards or private data.</div>
+    </div>
+  </footer>
+
+  <script defer src="../lab.js"></script>
+  <script>(function(){if(!navigator.clipboard||!navigator.clipboard.writeText)return;document.querySelectorAll('[data-editorial-copy]').forEach(function(b){var p=document.getElementById(b.getAttribute('data-editorial-copy')),s=b.nextElementSibling;if(!p||!s)return;b.hidden=false;b.addEventListener('click',function(){navigator.clipboard.writeText(p.textContent.trim()).then(function(){s.textContent='Prompt copied.';},function(){s.textContent='Select the text and copy it manually.';});});});})();</script>
+</body>
+</html>
