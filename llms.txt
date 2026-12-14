@@ -92,6 +92,7 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 - [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It.](https://amplifylabsai.com/blog/ai-agent-credit-card.md): A $200 monthly limit, a familiar management principle and nine months of ordinary IT purchasing.
 - [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In.](https://amplifylabsai.com/blog/1password-ai-agents.md): An AI agent that hits a sign-in wall cannot finish real work. How to use a password manager like 1Password while keeping login access, allowed actions, and verification separate.
 - [Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.md): EXPERIMENT IN PROGRESS: Investigating Google Antigravity high token usage, quota drain, and SSD write amplification—and why deterministic output filtering should send AI only failing tests and actionable compiler errors. Pre-refinement byte baseline only; real campaign savings unmeasured.
+- [How to Keep Your AI Working When You Stop Prompting — Live Demo, Round 2](https://amplifylabsai.com/blog/keep-ai-working-when-you-stop-prompting.md): Watch David Silva Smith’s December 10 livestream replay and learn how his AI Chief of Staff, scheduled tasks, shared memory, specialist agents and verification loops turn prompts into ongoing work.
 
 ## Programs
 

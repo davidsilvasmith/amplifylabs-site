@@ -37,6 +37,12 @@ New research series
 
 What we're learning about organizing AI to accomplish ambitious objectives: real experiments, measured outcomes, unfinished work and techniques you can try.
 
+December 14, 2026 / The Autonomous Organization / Livestream replay
+
+### [How to Keep Your AI Working When You Stop Prompting — Live Demo, Round 2](https://amplifylabsai.com/blog/keep-ai-working-when-you-stop-prompting.html)
+Watch the December 10 livestream replay and explore David Silva Smith’s setup: persistent AI memory, scheduled work, specialized agents, bounded tools and verified outcomes.
+[Watch the replay and explore the setup →](https://amplifylabsai.com/blog/keep-ai-working-when-you-stop-prompting.html)
+
 December 14, 2026 / Field Notes / Experiment in progress
 
 ### [Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
