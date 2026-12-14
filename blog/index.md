@@ -37,6 +37,13 @@ New research series
 
 What we're learning about organizing AI to accomplish ambitious objectives: real experiments, measured outcomes, unfinished work and techniques you can try.
 
+December 14, 2026 / Field Notes / Experiment in progress
+
+### [Why am I paying AI to read thousands of lines of compiler output?](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
+[![Conceptual diagram showing a high-volume engineering command routed through a deterministic procedural filter to send compact facts to AI while keeping a bounded private diagnostic log.](https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg)](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
+**EXPERIMENT IN PROGRESS:** Testing a deterministic filter between high-volume builds or tests and AI models. Two controlled output-byte tests are measured so far; real campaign token, runtime, cost, and SSD-write savings remain unmeasured.
+[Read the experiment and try the prompt →](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
+
 December 13, 2026 / The Autonomous Organization / Synthesis
 
 ### [The new software engineer engineers the system that writes the software.](https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html)

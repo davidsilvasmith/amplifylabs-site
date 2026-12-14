@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Why am I paying AI to read thousands of lines of compiler output? | Amplify Labs AI</title>
+  <meta name="description" content="EXPERIMENT IN PROGRESS: Testing a deterministic output filter between noisy engineering commands and AI agents. Early controlled byte measurements only—token, cost, and SSD savings remain unmeasured.">
+  <meta name="theme-color" content="#060a36">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why am I paying AI to read thousands of lines of compiler output?">
+  <meta property="og:description" content="Experiment in progress: putting a deterministic output filter between noisy engineering commands and AI models. Controlled byte tests so far; real campaign savings unmeasured.">
+  <meta property="og:url" content="https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html">
+  <meta property="og:image" content="https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Conceptual diagram showing an engineering command routed through a deterministic procedural filter that sends compact facts to AI while keeping a bounded private diagnostic log for targeted follow-up reads.">
+  <meta property="article:published_time" content="2026-12-14">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why am I paying AI to read thousands of lines of compiler output?">
+  <meta name="twitter:description" content="Experiment in progress: putting a deterministic output filter between noisy builds/tests and AI agents.">
+  <meta name="twitter:image" content="https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../lab.css">
+  <link rel="canonical" href="https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html">
+  <script defer src="/analytics.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why am I paying AI to read thousands of lines of compiler output?","description":"Experiment in progress: testing a deterministic output filter between high-volume engineering commands and AI coding agents. Early controlled output-byte measurements only.","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","@id":"https://amplifylabsai.com/#organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html"},"image":"https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg","inLanguage":"en-US"}</script>
+  <style>
+    .exp-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:6px 13px;border-radius:999px;background:rgba(66,215,233,.14);border:1px solid #42d7e9;color:#9cf0ff;font-family:var(--mono);font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+    .series-figure{margin:28px 0;padding:clamp(16px,3vw,28px);background:var(--white);border:1px solid var(--line);border-radius:8px}
+    .series-figure h3{margin:0 0 14px;font-size:1.18rem}
+    .series-figure figcaption{font-size:.86rem;line-height:1.55;color:var(--muted);margin-top:16px}
+    .filter-diagram{background:#09143e;color:#eef4ff;border:1px solid #2b4a8c;border-radius:8px;padding:18px}
+    .filter-flow{display:flex;align-items:stretch;gap:10px;list-style:none;margin:0;padding:0}
+    .filter-step{flex:1;min-width:0;background:#13235c;border:1px solid #496cb5;border-radius:6px;padding:12px 13px;display:flex;flex-direction:column;justify-content:center}
+    .filter-step.is-filter{background:#14327a;border-color:#42d7e9}
+    .filter-step.is-ai{background:#193b8f;border-color:#7fd4f7}
+    .filter-tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:#7cc5e4;margin-bottom:4px}
+    .filter-title{font-weight:700;font-size:.96rem;color:#ffffff;line-height:1.3}
+    .filter-sub{font-size:.82rem;color:#c8daf8;margin-top:4px;line-height:1.38}
+    .filter-arrow{display:flex;align-items:center;justify-content:center;color:#5ec8f2;font-weight:700;font-size:1.15rem;flex:0 0 auto}
+    .filter-arrow-mobile{display:none}
+    .filter-branch{margin-top:12px;display:grid;grid-template-columns:1fr 2fr;gap:10px;align-items:center}
+    .filter-branch-spacer{font-family:var(--mono);font-size:.8rem;color:#8cb8df;text-align:right;padding-right:6px}
+    .filter-branch-box{background:#0d1844;border:1px dashed #4d78ba;border-radius:6px;padding:10px 13px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+    .filter-branch-box strong{font-size:.9rem;color:#eef4ff}
+    .filter-branch-box span{font-size:.82rem;color:#b8d0f2}
+    .small-multiples{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .sm-card{background:#0b123b;color:#eef4ff;border:1px solid #35447a;border-radius:8px;padding:16px}
+    .sm-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px;margin-bottom:12px}
+    .sm-title{font-weight:700;font-size:1rem;color:#ffffff}
+    .sm-scale{font-family:var(--mono);font-size:.72rem;color:#8ecae6;white-space:nowrap}
+    .sm-row{margin-bottom:10px}
+    .sm-row:last-of-type{margin-bottom:8px}
+    .sm-label{display:flex;justify-content:space-between;font-size:.84rem;color:#dbe8ff;margin-bottom:4px}
+    .sm-track{height:14px;background:#162354;border-radius:4px;overflow:hidden}
+    .sm-bar-raw{height:100%;width:100%;background:#5c8be6;border-radius:4px}
+    .sm-bar-filtered{height:100%;background:#42d7e9;border-radius:4px}
+    .sm-note{font-size:.78rem;color:#9fc2e6;margin-top:8px;line-height:1.4}
+    .evidence-table{width:100%;border-collapse:collapse;font-size:.92rem;text-align:left;margin-top:20px}
+    .evidence-table caption{text-align:left;font-weight:700;font-size:1.05rem;margin-bottom:10px;color:var(--ink)}
+    .evidence-table th,.evidence-table td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+    .evidence-table thead th{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid #9aa8c7}
+    .evidence-table tbody th{font-weight:700;color:var(--ink)}
+    .evidence-table tbody tr:last-child th,.evidence-table tbody tr:last-child td{border-bottom:0}
+    .series-links li{margin:0 0 10px}
+    @media(max-width:720px){
+      .filter-flow{flex-direction:column;gap:8px}
+      .filter-arrow-desktop{display:none}
+      .filter-arrow-mobile{display:inline}
+      .filter-branch{grid-template-columns:1fr;gap:4px}
+      .filter-branch-spacer{text-align:left;padding-right:0}
+      .small-multiples{grid-template-columns:1fr}
+      .evidence-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+      .evidence-table,.evidence-table caption,.evidence-table tbody,.evidence-table tr,.evidence-table th,.evidence-table td{display:block;width:100%}
+      .evidence-table tr{border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:12px;background:var(--paper)}
+      .evidence-table tr:last-child{margin-bottom:0}
+      .evidence-table tbody th{padding:0 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px;font-size:1rem}
+      .evidence-table td{padding:5px 0;border-bottom:0}
+      .evidence-table td::before{content:attr(data-label) ": ";font-weight:700;color:var(--ink)}
+    }
+  </style>
+<link rel="alternate" type="text/markdown" href="https://amplifylabsai.com/blog/ai-agent-command-output-experiment.md"><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'" data-generated="discovery"><meta name="referrer" content="strict-origin-when-cross-origin" data-generated="discovery"></head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+      <div class="links">
+        <a href="../index.html#work">Research</a>
+        <a href="../research/state-of-ai.html">State of AI</a>
+        <a href="../services.html">Work with us</a>
+        <a href="../about.html">About</a>
+        <a href="../tools.html">Free tools</a>
+        <a href="../blog/index.html">Insights</a>
+        <a class="navcta" href="../contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="detail-hero">
+      <div class="wrap">
+        <a class="crumb" href="index.html#autonomous-organization">← The Autonomous Organization</a>
+        <span class="eyebrow">Field Notes / Experiment in progress · December 14, 2026</span>
+        <div class="exp-badge">Experiment in progress</div>
+        <h1>Why am I paying AI to read thousands of lines of compiler output?</h1>
+        <p><strong>Status:</strong> Active engineering experiment. We measured terminal output bytes on two controlled workloads—not yet real-run tokens, runtime, cost, or SSD-write savings.</p>
+        <p>By David Silva Smith · Amplify Labs AI · AI-assisted writing · <time datetime="2026-12-14">December 14, 2026</time></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap detail">
+        <article class="detail-copy">
+          <p>I use AI agents to do real engineering work, including building and testing Linux software for <a href="../research/mobile-computing.html">OmaMobile</a>. A kernel compilation can produce an extraordinary amount of terminal output. Most of it is evidence that something routine happened successfully.</p>
+          <p>The agent usually needs to know four things: whether the build worked, where it failed, which warnings matter and what to investigate next. Why make an expensive reasoning model read all the rest?</p>
+          <p>This experiment started with a different concern: my computer's solid-state drive. Developers had reported excessive disk writes in Google's Antigravity coding agent. Rather than assume the same problem was happening on my machine, I checked my Linux workstation.</p>
+          <p>The drive reported only 3% of its estimated endurance consumed and healthy self-monitoring status, but it recorded 18.112 GB of host writes over 3,517 seconds (roughly 59 minutes)—about 5.15 MB/s across the entire drive. A short process-level sample showed Antigravity processes contributing roughly 1.1 MB/s of recent writes; I did not establish that Antigravity caused all device writes or reproduce the severe every-second background-log rewrite described by other developers. The <a href="https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749" rel="noopener noreferrer">December 14 developer forum report</a> describes its author's separate Linux observations, not our replication or a confirmed vendor fix.</p>
+          <p>Checking the disk got me thinking beyond storage.</p>
+
+          <h2 id="boring-part">What if we make the computer do the boring part?</h2>
+          <p>A compiler is already very good at compiling code. A test runner already knows how many tests passed. Ordinary software can count lines, classify known diagnostic patterns, retain errors from the beginning of a long run, strip noisy progress-bar redraws and cap output by bytes. None of that requires a frontier AI model.</p>
+          <p>Our experiment puts a small deterministic procedural filter between high-volume commands and the AI agent. Commands still execute normally. A private, size-limited rotating log retains diagnostic history while the agent receives compact facts: the real exit status, concise pattern-matched counts or parsed test totals, early errors and warnings, a deduplicated bounded tail, suppressed byte count and a reference for targeted follow-up.</p>
+          <p>Just as important are the guardrails. When a tool emits structured machine-readable output that a task needs, preserve that instead of forcing every command into one template. Do not wrap interactive, credential, or device-lock workflows. Never mask a nonzero exit code or assume a truncated log contains everything.</p>
+
+          <figure class="series-figure" aria-labelledby="filter-diagram-title">
+            <h3 id="filter-diagram-title">How the procedural output filter works (conceptual diagram)</h3>
+            <div class="filter-diagram" role="img" aria-label="Conceptual workflow diagram. Primary path: high-volume command executes normally, passes through a deterministic procedural filter that counts, classifies, redacts and byte-caps output, and sends compact facts to the AI model including exit status, early errors, bounded tail and log reference. Parallel branch: raw output streams to a bounded private diagnostic log on disk for targeted follow-up reads only when needed.">
+              <ol class="filter-flow">
+                <li class="filter-step">
+                  <span class="filter-tag">01 · Command</span>
+                  <span class="filter-title">Build, test, or transfer</span>
+                  <span class="filter-sub">Runs normally; can emit thousands of routine lines</span>
+                </li>
+                <li class="filter-arrow"><span class="filter-arrow-desktop">→</span><span class="filter-arrow-mobile">↓</span></li>
+                <li class="filter-step is-filter">
+                  <span class="filter-tag">02 · Procedural filter</span>
+                  <span class="filter-title">Deterministic summary</span>
+                  <span class="filter-sub">Preserves exit code, counts, early errors, and a byte-capped tail</span>
+                </li>
+                <li class="filter-arrow"><span class="filter-arrow-desktop">→</span><span class="filter-arrow-mobile">↓</span></li>
+                <li class="filter-step is-ai">
+                  <span class="filter-tag">03 · Model context</span>
+                  <span class="filter-title">Compact facts to AI</span>
+                  <span class="filter-sub">Key diagnostics and reference ID without flooding context</span>
+                </li>
+              </ol>
+              <div class="filter-branch">
+                <div class="filter-branch-spacer">Parallel branch ↳</div>
+                <div class="filter-branch-box">
+                  <strong>Bounded private diagnostic log</strong>
+                  <span>Size-limited rotating history; targeted read only when needed</span>
+                </div>
+              </div>
+            </div>
+            <figcaption>Conceptual architecture illustration, not a live dashboard. The wrapper acts only on commands routed through it and does not alter vendor-internal logging or conversation storage.</figcaption>
+          </figure>
+
+          <h2 id="early-tests">Two small tests, not a victory lap</h2>
+          <p>On December 14, 2026, our internal engineering agent tested the same command workloads with and without the procedural output filter:</p>
+          <ul>
+            <li><strong>Controlled GCC compiler fixture:</strong> a deliberately generated test file producing 3,000 compiler warnings and 1 error (not a real kernel build). Terminal output sent to the caller dropped from <strong>752,077 bytes</strong> to <strong>3,633 bytes</strong> (0.5% retained, 99.5% reduced). Exit status <code>1</code> was preserved, and the filter's pattern-matched counts matched the fixture's 1 error and 3,000 warnings.</li>
+            <li><strong>Verbose Python unittest run:</strong> an internal test suite run (113 unit tests). Output dropped from <strong>18,446 bytes</strong> to <strong>5,296 bytes</strong> (28.7% retained, 71.3% reduced), while keeping the parsed test summary intact.</li>
+          </ul>
+          <p>Across the helper, prototype hook and bootstrap source checks, 63 unit tests passed (including 38 filter-specific cases covering early failures followed by 200,000 repeated lines, a 3 MB single line, carriage-return progress updates, signal preservation, secret redaction, disk-full rotation failures and bounded reads).</p>
+
+          <figure class="series-figure" aria-labelledby="evidence-chart-title">
+            <h3 id="evidence-chart-title">Controlled workload measurements: normalized output retained</h3>
+            <div class="small-multiples" role="img" aria-label="Small multiples bar chart on separate workload scales. Controlled GCC compiler fixture (raw scale 752,077 bytes): 100% raw versus 0.5% retained (3,633 bytes filtered). Verbose Python unittest run (raw scale 18,446 bytes): 100% raw versus 28.7% retained (5,296 bytes filtered). Output bytes only, not tokens or runtime.">
+              <div class="sm-card">
+                <div class="sm-head">
+                  <span class="sm-title">Compiler fixture (GCC)</span>
+                  <span class="sm-scale">Scale: 0–752,077 B</span>
+                </div>
+                <div class="sm-row">
+                  <div class="sm-label"><span>Raw output </span><span>100.0% · 752,077 B</span></div>
+                  <div class="sm-track"><div class="sm-bar-raw"></div></div>
+                </div>
+                <div class="sm-row">
+                  <div class="sm-label"><span>Filtered output </span><span>0.5% · 3,633 B</span></div>
+                  <div class="sm-track"><div class="sm-bar-filtered" style="width:1.5%" title="0.48% retained (drawn at 1.5% minimum visible width)"></div></div>
+                </div>
+                <p class="sm-note">Deliberate 3,000 warnings + 1 error fixture (not a kernel build). Exit 1 preserved.</p>
+              </div>
+              <div class="sm-card">
+                <div class="sm-head">
+                  <span class="sm-title">Automated test run</span>
+                  <span class="sm-scale">Scale: 0–18,446 B</span>
+                </div>
+                <div class="sm-row">
+                  <div class="sm-label"><span>Raw output </span><span>100.0% · 18,446 B</span></div>
+                  <div class="sm-track"><div class="sm-bar-raw"></div></div>
+                </div>
+                <div class="sm-row">
+                  <div class="sm-label"><span>Filtered output </span><span>28.7% · 5,296 B</span></div>
+                  <div class="sm-track"><div class="sm-bar-filtered" style="width:28.7%"></div></div>
+                </div>
+                <p class="sm-note">Verbose Python unittest run (113 tests). Parsed summary preserved.</p>
+              </div>
+            </div>
+
+            <table class="evidence-table">
+              <caption>December 14, 2026 controlled workload measurements (same command, raw vs. filtered)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Controlled workload</th>
+                  <th scope="col">Raw output</th>
+                  <th scope="col">Filtered output</th>
+                  <th scope="col">Retained / reduced</th>
+                  <th scope="col">What it does not prove</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Compiler fixture (3,000 warnings, 1 error)</th>
+                  <td data-label="Raw output">752,077 bytes</td>
+                  <td data-label="Filtered output">3,633 bytes (exit 1 preserved)</td>
+                  <td data-label="Retained / reduced">0.5% retained (99.5% reduced)</td>
+                  <td data-label="What it does not prove">Synthetic fixture, not a real kernel build; not tokens, runtime, or cost savings</td>
+                </tr>
+                <tr>
+                  <th scope="row">Verbose Python unittest run (113 tests)</th>
+                  <td data-label="Raw output">18,446 bytes</td>
+                  <td data-label="Filtered output">5,296 bytes (summary intact)</td>
+                  <td data-label="Retained / reduced">28.7% retained (71.3% reduced)</td>
+                  <td data-label="What it does not prove">Single small test suite; not a representative autonomous campaign benchmark</td>
+                </tr>
+              </tbody>
+            </table>
+            <figcaption>Each panel normalizes a workload to 100% of its own raw byte count (separate scales: 752,077 B vs. 18,446 B; the 0.48% compiler bar is drawn at minimum visible stroke width). Byte counts are not model tokens, dollar costs, speedups, or SSD write reductions.</figcaption>
+          </figure>
+
+          <p class="note"><strong>Important boundary:</strong> Source-tested profiles are not universal automatic enforcement. Broad deployment, automatic integration into our kernel build workflow and savings on live multi-session agent runs have not been verified as of this writing. A command wrapper only filters commands routed through it—it does not repair a vendor's internal conversation database or background logging implementation.</p>
+
+          <h2 id="bigger-opportunity">The bigger opportunity</h2>
+          <p>This fits directly into a broader lesson from operating multi-agent workflows: <a href="engineering-the-ai-engineering-system.html">the new software engineer engineers the system that writes the software</a>. A build command should return its outcome and important diagnostics. A test suite should provide pass/fail counts and actionable failures. A file transfer should report meaningful progress. A long-running service check should surface changes that deserve attention.</p>
+          <p>The next phase of this experiment is comparing comparable real engineering runs with and without bounded output filtering:</p>
+          <ul>
+            <li>Input and output tokens where observable</li>
+            <li>Wall-clock completion time and retry frequency</li>
+            <li>Correctness and how often agents need targeted reads of the retained log</li>
+            <li>Memory usage, actual disk-write rates and cost where measurable</li>
+          </ul>
+          <p>A useful result requires preserving engineering quality. Less text is not a win if an AI misses an early warning and ships broken software. Some difficult debugging tasks will still require reading deeper slices of the retained log on demand.</p>
+
+          <h2 id="try-this">Try this with your AI coding agent</h2>
+          <p>You do not need our internal software to test the idea. Add a clear instruction like this to your agent prompt or project rules, then test the same safe command with and without filtering to verify it keeps what matters:</p>
+          <div class="list-panel">
+            <p id="editorial-prompt">Before running a verbose build, test, transfer, or log-follow command, use deterministic output filtering where safe. Preserve the real command exit status, report pass/fail counts when reliably available, retain meaningful errors and warnings including early failures, and return a small byte-bounded diagnostic tail. Keep a private size-limited log with a reference for targeted follow-up. Do not hide failures, discard required machine-readable output, change interactive commands, or claim success when output is incomplete. Measure raw versus filtered output on the same safe workload, and check that the result is equally useful.</p>
+            <button class="button outline" type="button" data-editorial-copy="editorial-prompt" hidden>Copy prompt</button>
+            <span role="status" style="display:block;font-size:.85rem;margin-top:6px"></span>
+          </div>
+          <p>To check whether it helps in your own workflow, pick a noisy test or compiler run that reliably produces hundreds of lines. Inspect the filtered summary alongside the full log once to verify early warnings, error line numbers and exit codes survive intact.</p>
+
+          <h2 id="experiment-status">Experiment in progress: what we still do not know</h2>
+          <p><strong>This remains an experiment in progress.</strong> I do not know yet how much procedural output filtering saves in real model tokens, disk wear, dollar cost, or engineering time across an actual multi-hour coding campaign. Measuring those live runs—and verifying that diagnostic accuracy stays just as high—is the next step.</p>
+          <p>AI can reason about the interesting problems. The goal is to let ordinary software handle the predictable ones.</p>
+
+          <section class="list-panel" aria-labelledby="next-steps-title">
+            <h2 id="next-steps-title" style="margin-top:0">Follow the experiment as results come in</h2>
+            <p>Subscribe to <strong>One Minute AI</strong> for practical experiments, measured lessons and techniques you can use right away—or explore our broader engineering orchestration research.</p>
+            <div class="actions">
+              <a class="button darkbutton" href="../newsletter.html">Subscribe to One Minute AI →</a>
+              <a class="button outline" href="../research/orchestration.html">Explore engineering orchestration research →</a>
+            </div>
+          </section>
+
+          <p class="note"><strong>Research status &amp; disclosure:</strong> Experiment in progress. AI-assisted writing based on David Silva Smith's documented December 14, 2026 workstation disk-write audit and measured internal command-filter tests. Byte-reduction tests are from two controlled workloads, not a representative autonomous campaign benchmark or a claim of lower token bills, faster runtime, or reduced SSD wear in production. The linked <a href="https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749" rel="noopener noreferrer">Google AI developer forum thread</a> reflects its author's separate Linux report, not our replication or a confirmed vendor fix.</p>
+        </article>
+
+        <aside class="sidebar">
+          <span class="eyebrow">Experiment in progress</span>
+          <h3>Let ordinary software handle the noisy output.</h3>
+          <p>Early controlled byte tests: 99.5% fewer bytes on a compiler fixture, 71.3% fewer on a unit-test suite. Real campaign token and disk-wear measurements pending.</p>
+          <h3>In this field note</h3>
+          <ol>
+            <li><a href="#boring-part">Make the computer do the boring part</a></li>
+            <li><a href="#early-tests">Two small controlled tests</a></li>
+            <li><a href="#bigger-opportunity">What we are testing next</a></li>
+            <li><a href="#try-this">Copyable agent prompt</a></li>
+            <li><a href="#experiment-status">Experiment status &amp; unknowns</a></li>
+          </ol>
+          <h3>Related research</h3>
+          <ul class="series-links">
+            <li><a href="engineering-the-ai-engineering-system.html">The new software engineer engineers the system that writes the software. →</a></li>
+            <li><a href="pstack-ai-engineering-experiment.html">More AI isn't always better AI: we tested Pstack.</a></li>
+            <li><a href="../research/orchestration.html">Autonomous Engineering &amp; Orchestration →</a></li>
+            <li><a href="index.html#autonomous-organization">The Autonomous Organization series →</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+          <p>Independent applied AI research and engineering. Based in Michigan. Built for the real world.</p>
+        </div>
+        <div class="footlinks">
+          <a href="../tools.html">Free tools</a>
+          <a href="../index.html#work">Projects</a>
+          <a href="../research/state-of-ai.html">Business research</a>
+          <a href="../services.html">Collaborate</a>
+          <a href="../blog/index.html">Insights</a>
+          <a href="mailto:hello@amplifylabsai.com">Email us</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amplify Labs AI. Research illustrations are conceptual, not live dashboards or private data.</div>
+    </div>
+  </footer>
+
+  <script defer src="../lab.js"></script>
+  <script>(function(){if(!navigator.clipboard||!navigator.clipboard.writeText)return;document.querySelectorAll('[data-editorial-copy]').forEach(function(b){var p=document.getElementById(b.getAttribute('data-editorial-copy')),s=b.nextElementSibling;if(!p||!s)return;b.hidden=false;b.addEventListener('click',function(){navigator.clipboard.writeText(p.textContent.trim()).then(function(){s.textContent='Prompt copied.';},function(){s.textContent='Select the text and copy it manually.';});});});})();</script>
+</body>
+</html>
