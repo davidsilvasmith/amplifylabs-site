@@ -39,9 +39,9 @@ What we're learning about organizing AI to accomplish ambitious objectives: real
 
 December 14, 2026 / Field Notes / Experiment in progress
 
-### [Why am I paying AI to read thousands of lines of compiler output?](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
-[![Conceptual diagram showing a high-volume engineering command routed through a deterministic procedural filter to send compact facts to AI while keeping a bounded private diagnostic log.](https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg)](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
-**EXPERIMENT IN PROGRESS:** Testing a deterministic filter between high-volume builds or tests and AI models. Two controlled output-byte tests are measured so far; real campaign token, runtime, cost, and SSD-write savings remain unmeasured.
+### [Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
+[![Conceptual diagram showing an engineering command routed through a deterministic procedural filter: clean passing tests return minimal PASS status while failures, anomalies, and compiler errors send bounded actionable facts to AI alongside a private diagnostic log.](https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg)](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
+**EXPERIMENT IN PROGRESS:** Separating Google Antigravity token usage, quota drain, and disk writes, and testing deterministic output filtering so AI only reads failing tests and compiler errors. Pre-refinement byte baseline only; real campaign token, quota, and SSD-write savings remain unmeasured.
 [Read the experiment and try the prompt →](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html)
 
 December 13, 2026 / The Autonomous Organization / Synthesis
