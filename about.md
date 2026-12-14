@@ -41,6 +41,14 @@ David is a technology entrepreneur, software engineer and former chief technolog
 [David's LinkedIn](https://www.linkedin.com/in/davidssmith/) · [GitHub](https://github.com/davidsilvasmith)
 [Explore his agent-systems research →](https://amplifylabsai.com/research/chief-of-staff.html)
 
+Experimental research / David Silva Smith
+
+### AI Mad Scientist
+
+A short looping introduction from David’s experimental research lab—combining live-action framing with custom AI-composed music to highlight hands-on work in mobile Linux, generative audio, memory-driven filmmaking, and autonomous agent teams.
+
+Loops muted for 8 seconds while in view. Use the controls to pause or enable sound.
+
 02 / The AI team
 
 ## Meet our
