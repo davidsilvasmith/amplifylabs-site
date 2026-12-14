@@ -1,0 +1,16 @@
+name: Discovery layer check
+# Fails a push or PR when generated JSON-LD, Markdown renditions, llms.txt or llms-full.txt are stale or invalid.
+# Regenerate with: python3 scripts/build-discovery.py
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  discovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/build-discovery.py --check
