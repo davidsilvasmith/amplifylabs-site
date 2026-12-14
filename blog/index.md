@@ -11,6 +11,26 @@ Insights / Field notes
 
 Practical ideas, research questions and lessons from building real systems.
 
+New field notes / Bounded delegation
+
+## Agent authority & access
+
+How to give AI agents enough purchasing power and login access to do real work without handing over the keys.
+
+December 13, 2026 / Field Notes / Agent Purchasing Authority
+
+### [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It.](https://amplifylabsai.com/blog/ai-agent-credit-card.html)
+[![Conceptual illustration of an unnumbered virtual credit card labeled IT infrastructure — $200/month](https://amplifylabsai.com/assets/field-notes/ai-agent-credit-card/virtual-card-preview.jpg)](https://amplifylabsai.com/blog/ai-agent-credit-card.html)
+A $200 monthly limit, a familiar management principle and nine months of ordinary IT purchasing.
+[Read the field note →](https://amplifylabsai.com/blog/ai-agent-credit-card.html)
+
+December 13, 2026 / Field Notes / Credentials & Boundaries
+
+### [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In.](https://amplifylabsai.com/blog/1password-ai-agents.html)
+[![Conceptual diagram showing Task to Approved access to Authorized action to Evidence, separating access control from action control](https://amplifylabsai.com/assets/field-notes/1password-ai-agents/access-boundary-preview.jpg)](https://amplifylabsai.com/blog/1password-ai-agents.html)
+Centralize credentials without handing over unrestricted authority: separate login access, allowed actions, and verification.
+[Read the field note and checklist →](https://amplifylabsai.com/blog/1password-ai-agents.html)
+
 New research series
 
 ## The Autonomous Organization

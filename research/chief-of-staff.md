@@ -31,6 +31,8 @@ Continuity is a systems-engineering problem, not simply a bigger model. Successf
 
 [Read our December field notes: seven lessons from managing an autonomous AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
 
+[Read about bounded purchasing authority ($200/month virtual card) →](https://amplifylabsai.com/blog/ai-agent-credit-card.html) · [Separating login access from action permissions with 1Password →](https://amplifylabsai.com/blog/1password-ai-agents.html)
+
 ### Relationship memory and communication
 
 The system's relationship layer turns eligible historical conversation records into private, dated and identity-resolved facts. Authorized communication workflows use this context to prepare individual text messages and verify actual thread outcomes. Other specialists can use appropriate computer interfaces across devices.

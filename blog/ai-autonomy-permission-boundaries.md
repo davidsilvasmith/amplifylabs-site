@@ -75,6 +75,10 @@ Field experiments in organizing AI around real objectives, evidence and responsi
 
 - [When your AI team stops working, who notices?](https://amplifylabsai.com/blog/who-manages-the-ai-manager.html)
 
+- [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It.](https://amplifylabsai.com/blog/ai-agent-credit-card.html)
+
+- [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In.](https://amplifylabsai.com/blog/1password-ai-agents.html)
+
 [Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
 
 [All articles in this series →](https://amplifylabsai.com/blog/index.html#autonomous-organization)

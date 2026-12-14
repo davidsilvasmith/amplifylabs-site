@@ -89,6 +89,8 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 - [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries.md): A real autonomous engineering example shows how to combine useful independent work with human authorization for consequential actions.
 - [Don't just explain it. Point to it.](https://amplifylabsai.com/blog/ai-photo-annotations.md): A stubborn pocket door, a tip from my wife, and a surprisingly useful way to get better answers from AI.
 - [The new software engineer engineers the system that writes the software.](https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.md): AI can write the code. Someone still has to make the engineering organization work. Here is what I have actually had to learn from operating an AI engineering system.
+- [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It.](https://amplifylabsai.com/blog/ai-agent-credit-card.md): A $200 monthly limit, a familiar management principle and nine months of ordinary IT purchasing.
+- [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In.](https://amplifylabsai.com/blog/1password-ai-agents.md): An AI agent that hits a sign-in wall cannot finish real work. How to use a password manager like 1Password while keeping login access, allowed actions, and verification separate.
 
 ## Programs
 
