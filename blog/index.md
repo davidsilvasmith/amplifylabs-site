@@ -108,7 +108,7 @@ December 15, 2026 / Field Notes / OmaMobile
 
 ### [A different kind of smartphone: what we accomplished in seven days](https://amplifylabsai.com/blog/omamobile-first-week.html)
 [![Card titled A different kind of smartphone: what we accomplished in seven days, with three timeline pills (Dec 3, Dec 4–8, Dec 9) and a photo of the Pixel phone facing a laptop camera.](https://amplifylabsai.com/assets/field-notes/omamobile-first-week/first-week-preview.jpg)](https://amplifylabsai.com/blog/omamobile-first-week.html)
-What if your phone worked the way you wanted it to? How we took a working Pixel 11 Pro XL from a blank screen on experimental software to a working prototype in seven days—and what business leaders can learn from it.
+A perfectly good Android phone, seven days of difficult engineering, and a real Linux desktop. What the experiment reveals about customizable phones and coordinated AI teams.
 [Read the field note →](https://amplifylabsai.com/blog/omamobile-first-week.html)
 
 December 13, 2026 / One Minute AI / Everyday problem-solving
