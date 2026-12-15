@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/02/roundtable-ai-marketing-tools/
 description: "Artificial Intelligence (AI_ is reshaping how we think about launching, managing, and scaling startups."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)February 17, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)February 17, 2023 / From the archive
 
 # Roundtable: AI Marketing Tools
 

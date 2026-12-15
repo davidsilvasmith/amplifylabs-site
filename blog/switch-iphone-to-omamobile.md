@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?"
-url: https://amplifylabsai.com/blog/switch-iphone-to-omamobile.html
+url: https://amplifylabsai.com/blog/switch-iphone-to-omamobile
 description: "A safe migration checklist for contacts, photos, messages, passwords, carrier service and apps when exploring an experimental Linux-based Pixel phone."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Switching phones / Data migration / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Switching phones / Data migration / December 11, 2026
 
 # Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?
 
@@ -47,7 +47,7 @@ For the experimental Pixel 11 Pro XL pilot, the first step is to identify the da
 
 ## What our photo migration research has already taught us
 
-In a separate internal media-archive migration, our published [photo intelligence research](https://amplifylabsai.com/research/photo-intelligence.html) records more than 80,000 active assets, matching hashes on sampled original files, and a later repair of 200 dates that preserved the originals. These are measurements from an archive project, not a completed migration to OmaMobile or proof that every photograph was transferred.
+In a separate internal media-archive migration, our published [photo intelligence research](https://amplifylabsai.com/research/photo-intelligence) records more than 80,000 active assets, matching hashes on sampled original files, and a later repair of 200 dates that preserved the originals. These are measurements from an archive project, not a completed migration to OmaMobile or proof that every photograph was transferred.
 
 That experience changes how we would approach phone onboarding. We would reconcile source and destination counts by data type, sample original files for integrity, open actual photos and message attachments, and verify that key dates and albums remain usable before changing anything on the source device. An import counter is not sufficient. For messages, contacts, authentication and carrier service we would define separate acceptance checks. We have no verified complete iPhone-to-OmaMobile migration result to publish. Keep the original phone operational until each critical check passes.
 
@@ -75,11 +75,11 @@ Status checked December 11, 2026. Upstream device support and pilot terms may ch
 
 ## Related guides
 
-- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
-- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge.html)
+- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge)
 
-- [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives.html)
+- [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives)
 
 Personalized mobile computing
 
@@ -91,8 +91,8 @@ A phone that can adapt to its owner's needs, not just execute a predefined list 
 
 Google Pixel 11 Pro XL · experimental secondary device · active research.
 
-[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing.html)
+[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing)
 
-[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 [Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=switch-iphone-to-omamobile#editions)

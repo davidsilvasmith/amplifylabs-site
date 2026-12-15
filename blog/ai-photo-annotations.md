@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Don't just explain it. Point to it."
-url: https://amplifylabsai.com/blog/ai-photo-annotations.html
+url: https://amplifylabsai.com/blog/ai-photo-annotations
 description: "A stubborn pocket door, a tip from my wife, and a surprisingly useful way to get better answers from AI."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html#everyday-ai)One Minute AI / Everyday problem-solving / December 13, 2026
+[← All insights](https://amplifylabsai.com/blog/#everyday-ai)One Minute AI / Everyday problem-solving / December 13, 2026
 
 # Don't just explain it. Point to it.
 
@@ -58,15 +58,15 @@ Sometimes a better AI answer isn’t more words. It’s an arrow in the right pl
 
 We share practical ways to use AI in everyday life and at work. Try a new technique, not just a new tool.
 
-[Get free One Minute AI tips →](https://amplifylabsai.com/newsletter.html)[Explore working with Amplify Labs AI →](https://amplifylabsai.com/services.html)
+[Get free One Minute AI tips →](https://amplifylabsai.com/newsletter)[Explore working with Amplify Labs AI →](https://amplifylabsai.com/services)
 
 **How this article was created:** Based on David’s December 12, 2026 repair attempt and Julie’s reported tip; AI-assisted writing. No repair outcome or medical finding is claimed. The before photo is original; the after image is a labeled recreation of the annotation, as explained above.
 
 ## Related
 
-- [Giving AI eyes: when the screen is still black](https://amplifylabsai.com/blog/giving-ai-eyes.html)
+- [Giving AI eyes: when the screen is still black](https://amplifylabsai.com/blog/giving-ai-eyes)
 
-- [New to AI? Don’t learn prompts. Try these three real tasks.](https://amplifylabsai.com/blog/start-using-ai-three-practical-tasks.html)
+- [New to AI? Don’t learn prompts. Try these three real tasks.](https://amplifylabsai.com/blog/start-using-ai-three-practical-tasks)
 
 One Minute AI
 
@@ -74,4 +74,4 @@ One Minute AI
 
 When several things look alike, ask the AI to mark the exact one on your photo, then check the markup against the original.
 
-[Get One Minute AI tips →](https://amplifylabsai.com/newsletter.html)
+[Get One Minute AI tips →](https://amplifylabsai.com/newsletter)

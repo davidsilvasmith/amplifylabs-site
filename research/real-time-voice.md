@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Real-Time Voice Generation"
-url: https://amplifylabsai.com/research/real-time-voice.html
+url: https://amplifylabsai.com/research/real-time-voice
 description: "On-demand speech synthesis, multi-voice dialogue, live audio mixing, editorial checks and timestamped transcripts."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Media systems / Project 10
+[← All research](https://amplifylabsai.com/#work)Media systems / Project 10
 On-demand speech deployed · ongoing
 
 # Real-Time Voice Generation
@@ -47,7 +47,7 @@ David's assessment is that the biggest change was the improvement in AI models a
 
 The practical lesson: revisit ideas that previously failed. As models become more capable, the cost and feasibility of connecting AI to everyday devices can change dramatically. The Family Cinema app is a working experiment, not a claim that general-purpose OpenClaw conversation through Alexa has been solved.
 
-[Explore Family Cinema →](https://amplifylabsai.com/research/cinematic-media.html#alexa-family-cinema)
+[Explore Family Cinema →](https://amplifylabsai.com/research/cinematic-media#alexa-family-cinema)
 
 ## What we are learning
 
@@ -57,7 +57,7 @@ Voice quality is a systems problem: synthesis, timing, factual accuracy, editori
 
 Benchmark time to first audio, generation speed relative to playback, interruption behavior, speaker consistency and perceived quality; explore responsive voice interfaces separately from broadcast narration.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -77,9 +77,9 @@ Live information services, accessible audio interfaces, narrated media, and inte
 
 ### Related research
 
-[Continuous intelligent broadcasting →](https://amplifylabsai.com/research/live-media.html)
+[Continuous intelligent broadcasting →](https://amplifylabsai.com/research/live-media)
 
-[Reimagining the smartphone →](https://amplifylabsai.com/research/mobile-computing.html)
+[Reimagining the smartphone →](https://amplifylabsai.com/research/mobile-computing)
 
 ### Research status
 

@@ -1,7 +1,7 @@
 <!-- discovery:md -->
 ---
 title: "Is this workflow worth automating?"
-url: https://amplifylabsai.com/tools.html
+url: https://amplifylabsai.com/tools
 description: "Estimate potential AI workflow time savings, account for human review, and prepare a measurable pilot. Free, no signup; runs locally in your browser."
 ---
 
@@ -21,7 +21,7 @@ One useful AI tip.
 
 Make AI more useful, one week at a time. Get a practical tip or ready-to-use prompt you can try in your own work. No hype, no homework.
 
-[Explore One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Explore One Minute AI →](https://amplifylabsai.com/newsletter)
 Free weekly newsletter. Confirm your email on our signup page. Unsubscribe at any time. First issue planned for January 1, 2027.
 
 Opportunity planner
@@ -68,4 +68,4 @@ Don't mistake a calculator estimate for an actual productivity improvement.
 
 Your experiment plan
 
-Have a workflow that is still impossible or a recurring problem that deserves a product? [Explore a business pilot.](https://amplifylabsai.com/services.html#pilot)
+Have a workflow that is still impossible or a recurring problem that deserves a product? [Explore a business pilot.](https://amplifylabsai.com/services#pilot)

@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/04/unlocking-gpt-4s-secrets-my-voyage-with-s
 description: "Preamble: This blog post was created as an experiment, with GPT-4 generating the text and Midjourney generating the images."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)April 22, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)April 22, 2023 / From the archive
 
 # Unlocking GPT-4’s Secrets: My Voyage with SuperPrompt and AI Innovation
 
@@ -17,7 +17,7 @@ December 11, 2026 / Retrospective
 
 The original article below was itself a GPT-4 and Midjourney experiment. I encountered SuperPrompt in the OpenAI Discord community, where Quicksilver shared a structured, iterative prompt builder; the original also credits WifiYoda. The idea was to use several expert perspectives, improve the instructions through conversation and then create the requested result.
 
-Three years later we still use the underlying idea. But a convincing simulated expert opinion is not evidence, and a long prompt is not a reliable operating system. The next step is to give the assistant actual sources, a definition of success, and a way to verify the work. Our [assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html) apply structured thinking to everyday decisions; our [agent orchestration research](https://amplifylabsai.com/research/orchestration.html) separates planning, execution and checking. The [Pstack experiment](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html) also illustrates why extra process must earn its cost.
+Three years later we still use the underlying idea. But a convincing simulated expert opinion is not evidence, and a long prompt is not a reliable operating system. The next step is to give the assistant actual sources, a definition of success, and a way to verify the work. Our [assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions) apply structured thinking to everyday decisions; our [agent orchestration research](https://amplifylabsai.com/research/orchestration) separates planning, execution and checking. The [Pstack experiment](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment) also illustrates why extra process must earn its cost.
 
 The historical post demonstrates that the method produced an article; it is not a controlled comparison proving that expert-role prompting improves accuracy or unlocks a model's full potential. Preserve the dated original as an artifact, but judge today's methods by measurable outcomes.
 
@@ -25,7 +25,7 @@ The historical post demonstrates that the method produced an article; it is not 
 
 For this meaningful task, identify the outcome and success criteria. Consider three relevant expert perspectives as simulated lenses, not real consultations. Compare distinct approaches and identify their assumptions. Check material facts against available sources; if you lack evidence, say so. Choose the simplest useful approach, produce the result, then review it against the criteria and correct material problems. Skip extra ceremony for simple tasks.
 
-Test it on a real low-risk request, comparing with a normal prompt on the same inputs. Judge accuracy, usefulness and time instead of the length of the response. [Get more practical AI tips each week →](https://amplifylabsai.com/newsletter.html)
+Test it on a real low-risk request, comparing with a normal prompt on the same inputs. Judge accuracy, usefulness and time instead of the length of the response. [Get more practical AI tips each week →](https://amplifylabsai.com/newsletter)
 
 New retrospective drafted and edited with AI from the public [April 22, 2023 Medium article](https://medium.com/ds-does/unlocking-gpt-4s-secrets-my-voyage-with-the-superprompt-and-ai-innovation-293f99d4062b) and linked Amplify Labs research. Original historical article follows, unchanged.
 

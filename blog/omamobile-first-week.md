@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "A different kind of smartphone: what we accomplished in seven days"
-url: https://amplifylabsai.com/blog/omamobile-first-week.html
+url: https://amplifylabsai.com/blog/omamobile-first-week
 description: "A new Pixel, seven days, a working Linux desktop. The real story of an AI engineering team, a stubborn black screen, and the business opportunity behind a phone built around its owner."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html) Field note / OmaMobile / December 15, 2026
+[← All insights](https://amplifylabsai.com/blog/) Field note / OmaMobile / December 15, 2026
 
 # A different kind of smartphone: what we accomplished in seven days
 
@@ -78,7 +78,7 @@ At that checkpoint, all 905 automated checks in our development test suite also 
 One of the most revealing moments was when the software thought the display was working and the actual phone disagreed. So we pointed a webcam at the phone. Now AI could inspect the physical result instead of relying solely on a software report.
 
  ![A Pixel 11 Pro XL phone on a tripod facing a laptop camera, connected by a blue cable during testing.](https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg)
-Our actual test setup (photograph by David Silva Smith): the phone faces a laptop camera so AI can observe what a person sees. This shows the setup, not the precise December 9 breakthrough. [Read how we gave AI eyes.](https://amplifylabsai.com/blog/giving-ai-eyes.html)
+Our actual test setup (photograph by David Silva Smith): the phone faces a laptop camera so AI can observe what a person sees. This shows the setup, not the precise December 9 breakthrough. [Read how we gave AI eyes.](https://amplifylabsai.com/blog/giving-ai-eyes)
 
 That is a lesson every business experimenting with AI can use. A system may report that it processed an invoice, updated a customer record, or completed a workflow. What matters is whether the invoice is actually recorded, the customer record is correct, or the intended work is done.
 
@@ -102,9 +102,9 @@ For investors, the seven days are evidence of the team's ability to move a diffi
 
 For business owners, the bigger question is worth asking now: which parts of your business would be worth redesigning if AI could help you build and maintain tools specifically for the way your team works?
 
-Have a mobile workflow that existing phones serve poorly? [Tell us about the problem.](https://amplifylabsai.com/contact.html) For more experiments in practical AI engineering, [follow One Minute AI](https://amplifylabsai.com/newsletter.html).
+Have a mobile workflow that existing phones serve poorly? [Tell us about the problem.](https://amplifylabsai.com/contact) For more experiments in practical AI engineering, [follow One Minute AI](https://amplifylabsai.com/newsletter).
 
-**Engineering details & disclosure:** See our [Pixel 11 Pro XL technical guide](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html) and the independent [OmaMobile project](https://omamobile.org/). Amplify Labs AI is an independent contributor, not affiliated with Google. Credit to Derek Ross, Adrien Lacombe, and upstream contributors. Written with AI assistance using dated engineering records.
+**Engineering details & disclosure:** See our [Pixel 11 Pro XL technical guide](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl) and the independent [OmaMobile project](https://omamobile.org/). Amplify Labs AI is an independent contributor, not affiliated with Google. Credit to Derek Ross, Adrien Lacombe, and upstream contributors. Written with AI assistance using dated engineering records.
 
  Prototype status
 
@@ -114,10 +114,10 @@ Temporary Linux prototype; installation, cellular service and everyday reliabili
 
 ### Continue reading
 
-- [Pixel 11 Pro XL guide →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+- [Pixel 11 Pro XL guide →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
-- [Giving AI eyes →](https://amplifylabsai.com/blog/giving-ai-eyes.html)
+- [Giving AI eyes →](https://amplifylabsai.com/blog/giving-ai-eyes)
 
-- [Mobile research →](https://amplifylabsai.com/research/mobile-computing.html)
+- [Mobile research →](https://amplifylabsai.com/research/mobile-computing)
 
-[All insights →](https://amplifylabsai.com/blog/index.html)
+[All insights →](https://amplifylabsai.com/blog/)

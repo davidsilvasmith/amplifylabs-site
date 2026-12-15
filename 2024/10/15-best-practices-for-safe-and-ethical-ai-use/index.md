@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2024/10/15-best-practices-for-safe-and-ethical-ai
 description: "Artificial Intelligence is transforming how we live, work, and create—no question about it."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)October 1, 2024 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)October 1, 2024 / From the archive
 
 # 15 Best Practices for Safe and Ethical AI Use
 

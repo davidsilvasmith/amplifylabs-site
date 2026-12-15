@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Reimagining the Smartphone"
-url: https://amplifylabsai.com/research/mobile-computing.html
+url: https://amplifylabsai.com/research/mobile-computing
 description: "Open-source contributions and physical-device experiments bringing native Linux to the Pixel 11 Pro XL."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Mobile systems / Project 03
+[← All research](https://amplifylabsai.com/#work)Mobile systems / Project 03
 Open-source engineering · ongoing
 
 # Reimagining the Smartphone
@@ -37,47 +37,47 @@ The longer-term research direction is a voice-first computer whose assistant can
 
 ## The vision in 30 seconds
 
-What if the best phone was the one you barely used? The OmaMobile concept film explores that idea with real family footage and documented agent outcomes, not a demonstration of finished handset capabilities. [Watch the teaser and explore how it was made →](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html)
+What if the best phone was the one you barely used? The OmaMobile concept film explores that idea with real family footage and documented agent outcomes, not a demonstration of finished handset capabilities. [Watch the teaser and explore how it was made →](https://amplifylabsai.com/blog/omamobile-teaser-making-of)
 
 ## What we are learning
 
 Hardware evidence outranks plausible code. Boot, display, input and connectivity need separate validation; full phone parity remains an open challenge.
 
-[Read our December field notes: seven lessons from managing an autonomous AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[Read our December field notes: seven lessons from managing an autonomous AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)
 
-**Related research:** [Real-time voice generation →](https://amplifylabsai.com/research/real-time-voice.html) · [Cross-device computer use →](https://amplifylabsai.com/research/cross-device-computing.html)
+**Related research:** [Real-time voice generation →](https://amplifylabsai.com/research/real-time-voice) · [Cross-device computer use →](https://amplifylabsai.com/research/cross-device-computing)
 
-[Giving AI eyes: how a webcam closed the physical verification loop →](https://amplifylabsai.com/blog/giving-ai-eyes.html)
+[Giving AI eyes: how a webcam closed the physical verification loop →](https://amplifylabsai.com/blog/giving-ai-eyes)
 
 ## Practical guides: make your phone work your way
 
 Start with the problem you want to solve. Our guides cover fixes for existing phones, the open-source project and the independent experimental Pixel 11 Pro XL pilot.
 
-- [Why does Siri call the wrong person? How to fix “Call Mom”](https://amplifylabsai.com/blog/siri-calls-wrong-person.html)
+- [Why does Siri call the wrong person? How to fix “Call Mom”](https://amplifylabsai.com/blog/siri-calls-wrong-person)
 
-- [How to stop annoying phone notifications without missing important calls](https://amplifylabsai.com/blog/stop-phone-notifications.html)
+- [How to stop annoying phone notifications without missing important calls](https://amplifylabsai.com/blog/stop-phone-notifications)
 
-- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice.html)
+- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice)
 
-- [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives.html)
+- [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives)
 
-- [A different kind of smartphone: what we accomplished in seven days](https://amplifylabsai.com/blog/omamobile-first-week.html)
+- [A different kind of smartphone: what we accomplished in seven days](https://amplifylabsai.com/blog/omamobile-first-week)
 
-- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
-- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile.html)
+- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile)
 
-- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge.html)
+- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge)
 
 ## December 13, 2026: measured performance progress
 
-On our experimental Pixel 11 Pro XL, a 60-second screen-on idle test recorded 92.48% processor utilization before a targeted user-interface change, 1.01% after the change, and 2.9% on a rebuilt test image. The team also recorded three successful short sleep/wake cycles with wireless reconnection and physical interface checks. Independent persistent installation, native cellular service and longer untethered battery endurance remain unverified. [Read the performance experiment and limitations →](https://amplifylabsai.com/blog/ai-idle-processor-reduction.html) · [Read the overnight field notes →](https://amplifylabsai.com/blog/ai-engineering-team-overnight.html)
+On our experimental Pixel 11 Pro XL, a 60-second screen-on idle test recorded 92.48% processor utilization before a targeted user-interface change, 1.01% after the change, and 2.9% on a rebuilt test image. The team also recorded three successful short sleep/wake cycles with wireless reconnection and physical interface checks. Independent persistent installation, native cellular service and longer untethered battery endurance remain unverified. [Read the performance experiment and limitations →](https://amplifylabsai.com/blog/ai-idle-processor-reduction) · [Read the overnight field notes →](https://amplifylabsai.com/blog/ai-engineering-team-overnight)
 
 ## Where it goes next
 
 Continue physical-device testing, close hardware support gaps and contribute maintainable changes upstream.
 
-[Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=mobile-research)[Discuss this research](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=mobile-research)[Discuss this research](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 

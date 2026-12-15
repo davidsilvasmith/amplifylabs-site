@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Local Models & Forensic Computing"
-url: https://amplifylabsai.com/research/local-model-research.html
+url: https://amplifylabsai.com/research/local-model-research
 description: "Compare local and cloud models, measure routing quality and resource constraints, and explore authorized local forensic investigation."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Agent systems / Project 14
+[← All research](https://amplifylabsai.com/#work)Agent systems / Project 14
 Experimental evaluations · not a production claim
 
 # Local Models & Forensic Computing
@@ -25,7 +25,7 @@ We have experimented with local language models and inexpensive decision classif
 
 Our creative research has included running Stable Diffusion and the DiffusionBee desktop application locally, exploring photorealism, stylized imagery, personalized portraits and iterative creative workflows. Across these experiments, our founder estimates that thousands of images were generated. The original output directories and generation metadata are still being inventoried; this is a reported scale of experimentation, not an audited count.
 
-A particularly memorable experiment was a personalized Hulk portrait shared publicly at the time. We are recovering the original artwork and generation settings before attributing it to a specific model or likeness-training technique. [Explore the creative project history →](https://amplifylabsai.com/blog/building-with-ai-2023-2026.html#personal-art)
+A particularly memorable experiment was a personalized Hulk portrait shared publicly at the time. We are recovering the original artwork and generation settings before attributing it to a specific model or likeness-training technique. [Explore the creative project history →](https://amplifylabsai.com/blog/building-with-ai-2023-2026#personal-art)
 
 ## Local language-model experimentation
 
@@ -57,7 +57,7 @@ Research should be willing to conclude that a smaller model adds no value on a p
 
 Develop representative held-out task sets, compare against rules and frontier models, and evaluate authorized forensic-analysis workflows against known evidence with reproducible results.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -81,9 +81,9 @@ Local creative production, private analysis, efficient model selection, authoriz
 
 ### Related research
 
-[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[Cross-device computer use →](https://amplifylabsai.com/research/cross-device-computing.html)
+[Cross-device computer use →](https://amplifylabsai.com/research/cross-device-computing)
 
 ### Research status
 

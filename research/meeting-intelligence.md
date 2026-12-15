@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Proactive Meeting Intelligence"
-url: https://amplifylabsai.com/research/meeting-intelligence.html
+url: https://amplifylabsai.com/research/meeting-intelligence
 description: "Calendar-aware preparation and asynchronous Muse research, with source-labeled observations feeding a private relationship memory."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Relationship systems / Project 13
+[← All research](https://amplifylabsai.com/#work)Relationship systems / Project 13
 Implemented research workflow
 
 # Proactive Meeting Intelligence
@@ -29,7 +29,7 @@ In May 2023, our founder began evaluating Rewind, a third-party Mac application 
 
 Rewind later became Limitless. Our founder preordered its wearable pendant in October 2023 and received a shipping confirmation in February 2025 as part of its early hardware rollout. These were evaluations of third-party products, not hardware or software developed by Amplify Labs AI.
 
-One practical lesson from the 2023 experiments was that continuously capturing everything can consume substantial storage without making all of that information equally valuable. Selective retention, searchable source excerpts, portable records and explicit consent for recording conversations are more important than accumulating a large archive. This helped shape the direction of our later [portable AI memory](https://amplifylabsai.com/blog/portable-ai-memory.html) and meeting intelligence research. Recordings and transcripts should be captured only with appropriate notice, authorization and consent, kept private, and retained only as long as necessary.
+One practical lesson from the 2023 experiments was that continuously capturing everything can consume substantial storage without making all of that information equally valuable. Selective retention, searchable source excerpts, portable records and explicit consent for recording conversations are more important than accumulating a large archive. This helped shape the direction of our later [portable AI memory](https://amplifylabsai.com/blog/portable-ai-memory) and meeting intelligence research. Recordings and transcripts should be captured only with appropriate notice, authorization and consent, kept private, and retained only as long as necessary.
 
 ## From research to reusable knowledge
 
@@ -45,7 +45,7 @@ Proactive intelligence should be useful before all the research is finished, and
 
 Measure preparation usefulness, timeliness, identity accuracy and source quality; improve late-result reconciliation and user correction handling.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -65,9 +65,9 @@ Meeting preparation, account management, relationship continuity and professiona
 
 ### Related research
 
-[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence.html)
+[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence)
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
 ### Research status
 

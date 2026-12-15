@@ -88,7 +88,7 @@ Build for the visitor's real problem. Use the simplest tool that solves it. Then
 
 This field note was developed with AI assistance from the documented December 12 build, public website source, local test records and original browser-rendered illustrations. The figures describe the development snapshot before this article was added. We have not independently established real-user performance or conversion improvement.
 
-[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter.html)[Explore an engineering problem with us →](https://amplifylabsai.com/services.html#inquiry)
+[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter)[Explore an engineering problem with us →](https://amplifylabsai.com/services#inquiry)
 
 The takeaway
 
@@ -102,8 +102,8 @@ Good error recovery helps people get back to what they were trying to do. The an
 
 ### Related research
 
-[When search finds the right document but loses the answer →](https://amplifylabsai.com/blog/ai-retrieval-cut-off-answer.html)
+[When search finds the right document but loses the answer →](https://amplifylabsai.com/blog/ai-retrieval-cut-off-answer)
 
-[Does more AI engineering process help? →](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html)
+[Does more AI engineering process help? →](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment)
 
-[Iterating toward better AI-generated work →](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)
+[Iterating toward better AI-generated work →](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)

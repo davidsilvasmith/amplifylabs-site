@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/06/join-us-for-lansings-first-ai-tech-meetup
 description: "Amplify Labs AI is proud to partner with Foster Swift Collins &amp; Smith, PC, SuperWebPros, Startup Grind Lansing, and mConnexions to host Lansing's inaugural AI…"
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)June 28, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)June 28, 2023 / From the archive
 
 # Join us for Lansing’s first AI Tech Meetup!
 

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Intelligent Photo Archives"
-url: https://amplifylabsai.com/research/photo-intelligence.html
+url: https://amplifylabsai.com/research/photo-intelligence
 description: "Face-aware image processing, metadata recovery and automated organization of large personal photo libraries."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Creative intelligence / Project 06
+[← All research](https://amplifylabsai.com/#work)Creative intelligence / Project 06
 Working workflows · ongoing validation
 
 # Intelligent Photo Archives
@@ -33,13 +33,13 @@ Data provenance matters as much as the intelligence layer. Preserve originals, m
 
 In one internal migration project, more than 80,000 active assets were recorded. Sampled original-file hashes matched, and a subsequent metadata repair corrected 200 dates while preserving originals. Sample checks are not proof that every source asset is equivalent or that the archive is complete.
 
-**Related research:** [Intelligent television and media access →](https://amplifylabsai.com/research/intelligent-television.html)
+**Related research:** [Intelligent television and media access →](https://amplifylabsai.com/research/intelligent-television)
 
 ## Where it goes next
 
 Expand quality checks, improve discovery and validate metadata accuracy across diverse sources.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 

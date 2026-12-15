@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "The AI Chief of Staff"
-url: https://amplifylabsai.com/research/chief-of-staff.html
+url: https://amplifylabsai.com/research/chief-of-staff
 description: "A persistent, cross-device system that turns conversations, information and delegated work into coordinated action."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Agent systems / Project 01
+[← All research](https://amplifylabsai.com/#work)Agent systems / Project 01
 Operating research system
 
 # The AI Chief of Staff
@@ -29,43 +29,43 @@ We are exploring voice-first delegation and continuity across computers, service
 
 Continuity is a systems-engineering problem, not simply a bigger model. Successful individual runs do not establish reliable unattended operation; scheduled and end-to-end verification matter.
 
-[Read our December field notes: seven lessons from managing an autonomous AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[Read our December field notes: seven lessons from managing an autonomous AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)
 
-[Read about bounded purchasing authority ($200/month virtual card) →](https://amplifylabsai.com/blog/ai-agent-credit-card.html) · [Separating login access from action permissions with 1Password →](https://amplifylabsai.com/blog/1password-ai-agents.html)
+[Read about bounded purchasing authority ($200/month virtual card) →](https://amplifylabsai.com/blog/ai-agent-credit-card) · [Separating login access from action permissions with 1Password →](https://amplifylabsai.com/blog/1password-ai-agents)
 
 ### Relationship memory and communication
 
 The system's relationship layer turns eligible historical conversation records into private, dated and identity-resolved facts. Authorized communication workflows use this context to prepare individual text messages and verify actual thread outcomes. Other specialists can use appropriate computer interfaces across devices.
 
-**Related research:** [Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence.html) · [Context-aware text messaging →](https://amplifylabsai.com/research/contextual-messaging.html) · [Cross-device computer use →](https://amplifylabsai.com/research/cross-device-computing.html)
+**Related research:** [Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence) · [Context-aware text messaging →](https://amplifylabsai.com/research/contextual-messaging) · [Cross-device computer use →](https://amplifylabsai.com/research/cross-device-computing)
 
 ### Proactive preparation and cooperating assistants
 
 Meeting preparation and asynchronous Muse enrichment bring new, source-labeled context into the system. Chief Network explores how independent personal assistants could collaborate while keeping private knowledge local.
 
-[Proactive meeting intelligence →](https://amplifylabsai.com/research/meeting-intelligence.html) · [Privacy-preserving AI networks →](https://amplifylabsai.com/research/agent-network.html)
+[Proactive meeting intelligence →](https://amplifylabsai.com/research/meeting-intelligence) · [Privacy-preserving AI networks →](https://amplifylabsai.com/research/agent-network)
 
 ## Explore the self-guided presentation
 
 In *Beyond the Chatbot — Building a Personal AI Organization*, David explains the architecture, shares the case of 850 wedding photos protected through proactive work, and offers a practical experiment you can try.
 
-[View the December 2026 Long Angle presentation →](https://amplifylabsai.com/talks/beyond-the-chatbot.html)
+[View the December 2026 Long Angle presentation →](https://amplifylabsai.com/talks/beyond-the-chatbot)
 
 ## How to start building your own system
 
-[Use scheduled tasks to make AI proactive →](https://amplifylabsai.com/blog/scheduled-ai-tasks.html)
+[Use scheduled tasks to make AI proactive →](https://amplifylabsai.com/blog/scheduled-ai-tasks)
 
-[Keep durable knowledge independent of a single model →](https://amplifylabsai.com/blog/portable-ai-memory.html)
+[Keep durable knowledge independent of a single model →](https://amplifylabsai.com/blog/portable-ai-memory)
 
 ### Wearable health context
 
-Our earlier Oura and GPT-4 prototype inspired later research into authorized data integrations and scheduled wellness summaries. [Read the wearable health intelligence field notes →](https://amplifylabsai.com/blog/wearable-health-intelligence.html)
+Our earlier Oura and GPT-4 prototype inspired later research into authorized data integrations and scheduled wellness summaries. [Read the wearable health intelligence field notes →](https://amplifylabsai.com/blog/wearable-health-intelligence)
 
 ## Where it goes next
 
 Improve long-running execution, failure recovery, model selection, and spoken access to trusted state.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 

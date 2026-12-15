@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Teaching AI to know when not to act"
-url: https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries.html
+url: https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries
 description: "A real autonomous engineering example shows how to combine useful independent work with human authorization for consequential actions."
 ---
 
-[← The Autonomous Organization](https://amplifylabsai.com/blog/index.html#autonomous-organization)The Autonomous Organization / Responsible autonomy / December 13, 2026
+[← The Autonomous Organization](https://amplifylabsai.com/blog/#autonomous-organization)The Autonomous Organization / Responsible autonomy / December 13, 2026
 
 # Teaching AI to know when not to act
 
@@ -59,7 +59,7 @@ Before beginning, classify the actions in this workflow into three categories: i
 
 **Research status:** These are selected results and lessons from our own experimental work, with AI-assisted drafting and editorial synthesis. We distinguish measured outcomes from proposed business applications. No client results or commercial readiness are implied.
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Bring us a business problem →](https://amplifylabsai.com/services.html#inquiry)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Bring us a business problem →](https://amplifylabsai.com/services#inquiry)
 
 The Autonomous Organization
 
@@ -69,16 +69,16 @@ Field experiments in organizing AI around real objectives, evidence and responsi
 
 ### Continue reading
 
-- [What happens when humans become the bottleneck?](https://amplifylabsai.com/blog/ai-human-review-bottleneck.html)
+- [What happens when humans become the bottleneck?](https://amplifylabsai.com/blog/ai-human-review-bottleneck)
 
-- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight.html)
+- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight)
 
-- [When your AI team stops working, who notices?](https://amplifylabsai.com/blog/who-manages-the-ai-manager.html)
+- [When your AI team stops working, who notices?](https://amplifylabsai.com/blog/who-manages-the-ai-manager)
 
-- [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It.](https://amplifylabsai.com/blog/ai-agent-credit-card.html)
+- [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It.](https://amplifylabsai.com/blog/ai-agent-credit-card)
 
-- [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In.](https://amplifylabsai.com/blog/1password-ai-agents.html)
+- [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In.](https://amplifylabsai.com/blog/1password-ai-agents)
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[All articles in this series →](https://amplifylabsai.com/blog/index.html#autonomous-organization)
+[All articles in this series →](https://amplifylabsai.com/blog/#autonomous-organization)

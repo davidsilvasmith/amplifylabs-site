@@ -1,7 +1,7 @@
 <!-- discovery:md -->
 ---
 title: "What could your business do that it couldn't do before?"
-url: https://amplifylabsai.com/services.html
+url: https://amplifylabsai.com/services
 description: "Practical AI strategy, custom engineering, implementation and ongoing improvement."
 ---
 
@@ -11,7 +11,7 @@ For business owners and leaders / Applied AI
 
 We research, prototype and engineer AI systems for valuable business problems. Our focus is established businesses, typically $10–100 million in annual revenue, whose ambitions go beyond adding another chatbot.
 
-Discuss your business challenge →[See what we've built](https://amplifylabsai.com/case-studies.html)
+Discuss your business challenge →[See what we've built](https://amplifylabsai.com/case-studies)
 
 Start with an introductory conversation. Agree scope, cost and success criteria before any paid work.
 
@@ -26,21 +26,21 @@ Operations
 ### Get recurring work done.
 
 Coordinate work, process information, prepare reports and check completion instead of producing another to-do list.
-[See our operating research system →](https://amplifylabsai.com/research/chief-of-staff.html)
+[See our operating research system →](https://amplifylabsai.com/research/chief-of-staff)
 
 Sales and service
 
 ### Make knowledge actionable.
 
 Bring fragmented relationship history, research and follow-up into trustworthy workflows, with appropriate permissions.
-[See the relationship research →](https://amplifylabsai.com/research/relationship-intelligence.html)
+[See the relationship research →](https://amplifylabsai.com/research/relationship-intelligence)
 
 New capabilities
 
 ### Build what doesn't exist.
 
 Test an information product, creative workflow, new service or engineering capability against actual requirements.
-[See autonomous engineering →](https://amplifylabsai.com/research/orchestration.html)
+[See autonomous engineering →](https://amplifylabsai.com/research/orchestration)
 
 Three ways to work together
 
@@ -72,7 +72,7 @@ Where a pilot demonstrates value, design appropriate integrations, access contro
 
 **Deliverable:** a scoped, tested system and agreed handoff or support plan.
 
-Start a conversation →[Estimate the opportunity yourself](https://amplifylabsai.com/tools.html)
+Start a conversation →[Estimate the opportunity yourself](https://amplifylabsai.com/tools)
 
 Questions worth asking
 
@@ -109,7 +109,7 @@ What expensive, recurring or previously impractical work would you change? We'll
 **Prefer email?** [hello@amplifylabsai.com](mailto:hello@amplifylabsai.com?subject=AI%20business%20inquiry)
 
 No obligation. Do not include confidential data in the first message.
-[Meet Julie and David →](https://amplifylabsai.com/about.html#founders)
+[Meet Julie and David →](https://amplifylabsai.com/about#founders)
 
 Your email draft
 [Open email draft →](mailto:hello@amplifylabsai.com)
@@ -127,21 +127,21 @@ We are interested in people who enjoy ambitious technical problems, working prot
 ### Agents that finish the job
 
 How do we measure useful progress, recover from failures and independently verify work across tools and models?
-[Explore the problem →](https://amplifylabsai.com/research/orchestration.html)
+[Explore the problem →](https://amplifylabsai.com/research/orchestration)
 
 02 / Mobile computing
 
 ### AI-native personal computers
 
 How can voice-first, system-level assistants coexist with reliable mobile hardware, privacy and practical everyday use?
-[Explore the problem →](https://amplifylabsai.com/research/mobile-computing.html)
+[Explore the problem →](https://amplifylabsai.com/research/mobile-computing)
 
 03 / Creative intelligence
 
 ### Machines that recognize quality
 
 How can independent evaluation distinguish a technically valid media output from a genuinely good moving, sounding experience?
-[Explore the problem →](https://amplifylabsai.com/research/cinematic-media.html)
+[Explore the problem →](https://amplifylabsai.com/research/cinematic-media)
 
 [Propose an experiment →](mailto:hello@amplifylabsai.com?subject=Amplify%20Labs%20AI%20research%20collaboration)
 

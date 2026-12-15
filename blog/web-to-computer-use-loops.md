@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "From asking AI to think again to checking what it actually built."
-url: https://amplifylabsai.com/blog/web-to-computer-use-loops.html
+url: https://amplifylabsai.com/blog/web-to-computer-use-loops
 description: "How iterative prompting evolved into AI creator–critic workflows with separate reviewers, saved artifacts and independent verification. Copy the practical review contract."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Agent systems / 2026 research history / Published December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Agent systems / 2026 research history / Published December 9, 2026
 
 # From asking AI to think again to checking what it actually built.
 
@@ -58,7 +58,7 @@ The more autonomy a system has, the more important it becomes to keep permission
 
 Compare a single response, a self-review loop and a separate-critic loop on the same tasks, with the same source material and acceptance criteria. Blindly evaluate the final artifacts, count real defects corrected, measure total cost and human attention, and record regressions. A useful result would show when additional iterations improve quality enough to justify their expense — and when they do not. We have not yet established that comparison as a controlled benchmark.
 
-The goal isn't to make AI run forever. It's to make the work get better without needing a human to supervise every intermediate step. Read the [quality-loop method](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html) and the [operating lessons from the engineering team](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html).
+The goal isn't to make AI run forever. It's to make the work get better without needing a human to supervise every intermediate step. Read the [quality-loop method](https://amplifylabsai.com/blog/iterative-ai-quality-engineering) and the [operating lessons from the engineering team](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering).
 
 **Evidence and limitations.** Sources: March 1 Cycle Runner repository checkpoint; July assess-mode experiment; August and September creative project records; founder's December recollection of iPhone/web experiments and desired adversarial review; December 5 OmaMobile production records. The creator–critic contract and proposed controlled comparison are new examples.
 
@@ -72,12 +72,12 @@ Choose the level of rigor that fits the work
 
 1. **Verify:** for consequential work, examine the actual output, test it independently and retain the evidence.
 
-Start with the lightest useful method. The [Pstack experiment](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html) illustrates why adding more engineering process to every task is not automatically beneficial.
+Start with the lightest useful method. The [Pstack experiment](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment) illustrates why adding more engineering process to every task is not automatically beneficial.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method.html)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops.html)
+Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops)
 
 ### Related research
-[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026.html)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration.html)
+[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration)
 Historical records, retrospective observations, and proposed methods are identified separately. Private creative material is not included.

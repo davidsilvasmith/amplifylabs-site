@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It."
-url: https://amplifylabsai.com/blog/ai-agent-credit-card.html
+url: https://amplifylabsai.com/blog/ai-agent-credit-card
 description: "A $200 monthly limit, a familiar management principle and nine months of ordinary IT purchasing."
 ---
 
-[← Agent authority & access](https://amplifylabsai.com/blog/index.html#agent-authority) Field Notes / Agent Purchasing Authority / December 13, 2026
+[← Agent authority & access](https://amplifylabsai.com/blog/#agent-authority) Field Notes / Agent Purchasing Authority / December 13, 2026
 
 # I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It.
 
@@ -27,7 +27,7 @@ Otherwise, I'm still doing part of its job.
 
 The setup was surprisingly simple.
 
-I use [BILL](https://www.bill.com/product/virtual-cards/) for business credit cards. I can generate a virtual credit card and establish a spending limit. I created a card with a $200 monthly limit, and today my agent accesses its payment credentials through [1Password](https://amplifylabsai.com/blog/1password-ai-agents.html).
+I use [BILL](https://www.bill.com/product/virtual-cards/) for business credit cards. I can generate a virtual credit card and establish a spending limit. I created a card with a $200 monthly limit, and today my agent accesses its payment credentials through [1Password](https://amplifylabsai.com/blog/1password-ai-agents).
 
 I chose $200 because it was enough to give the agent flexibility without exposing me to an unacceptable amount of card spending in any given month.
 
@@ -100,7 +100,7 @@ I think it's also how we'll build organizations with AI.
 
 At Amplify Labs AI, we're exploring how AI can move beyond answering questions to taking responsibility for meaningful work. Subscribe to **One Minute AI** for practical lessons from our real-world experiments, or reach out about applying bounded AI workflows in your business.
 
- [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter.html) [Discuss a business workflow →](https://amplifylabsai.com/services.html#inquiry)
+ [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter) [Discuss a business workflow →](https://amplifylabsai.com/services#inquiry)
 
 **Disclosure & scope:** This article was developed with AI assistance from the author's firsthand experience. The reported purchasing experience has not been independently audited. Public [BILL virtual card](https://www.bill.com/product/virtual-cards/) and [budget control](https://www.bill.com/product/budgets) documentation describes spending limits and card-freeze controls; check your own payment provider's current terms and permitted-use rules before delegating payment credentials.
 
@@ -124,10 +124,10 @@ Giving an agent a limited virtual card is one step. Storing and scoping its logi
 
 ### Continue reading
 
-- [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In. →](https://amplifylabsai.com/blog/1password-ai-agents.html)
+- [Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In. →](https://amplifylabsai.com/blog/1password-ai-agents)
 
-- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries.html)
+- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries)
 
-- [The AI Chief of Staff research brief](https://amplifylabsai.com/research/chief-of-staff.html)
+- [The AI Chief of Staff research brief](https://amplifylabsai.com/research/chief-of-staff)
 
-[All insights →](https://amplifylabsai.com/blog/index.html)
+[All insights →](https://amplifylabsai.com/blog/)

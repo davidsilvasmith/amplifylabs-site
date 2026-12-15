@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "New to AI? Don't learn prompts. Try these three real tasks."
-url: https://amplifylabsai.com/blog/start-using-ai-three-practical-tasks.html
+url: https://amplifylabsai.com/blog/start-using-ai-three-practical-tasks
 description: "A modern version of our June 2023 beginner guide: learn a difficult topic, improve a real draft and compare options. Three copyable prompts with verification steps."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)One Minute AI / Getting started / June 12, 2023 / Revisited December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)One Minute AI / Getting started / June 12, 2023 / Revisited December 11, 2026
 
 # New to AI? Don't learn prompts. Try these three real tasks.
 
@@ -47,7 +47,7 @@ Give feedback. If the answer is vague, explain what was missing. If it is wrong,
 
 Before answering a meaningful request, make sure you understand my goal. Use the context I provide, state important assumptions and distinguish known facts from guesses. Consider alternatives when helpful. If important facts need checking, verify them using appropriate sources or explain what you cannot verify. Give me a useful result and one next step. Keep easy tasks simple.
 
-This is a lightweight version of our [assess-mode approach](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html). You can paste it into a conversation; if your assistant supports standing instructions, you can use it there as well.
+This is a lightweight version of our [assess-mode approach](https://amplifylabsai.com/blog/assess-mode-custom-instructions). You can paste it into a conversation; if your assistant supports standing instructions, you can use it there as well.
 
 ## A few boundaries worth keeping
 
@@ -57,7 +57,7 @@ Only share information you are allowed to share. Use anonymized or synthetic mat
 
 **Source:** David Silva Smith, [Starting Your Adventure with ChatGPT: Your Digital Assistant](https://medium.com/ds-does/starting-your-adventure-with-chatgpt-your-digital-assistant-7d93ed3229b6), DS Does, June 12, 2023. This is a new AI-assisted adaptation, not a reproduction of its dated product interface, account settings or legal discussion.
 
-[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter.html)[Explore AI for your business →](https://amplifylabsai.com/services.html#inquiry)
+[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter)[Explore AI for your business →](https://amplifylabsai.com/services#inquiry)
 
 The takeaway
 
@@ -65,8 +65,8 @@ The takeaway
 
 ### Explore further
 
-[Ask AI to improve the question →](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html)
+[Ask AI to improve the question →](https://amplifylabsai.com/blog/assess-mode-custom-instructions)
 
 [Our 2023 SuperPrompt experiment and modern retrospective →](https://amplifylabsai.com/2023/04/unlocking-gpt-4s-secrets-my-voyage-with-superprompt-and-ai-innovation/)
 
-[Keep useful knowledge across assistants →](https://amplifylabsai.com/blog/portable-ai-memory.html)
+[Keep useful knowledge across assistants →](https://amplifylabsai.com/blog/portable-ai-memory)

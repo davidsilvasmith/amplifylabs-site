@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Why does Siri call the wrong person? How to fix “Call Mom”"
-url: https://amplifylabsai.com/blog/siri-calls-wrong-person.html
+url: https://amplifylabsai.com/blog/siri-calls-wrong-person
 description: "Fix contact relationships, duplicate names and pronunciation on your iPhone. Then explore a phone that could learn your own rules instead of making you repeat yourself."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Phone frustrations / Voice assistants / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Phone frustrations / Voice assistants / December 11, 2026
 
 # Why does Siri call the wrong person? How to fix “Call Mom”
 
@@ -67,9 +67,9 @@ Status checked December 11, 2026. Upstream device support and pilot terms may ch
 
 ## Related guides
 
-- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice.html)
+- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice)
 
-- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 Personalized mobile computing
 
@@ -81,8 +81,8 @@ A phone that can adapt to its owner's needs, not just execute a predefined list 
 
 Google Pixel 11 Pro XL · experimental secondary device · active research.
 
-[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing.html)
+[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing)
 
-[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 [Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=siri-calls-wrong-person#editions)

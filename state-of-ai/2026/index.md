@@ -13,7 +13,7 @@ Help us understand how Michigan professionals and businesses use AI, what they s
 
 Every question optionalComplimentary peer benchmarks when data permits
 
-Start the survey →[About the research](https://amplifylabsai.com/research/state-of-ai.html)
+Start the survey →[About the research](https://amplifylabsai.com/research/state-of-ai)
 
 Research identity · conceptual graphic
 

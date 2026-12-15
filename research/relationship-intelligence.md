@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Relationship Intelligence"
-url: https://amplifylabsai.com/research/relationship-intelligence.html
+url: https://amplifylabsai.com/research/relationship-intelligence
 description: "AI-assisted relationship memory that connects communication history, dated facts and follow-up context, with careful identity matching."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Relationship systems / Project 08
+[← All research](https://amplifylabsai.com/#work)Relationship systems / Project 08
 Working research system
 
 # Relationship Intelligence
@@ -37,17 +37,17 @@ The import held unmatched or ambiguous candidates separately and checked for dup
 
 The hard part of relationship intelligence is trust, not extraction volume. A wrong identity or invented personal detail is worse than an incomplete record.
 
-[Explore proactive meeting preparation and Muse research →](https://amplifylabsai.com/research/meeting-intelligence.html)
+[Explore proactive meeting preparation and Muse research →](https://amplifylabsai.com/research/meeting-intelligence)
 
 ### New field observation: a green status light is not enough.
 
-Our subsequent audit found gaps between candidate fact extraction, identity resolution and recurring source coverage. [Read the field notes on reliable pipelines and fact extraction →](https://amplifylabsai.com/blog/ai-data-pipeline-reliability.html)
+Our subsequent audit found gaps between candidate fact extraction, identity resolution and recurring source coverage. [Read the field notes on reliable pipelines and fact extraction →](https://amplifylabsai.com/blog/ai-data-pipeline-reliability)
 
 ## Where it goes next
 
 Improve identity resolution, correction handling, incremental updates and retrieval quality; evaluate usefulness by whether it helps people maintain meaningful relationships without making communication feel automated.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -67,9 +67,9 @@ Personal networks, customer relationship management, account research and profes
 
 ### Related research
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[Context-aware text messaging →](https://amplifylabsai.com/research/contextual-messaging.html)
+[Context-aware text messaging →](https://amplifylabsai.com/research/contextual-messaging)
 
 ### Research status
 

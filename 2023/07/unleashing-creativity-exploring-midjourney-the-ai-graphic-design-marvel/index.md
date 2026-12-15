@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/07/unleashing-creativity-exploring-midjourne
 description: "Join us on a journey through pixels and imagination as we sit down with our favorite YouTuber to demonstrate the creative uses for Midjourney."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)July 14, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)July 14, 2023 / From the archive
 
 # Unleashing Creativity: Exploring Midjourney - The AI Graphic Design Marvel
 

@@ -1,7 +1,7 @@
 <!-- discovery:md -->
 ---
 title: "Let's build something useful."
-url: https://amplifylabsai.com/contact.html
+url: https://amplifylabsai.com/contact
 description: "Contact Amplify Labs AI to discuss applied AI research, business problems, collaboration and engineering."
 ---
 
@@ -15,7 +15,7 @@ Business and engineering
 
 ### Talk to David Silva Smith
 
-[Prepare a business inquiry →](https://amplifylabsai.com/services.html#inquiry)
+[Prepare a business inquiry →](https://amplifylabsai.com/services#inquiry)
 
 For a difficult recurring business problem or a measurable pilot. Describe the work and a better outcome; avoid confidential details in the first message.
 
@@ -30,7 +30,7 @@ Technical collaboration
 
 Share a challenging research question, relevant experience and a concrete experiment you would like to try.
 [Propose a collaboration →](mailto:hello@amplifylabsai.com?subject=Amplify%20Labs%20AI%20research%20collaboration)
-[See open challenges](https://amplifylabsai.com/services.html#collaborate)
+[See open challenges](https://amplifylabsai.com/services#collaborate)
 
 Research participation
 
@@ -38,7 +38,7 @@ Research participation
 
 The inaugural questionnaire is available. Share your AI experience, request peer benchmarking results, or discuss research collaboration and partner distribution.
 [Take the survey →](https://amplifylabsai.com/state-of-ai/2026/)
-[About the research](https://amplifylabsai.com/research/state-of-ai.html)
+[About the research](https://amplifylabsai.com/research/state-of-ai)
 
 Speaking & workshops
 
@@ -46,4 +46,4 @@ Speaking & workshops
 
 We share practical AI approaches with business groups, professional communities and technical audiences. Tell us about your audience and the outcomes you want them to take away.
 [Discuss a speaking engagement →](mailto:hello@amplifylabsai.com?subject=AI%20speaking%20or%20workshop%20inquiry)
-[See selected talks](https://amplifylabsai.com/about.html#speaking)
+[See selected talks](https://amplifylabsai.com/about#speaking)

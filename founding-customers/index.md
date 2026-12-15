@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/founding-customers/
 description: "Your phone. Your rules. Join the priority waitlist for Amplify Labs AI's experimental AI-native mobile computing pilot."
 ---
 
-[← Mobile computing research](https://amplifylabsai.com/research/mobile-computing.html) Founding Customer Program / Experimental mobile computing
+[← Mobile computing research](https://amplifylabsai.com/research/mobile-computing) Founding Customer Program / Experimental mobile computing
 
 # Your phone.
 
@@ -13,7 +13,7 @@ description: "Your phone. Your rules. Join the priority waitlist for Amplify Lab
 
 What if every time your phone annoyed you, you could just tell it to change? Join the priority waitlist for an experimental secondary mobile computer built around an assistant that works for you.
 
-**Target hardware:** Google Pixel 11 Pro XL. This is an independent experimental program, not a fully supported phone available for immediate shipment. [Check installation and compatibility](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html) · [Compare setup options](https://amplifylabsai.com/blog/omamobile-installation-concierge.html).
+**Target hardware:** Google Pixel 11 Pro XL. This is an independent experimental program, not a fully supported phone available for immediate shipment. [Check installation and compatibility](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl) · [Compare setup options](https://amplifylabsai.com/blog/omamobile-installation-concierge).
 
  Experimental secondary device Conditional Jan 2027 pilot goal 20-deposit total cap
 
@@ -31,7 +31,7 @@ No payment collected today · Priority email & phone follow-up only with your co
 
 ## What if the best phone was the one you barely used?
 
-Concept film: *OmaMobile: A Day Without Touching My Phone*. [Watch directly on YouTube ↗](https://youtu.be/RMEjh2ZsfOY) · [Read how the concept film was made →](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html). Illustrates the vision for an open-source mobile computing experience, not a demonstration of a finished consumer phone.
+Concept film: *OmaMobile: A Day Without Touching My Phone*. [Watch directly on YouTube ↗](https://youtu.be/RMEjh2ZsfOY) · [Read how the concept film was made →](https://amplifylabsai.com/blog/omamobile-teaser-making-of). Illustrates the vision for an open-source mobile computing experience, not a demonstration of a finished consumer phone.
 
  **Important distinction: experimental pilot vs. shipping guarantee**
 This program covers an **experimental secondary Linux-based mobile device**, not a primary-phone replacement or a guaranteed shipment. January 2027 is a conditional pilot goal, not a shipping promise. Hardware parity, carrier/cellular compatibility, battery life, and final specifications remain active open-source engineering work.

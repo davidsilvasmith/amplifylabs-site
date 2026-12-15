@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "The hard part wasn't making a song. It was making the right song."
-url: https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting.html
+url: https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting
 description: "Listen to Welcome Ariana, an AI-assisted song celebrating a new daughter, and explore a practical approach to directing musical performance and revisions."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Creative intelligence / August–September 2025 / Published December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Creative intelligence / August–September 2025 / Published December 9, 2026
 
 # The hard part wasn't making a song. It was making the right song.
 
@@ -111,21 +111,21 @@ For a music video, lock the soundtrack before committing to the edit whenever pr
 
 Rather than treating a model's opinion as an artistic verdict, compare recordings without revealing which one is newest. Ask listeners what they remember, where the emotion peaks, whether the words are clear and what feels generic or inconsistent. Track the number of useful changes, rejected generations, listening time and cost. Objective audio checks can reveal clipping and technical problems, but they cannot determine whether a song is moving.
 
-The later [August 2026 birthday-song experiment](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html) and [quality-loop research](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html) extend this approach into weighted evaluation and champion retention. Our December [OmaMobile film](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html) also used a musical arc and iterative audiovisual reviews. These are related stages of our creative research, not evidence that the same fully automated workflow was already operating in August 2025.
+The later [August 2026 birthday-song experiment](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration) and [quality-loop research](https://amplifylabsai.com/blog/iterative-ai-quality-engineering) extend this approach into weighted evaluation and champion retention. Our December [OmaMobile film](https://amplifylabsai.com/blog/omamobile-teaser-making-of) also used a musical arc and iterative audiovisual reviews. These are related stages of our creative research, not evidence that the same fully automated workflow was already operating in August 2025.
 
 **Evidence and limits.** This article draws on August 10 and 17 creative conversation records, August 20 and 27, 2025 emails confirming Suno and video production, the original YouTube upload, and the September 5–12, 2025 private *Songwriting* research document. The public video was verified as embeddable in a December 9 recovery check. The exact master-generation model version, full prompt history, revision count and token usage have not been recovered. The reusable prompt, listening process and diagram are new teaching examples. Private source material and the full research document are not republished.
 
 Try the listening test
 Before generating your next version, write down the feeling you want to create, the part of the current recording you want to protect, and the one change you want to hear. Compare both recordings without looking at their prompts. Which one better serves the listener?
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-Listen to Welcome Ariana ↑[Explore the quality-loop method](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)
+Listen to Welcome Ariana ↑[Explore the quality-loop method](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)
 
 Making of / SongwritingOriginal music videoThe creative challengeThe September researchEight musical techniquesThe emotional arcPrompting for performanceListening and revisionsHow to assess a song
 
 ### Related work
-[The separate 2026 birthday-song experiment](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html)[Iterative AI quality engineering](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)[Creative media research](https://amplifylabsai.com/research/cinematic-media.html)
+[The separate 2026 birthday-song experiment](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration)[Iterative AI quality engineering](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)[Creative media research](https://amplifylabsai.com/research/cinematic-media)
 
 ### Tool studied
 [Suno ↗](https://suno.com/)

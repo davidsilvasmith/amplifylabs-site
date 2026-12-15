@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?"
-url: https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html
+url: https://amplifylabsai.com/blog/ai-agent-command-output-experiment
 description: "Google Antigravity high token usage, quota drain and SSD write amplification: version 1.5.31 fixes task-log rewrites; our deterministic output-filtering experiment remains in progress."
 ---
 
-[← The Autonomous Organization](https://amplifylabsai.com/blog/index.html#autonomous-organization) Field Notes / Experiment in progress · December 14, 2026
+[← The Autonomous Organization](https://amplifylabsai.com/blog/#autonomous-organization) Field Notes / Experiment in progress · December 14, 2026
 Experiment in progress
 
 # Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?
@@ -14,7 +14,7 @@ Experiment in progress
 
 By David Silva Smith · Amplify Labs AI · AI-assisted writing · December 14, 2026
 
-I use AI coding agents for real engineering work, including building and testing Linux software for [OmaMobile](https://amplifylabsai.com/research/mobile-computing.html). A kernel compilation or verbose test suite can pour thousands of lines into a terminal. Most of that stream is proof that routine steps worked normally.
+I use AI coding agents for real engineering work, including building and testing Linux software for [OmaMobile](https://amplifylabsai.com/research/mobile-computing). A kernel compilation or verbose test suite can pour thousands of lines into a terminal. Most of that stream is proof that routine steps worked normally.
 
 The model usually needs four things: whether the command passed, where it failed, which early warnings matter and what to check next. Why pay an expensive reasoning model—in tokens, context window space, or quota—to read all the rest?
 
@@ -155,7 +155,7 @@ You do not need our internal software to test this workflow. Add an instruction 
 
 Before running a verbose build, test, transfer, or log-follow command, use deterministic output filtering where safe. On a verified clean test pass where all expected tests ran without unexpected skips, missing tests, coverage regressions, or material warnings, return only a minimal machine-readable status (such as PASS with trusted exit status and reliable counts)—no passing-test names, progress dots, ordinary stdout/stderr, or diagnostic tail. On any failure or anomaly, return the exit status, failing test identity, expected versus actual details, early errors/warnings and a byte-bounded diagnostic tail alongside a private size-limited log reference for targeted follow-up. Never hide failures, turn a silent crash into success, alter interactive commands, or suppress explicitly requested coverage or machine-readable outputs. Measure raw versus filtered output on the same safe workload and verify diagnostic accuracy.
 
-This fits directly into a broader lesson from operating multi-agent workflows: [the new software engineer engineers the system that writes the software](https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html). A build should surface real errors and warnings. A test suite should speak up when something fails or looks suspicious—and stay quiet when everything passes.
+This fits directly into a broader lesson from operating multi-agent workflows: [the new software engineer engineers the system that writes the software](https://amplifylabsai.com/blog/engineering-the-ai-engineering-system). A build should surface real errors and warnings. A test suite should speak up when something fails or looks suspicious—and stay quiet when everything passes.
 
 ## Experiment in progress: what we still do not know
 
@@ -167,7 +167,7 @@ Use deterministic software for deterministic work; reserve expensive reasoning f
 
 Subscribe to **One Minute AI** for practical experiments, measured lessons and techniques you can use right away—or explore our broader engineering orchestration research.
 
- [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter.html) [Explore engineering orchestration research →](https://amplifylabsai.com/research/orchestration.html)
+ [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter) [Explore engineering orchestration research →](https://amplifylabsai.com/research/orchestration)
 
 **Research status & disclosure:** Experiment in progress. AI-assisted writing based on David Silva Smith's documented December 14, 2026 workstation disk-write audit, pre-refinement controlled byte tests, and adopted engineering standard for failure-only test output (implementation and live campaign measurement still pending). Controlled byte measurements are historical baselines predating the passing-test refinement—not a claim of lower token bills, quota relief, faster runtime, or reduced SSD wear in production. References to [Google Antigravity context/token docs](https://antigravity.google/docs/learn/context-and-tokens/) and [CLI quota docs](https://antigravity.google/docs/cli/commands/usage/) reflect documented features checked December 14, 2026; the linked [December 13 quota thread](https://discuss.ai.google.dev/t/excessive-quota-burn-10s-run-command-cap-manage-task-polling-late-compaction/213263) and [December 14 SSD write-amplification thread](https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749) reflect their respective authors' community reports, not our own replication. Google's December 15 release confirms the background task-log problem and describes its fix, but does not establish the severity on our hardware or confirm the separate quota report.
 
@@ -197,10 +197,10 @@ Pre-refinement byte baseline: 99.5% fewer bytes on a compiler fixture, 71.3% few
 
 ### Related research
 
-- [The new software engineer engineers the system that writes the software. →](https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html)
+- [The new software engineer engineers the system that writes the software. →](https://amplifylabsai.com/blog/engineering-the-ai-engineering-system)
 
-- [More AI isn't always better AI: we tested Pstack.](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html)
+- [More AI isn't always better AI: we tested Pstack.](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment)
 
-- [Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+- [Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-- [The Autonomous Organization series →](https://amplifylabsai.com/blog/index.html#autonomous-organization)
+- [The Autonomous Organization series →](https://amplifylabsai.com/blog/#autonomous-organization)

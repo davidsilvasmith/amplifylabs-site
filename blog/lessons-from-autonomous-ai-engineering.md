@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "I built an AI workforce. Then it made me wait 45 minutes."
-url: https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html
+url: https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering
 description: "Seven management lessons from an autonomous AI engineering team: protect human time, eliminate waste and verify results. Includes a practical AI-team audit."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Agent systems / December 8, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Agent systems / December 8, 2026
 
 # I built an AI workforce. Then it made me wait 45 minutes.
 
@@ -119,9 +119,9 @@ Review this workflow as an operations manager. Define the result the user actual
 
 Compare one week before and after a small change: human waiting time, verified completions, recurring errors and rework. Use comparable work; do not mistake faster builds for better user outcomes.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-[Explore a measurable AI pilot →](https://amplifylabsai.com/services.html#pilot)[Explore orchestration research](https://amplifylabsai.com/research/orchestration.html)
+[Explore a measurable AI pilot →](https://amplifylabsai.com/services#pilot)[Explore orchestration research](https://amplifylabsai.com/research/orchestration)
 
 Seven operating principles
 
@@ -143,11 +143,11 @@ Seven operating principles
 
 ### Related research
 
-[The AI Chief of Staff](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff](https://amplifylabsai.com/research/chief-of-staff)
 
-[Autonomous engineering](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous engineering](https://amplifylabsai.com/research/orchestration)
 
-[Reimagining the smartphone](https://amplifylabsai.com/research/mobile-computing.html)
+[Reimagining the smartphone](https://amplifylabsai.com/research/mobile-computing)
 
 ### Research status
 

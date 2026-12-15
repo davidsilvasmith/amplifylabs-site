@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Stop asking AI to try harder. Start telling it how to win."
-url: https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html
+url: https://amplifylabsai.com/blog/iterative-ai-quality-engineering
 description: "A practical quality loop: define success, retain the best artifact, improve targeted weaknesses and verify whether the new version is actually better."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)AI methods / Summer 2026 experiments / Published December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)AI methods / Summer 2026 experiments / Published December 9, 2026
 
 # Stop asking AI to try harder. Start telling it how to win.
 
@@ -38,7 +38,7 @@ This is an illustrative general-purpose matrix. The original September 2 paintin
 
 One of the most useful patterns was to retain the strongest artifact rather than blindly replace it with whatever the next round produced. The current champion is the baseline. Identify its highest-value weaknesses, protect what already works, and generate a challenger. Compare both using the same criteria. Promote the challenger only if it is demonstrably better overall and passes every hard requirement.
 
-The September birthday painting records are an especially clear example. The project had a saved champion, a 100-point assessment, a next-iteration prompt and an archive for superseded versions. The instruction was to preserve 90% of the current champion, not start over on every round. [Read the documented case study →](https://amplifylabsai.com/blog/birthday-painting-champion-method.html)
+The September birthday painting records are an especially clear example. The project had a saved champion, a 100-point assessment, a next-iteration prompt and an archive for superseded versions. The instruction was to preserve 90% of the current champion, not start over on every round. [Read the documented case study →](https://amplifylabsai.com/blog/birthday-painting-champion-method)
 
 ## 03. Make the loop observable.
 
@@ -92,7 +92,7 @@ I recall spending a very large amount of model effort on these summer creative p
 
 Do not interpret a minimum-round instruction as proof that the model executed those rounds. A web chat may produce one answer and stop, even if its prompt asks for many cycles. Ask for retained artifacts and a review trail; for truly unattended execution, use an appropriate agent and tools that can actually perform the loop.
 
-These ideas now appear in our production workflow for films and our longer-running engineering systems. See [how the workflow evolved beyond the browser](https://amplifylabsai.com/blog/web-to-computer-use-loops.html).
+These ideas now appear in our production workflow for films and our longer-running engineering systems. See [how the workflow evolved beyond the browser](https://amplifylabsai.com/blog/web-to-computer-use-loops).
 
 **Evidence and limitations.** Sources: founder's retrospective account of summer 2026; dated August birthday production notes; September 2 narrative-painting repository containing the assessment and iteration prompt; related December production records. The generalized matrix and prompt are newly written teaching examples.
 
@@ -106,12 +106,12 @@ Try a small quality loop
 
 1. Stop when additional work no longer creates meaningful improvement.
 
-See an actual [painting assessment](https://amplifylabsai.com/blog/birthday-painting-champion-method.html) and [film production case](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html) for two different uses of this method.
+See an actual [painting assessment](https://amplifylabsai.com/blog/birthday-painting-champion-method) and [film production case](https://amplifylabsai.com/blog/omamobile-teaser-making-of) for two different uses of this method.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method.html)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops.html)
+Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops)
 
 ### Related research
-[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026.html)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration.html)
+[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration)
 Historical records, retrospective observations, and proposed methods are identified separately. Private creative material is not included.

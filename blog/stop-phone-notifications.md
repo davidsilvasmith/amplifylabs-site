@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "How to stop annoying phone notifications without missing important calls"
-url: https://amplifylabsai.com/blog/stop-phone-notifications.html
+url: https://amplifylabsai.com/blog/stop-phone-notifications
 description: "Practical iPhone Focus and Pixel notification controls, plus a template for a personal interruption policy and the vision for a more customizable phone."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Phone frustrations / Notifications / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Phone frustrations / Notifications / December 11, 2026
 
 # How to stop annoying phone notifications without missing important calls
 
@@ -69,9 +69,9 @@ Status checked December 11, 2026. Upstream device support and pilot terms may ch
 
 ## Related guides
 
-- [Why does Siri call the wrong person? How to fix “Call Mom”](https://amplifylabsai.com/blog/siri-calls-wrong-person.html)
+- [Why does Siri call the wrong person? How to fix “Call Mom”](https://amplifylabsai.com/blog/siri-calls-wrong-person)
 
-- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice.html)
+- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice)
 
 Personalized mobile computing
 
@@ -83,8 +83,8 @@ A phone that can adapt to its owner's needs, not just execute a predefined list 
 
 Google Pixel 11 Pro XL · experimental secondary device · active research.
 
-[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing.html)
+[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing)
 
-[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 [Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=stop-phone-notifications#editions)

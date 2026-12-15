@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "When your AI team stops working, who notices?"
-url: https://amplifylabsai.com/blog/who-manages-the-ai-manager.html
+url: https://amplifylabsai.com/blog/who-manages-the-ai-manager
 description: "A two-line documentation conflict stalled a service supporting our autonomous AI operations. Learn how to design AI workflows that notice failure, recover safely and verify real progress."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Reliable AI systems / December 10, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Reliable AI systems / December 10, 2026
 
 # When your AI team stops working, who notices?
 
@@ -25,7 +25,7 @@ Reconstructed timeline from the December 10 diagnostic transcript. This shows th
 
 ## The surprising problem with an AI workforce
 
-Most people think of AI as something that answers a question. Our [AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff.html) explores a different idea: an organization that remembers commitments, coordinates specialists and advances projects between conversations. Its Operations Manager helps turn priorities into continuing work.
+Most people think of AI as something that answers a question. Our [AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff) explores a different idea: an organization that remembers commitments, coordinates specialists and advances projects between conversations. Its Operations Manager helps turn priorities into continuing work.
 
 Once AI is expected to work independently, its failure modes start to resemble those of a business. A team can be full of capable people and still get stuck because a shared process breaks. Making the workers smarter doesn't automatically make the organization more reliable.
 
@@ -64,9 +64,9 @@ The incident suggests a useful research question: can an AI organization notice 
 A five-minute failure drill
 Choose a noncritical test copy of a recurring workflow. Write down the expected deliverable and due time. In that isolated copy, simulate one missing input or interrupted run. Check whether the system detects the missing deliverable, explains the failure and resumes without duplicating the result. Record what actually happened. Do not interrupt a live production process just to run this exercise.
 
-Start with [one useful scheduled task](https://amplifylabsai.com/blog/scheduled-ai-tasks.html); for more management lessons, read [our autonomous engineering field notes](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html).
+Start with [one useful scheduled task](https://amplifylabsai.com/blog/scheduled-ai-tasks); for more management lessons, read [our autonomous engineering field notes](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering).
 
-[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter.html)[Discuss a business workflow →](https://amplifylabsai.com/services.html#inquiry)
+[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter)[Discuss a business workflow →](https://amplifylabsai.com/services#inquiry)
 
 The takeaway
 
@@ -76,10 +76,10 @@ Useful AI should reduce the need for human supervision, not create another syste
 
 ### Related research
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[Seven lessons from managing an AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[Seven lessons from managing an AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)
 
-[Scheduled AI tasks →](https://amplifylabsai.com/blog/scheduled-ai-tasks.html)
+[Scheduled AI tasks →](https://amplifylabsai.com/blog/scheduled-ai-tasks)

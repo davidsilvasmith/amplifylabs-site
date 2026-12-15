@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Does your calendar reflect what you say matters most?"
-url: https://amplifylabsai.com/blog/ai-calendar-values-alignment.html
+url: https://amplifylabsai.com/blog/ai-calendar-values-alignment
 description: "Use AI to review a week of commitments without turning family, rest and friendships into another productivity contest."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)One Minute AI / Personal growth / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)One Minute AI / Personal growth / December 11, 2026
 
 # Does your calendar reflect what you say matters most?
 
@@ -40,7 +40,7 @@ A week doesn't need equal hours in every category. Care responsibilities, deadli
 
 ## Protect the benefit of automation
 
-One goal of our [AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff.html) is protecting time for what matters, not just completing more work. Before using AI to fill a newly freed hour, decide whether to spend it working, connecting, moving or simply resting.
+One goal of our [AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff) is protecting time for what matters, not just completing more work. Before using AI to fill a newly freed hour, decide whether to spend it working, connecting, moving or simply resting.
 
 ## One Minute AI: try it yourself
 
@@ -50,7 +50,7 @@ If you prefer not to connect your calendar, summarize the week yourself. Remove 
 
 Editorial note: AI assisted with drafting and structuring this article using the founder's conversation and identified sources. Founder-reported recent work emphasis and reflection conversation. Calendar worksheet and sample are illustrative; no time-use audit or measured impact is claimed.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
 Practical field notes
 
@@ -60,8 +60,8 @@ Founder-reported recent work emphasis and reflection conversation. Calendar work
 
 ### AI for a better life
 
-[I asked AI to turn my personality into a word. →](https://amplifylabsai.com/blog/ai-personal-values-acronym.html)
+[I asked AI to turn my personality into a word. →](https://amplifylabsai.com/blog/ai-personal-values-acronym)
 
-[I asked AI how to become a better father. It started asking me questions. →](https://amplifylabsai.com/blog/ai-better-father.html)
+[I asked AI how to become a better father. It started asking me questions. →](https://amplifylabsai.com/blog/ai-better-father)
 
-[Ask AI to ask you a better question. →](https://amplifylabsai.com/blog/ai-for-self-reflection.html)
+[Ask AI to ask you a better question. →](https://amplifylabsai.com/blog/ai-for-self-reflection)

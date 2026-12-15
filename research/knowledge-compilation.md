@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Knowledge Compilation & Research Intelligence"
-url: https://amplifylabsai.com/research/knowledge-compilation.html
+url: https://amplifylabsai.com/research/knowledge-compilation
 description: "Structured research libraries, evolving entity histories, source-linked summaries and practical data-to-brief prototypes."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Business research / Project 16
+[← All research](https://amplifylabsai.com/#work)Business research / Project 16
 Built prototypes · evidence under review
 
 # Knowledge Compilation & Research Intelligence
@@ -39,7 +39,7 @@ The value of AI research is not how many pages it can summarize; it is whether n
 
 Compare compiled knowledge to direct source review, measure source accuracy and cross-episode retrieval, and test the value of incremental updates with real users.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -59,9 +59,9 @@ Business intelligence, market and technical research, learning libraries, and pe
 
 ### Related research
 
-[Proactive meeting intelligence →](https://amplifylabsai.com/research/meeting-intelligence.html)
+[Proactive meeting intelligence →](https://amplifylabsai.com/research/meeting-intelligence)
 
-[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration)
 
 ### Research status
 

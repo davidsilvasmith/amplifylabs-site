@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "I asked AI how to become a better father. It started asking me questions."
-url: https://amplifylabsai.com/blog/ai-better-father.html
+url: https://amplifylabsai.com/blog/ai-better-father
 description: "A real conversation about fatherhood uncovered a tension between helping children grow, enjoying family life and pursuing meaningful work."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)One Minute AI / Personal growth / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)One Minute AI / Personal growth / December 11, 2026
 
 # I asked AI how to become a better father. It started asking me questions.
 
@@ -61,7 +61,7 @@ Try it with another role too: friend, partner, colleague or community member. Fo
 
 Editorial note: AI assisted with drafting and structuring this article using the founder's conversation and identified sources. Selected excerpts from a real December 11, 2026 founder conversation with AI. Summaries are identified; quoted passages are from the conversation. No intervention or relationship outcome measured.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
 Practical field notes
 
@@ -71,8 +71,8 @@ Selected excerpts from a real December 11, 2026 founder conversation with AI. Su
 
 ### AI for a better life
 
-[I asked AI to turn my personality into a word. →](https://amplifylabsai.com/blog/ai-personal-values-acronym.html)
+[I asked AI to turn my personality into a word. →](https://amplifylabsai.com/blog/ai-personal-values-acronym)
 
-[Does your calendar reflect what you say matters most? →](https://amplifylabsai.com/blog/ai-calendar-values-alignment.html)
+[Does your calendar reflect what you say matters most? →](https://amplifylabsai.com/blog/ai-calendar-values-alignment)
 
-[Ask AI to ask you a better question. →](https://amplifylabsai.com/blog/ai-for-self-reflection.html)
+[Ask AI to ask you a better question. →](https://amplifylabsai.com/blog/ai-for-self-reflection)

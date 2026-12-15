@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "The new software engineer engineers the system that writes the software."
-url: https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html
+url: https://amplifylabsai.com/blog/engineering-the-ai-engineering-system
 description: "AI can write the code. Someone still has to make the engineering organization work. Here is what I have actually had to learn from operating an AI engineering system."
 ---
 
-[← The Autonomous Organization](https://amplifylabsai.com/blog/index.html#autonomous-organization) The Autonomous Organization / Synthesis / December 13, 2026
+[← The Autonomous Organization](https://amplifylabsai.com/blog/#autonomous-organization) The Autonomous Organization / Synthesis / December 13, 2026
 
 # The new software engineer engineers the system that writes the software.
 

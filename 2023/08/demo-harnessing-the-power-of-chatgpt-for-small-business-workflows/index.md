@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/08/demo-harnessing-the-power-of-chatgpt-for-
 description: "Imagine if some of your everyday tasks started to take only minutes to complete instead of hours."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)August 8, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)August 8, 2023 / From the archive
 
 # Demo: Harnessing the Power of ChatGPT for Small Business Workflows
 

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Your AI says it synced. Did it actually learn anything?"
-url: https://amplifylabsai.com/blog/ai-data-pipeline-reliability.html
+url: https://amplifylabsai.com/blog/ai-data-pipeline-reliability
 description: "Two failures from a real AI memory system show why complete data coverage, identity resolution and downstream verification matter more than successful runs."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Reliable AI systems / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Reliable AI systems / December 9, 2026
 
 # Your AI says it synced. Did it actually learn anything?
 
@@ -64,9 +64,9 @@ For a low-risk workflow, create a row for each stage: eligible source, processed
 
 The 1,687 supported facts added to profiles and 2,180 candidates without matching profiles in our experiment illustrate why extraction and integration must be measured separately. These figures are not an accuracy rate or a complete disposition breakdown.
 
-Read [how we organize durable AI memory](https://amplifylabsai.com/blog/portable-ai-memory.html) and [why recurring workflows need independent checks](https://amplifylabsai.com/blog/who-manages-the-ai-manager.html).
+Read [how we organize durable AI memory](https://amplifylabsai.com/blog/portable-ai-memory) and [why recurring workflows need independent checks](https://amplifylabsai.com/blog/who-manages-the-ai-manager).
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Discuss your business workflow →](https://amplifylabsai.com/services.html#inquiry)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Discuss your business workflow →](https://amplifylabsai.com/services#inquiry)
 
 The reliability checklist
 
@@ -84,13 +84,13 @@ The reliability checklist
 
 ### Related research
 
-[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence.html)
+[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence)
 
-[Knowledge compilation →](https://amplifylabsai.com/research/knowledge-compilation.html)
+[Knowledge compilation →](https://amplifylabsai.com/research/knowledge-compilation)
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[Internal case-study evidence →](https://amplifylabsai.com/case-studies.html#relationship-knowledge)
+[Internal case-study evidence →](https://amplifylabsai.com/case-studies#relationship-knowledge)
 
 ### Research status
 

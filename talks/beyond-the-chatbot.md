@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Beyond the Chatbot Building a Personal AI Organization."
-url: https://amplifylabsai.com/talks/beyond-the-chatbot.html
+url: https://amplifylabsai.com/talks/beyond-the-chatbot
 description: "A self-guided edition of David Silva Smith’s December 2026 Long Angle talk about persistent AI agents, autonomous work, and verified outcomes — including the case of 850 wedding photos."
 ---
 
-[← Selected talks & education](https://amplifylabsai.com/about.html#speaking)December 2026 / Long Angle / David Silva Smith
+[← Selected talks & education](https://amplifylabsai.com/about#speaking)December 2026 / Long Angle / David Silva Smith
 
 # Beyond the Chatbot
 
@@ -427,8 +427,8 @@ Continue exploring
 
 ## Build your own first workflow.
 
-Read more about [the AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff.html), [autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration.html), [scheduled AI tasks](https://amplifylabsai.com/blog/scheduled-ai-tasks.html), and [portable AI memory](https://amplifylabsai.com/blog/portable-ai-memory.html).
+Read more about [the AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff), [autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration), [scheduled AI tasks](https://amplifylabsai.com/blog/scheduled-ai-tasks), and [portable AI memory](https://amplifylabsai.com/blog/portable-ai-memory).
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Explore AI for your business →](https://amplifylabsai.com/services.html)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Explore AI for your business →](https://amplifylabsai.com/services)
 
 This presentation describes an operating research system and individual experiences, not a claim of universal unattended reliability. Live demonstrations and private artifacts are intentionally excluded.

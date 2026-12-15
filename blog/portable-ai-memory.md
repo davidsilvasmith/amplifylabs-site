@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Your AI shouldn't get amnesia every time you switch models."
-url: https://amplifylabsai.com/blog/portable-ai-memory.html
+url: https://amplifylabsai.com/blog/portable-ai-memory
 description: "Build a small portable AI memory with four categories, a project handoff template and a simple cross-model test. Own the work, not the chatbot."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Agent systems / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Agent systems / December 9, 2026
 
 # Your AI shouldn't get amnesia every time you switch models.
 
@@ -76,9 +76,9 @@ Create a concise, dated handoff for this project. Separate verified facts, decis
 
 Try this with two assistants. Success is the second assistant correctly locating and explaining the same decision and next action, not a claim of perfect cross-provider memory.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-[Explore our research →](https://amplifylabsai.com/research/chief-of-staff.html)[More insights](https://amplifylabsai.com/blog/index.html)
+[Explore our research →](https://amplifylabsai.com/research/chief-of-staff)[More insights](https://amplifylabsai.com/blog/)
 
 Practical field notes
 
@@ -92,6 +92,6 @@ Architecture used in our research system; universal model interoperability is no
 
 ### Related research
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[Scheduled AI tasks →](https://amplifylabsai.com/blog/scheduled-ai-tasks.html)
+[Scheduled AI tasks →](https://amplifylabsai.com/blog/scheduled-ai-tasks)

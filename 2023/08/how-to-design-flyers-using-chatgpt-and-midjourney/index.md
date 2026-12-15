@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/08/how-to-design-flyers-using-chatgpt-and-mi
 description: "With the right AI tools at your fingertips, your business's competitive edge could be just a click away."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)August 21, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)August 21, 2023 / From the archive
 
 # How to Design Flyers Using ChatGPT and Midjourney
 

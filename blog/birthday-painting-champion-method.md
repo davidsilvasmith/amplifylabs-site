@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "My AI gave its painting a 92 out of 100. Should I believe it?"
-url: https://amplifylabsai.com/blog/birthday-painting-champion-method.html
+url: https://amplifylabsai.com/blog/birthday-painting-champion-method
 description: "A real AI painting experiment, a seven-dimension quality matrix and the champion method for improving creative work without trusting inflated self-scores."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Creative case study / September 2, 2026 / Published December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Creative case study / September 2, 2026 / Published December 9, 2026
 
 # My AI gave its painting a 92 out of 100. Should I believe it?
 
@@ -71,7 +71,7 @@ Another limitation is the “return only the final champion” instruction: it m
 
 Define one meaningful narrative. Establish the weighted rubric before grading. Save the best actual artifact. Fix one or two major weaknesses at a time. Use separate reviewer contexts and compare images at their intended print or display scale. Treat hard requirements and factual fidelity as gates, and have a human judge the final artistic result.
 
-The interesting part is not the exact score. It is the separation of *generation, assessment, selection and memory*. These four functions turn a pile of generated images into a repeatable creative workflow. [Get the reusable quality-loop prompt →](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)
+The interesting part is not the exact score. It is the separation of *generation, assessment, selection and memory*. These four functions turn a pile of generated images into a repeatable creative workflow. [Get the reusable quality-loop prompt →](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)
 
 **Evidence and limitations.** Source: September 2, 2026 GitHub checkpoint for the narrative-painting project, including its README, champion assessment and next-iteration prompt. The 92-point assessment and requested six-iteration/two-98+ gate are historical evidence; execution beyond that checkpoint is unverified.
 
@@ -83,10 +83,10 @@ Review the actual artifact against my intended audience, emotional goal and non-
 
 Try it on one artifact and ask a person who wasn't involved which version better achieves the goal. A rubric is a decision aid, not a substitute for taste.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method.html)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops.html)
+Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops)
 
 ### Related research
-[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026.html)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration.html)
+[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration)
 Historical records, retrospective observations, and proposed methods are identified separately. Private creative material is not included.

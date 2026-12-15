@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "I asked AI to turn my personality into a word."
-url: https://amplifylabsai.com/blog/ai-personal-values-acronym.html
+url: https://amplifylabsai.com/blog/ai-personal-values-acronym
 description: "Discover your values, create a memorable personal acronym and test it against decisions you actually make."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)One Minute AI / Personal growth / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)One Minute AI / Personal growth / December 11, 2026
 
 # I asked AI to turn my personality into a word.
 
@@ -49,7 +49,7 @@ If your assistant has little context, give it three moments you were proud of, t
 
 Editorial note: AI assisted with drafting and structuring this article using the founder's conversation and identified sources. Public 2025 event listing, recovered planning prompt and December 2026 founder interview. The DAVE example is newly generated, not the original workshop result.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
 Practical field notes
 
@@ -59,8 +59,8 @@ Public 2025 event listing, recovered planning prompt and December 2026 founder i
 
 ### AI for a better life
 
-[I asked AI how to become a better father. It started asking me questions. →](https://amplifylabsai.com/blog/ai-better-father.html)
+[I asked AI how to become a better father. It started asking me questions. →](https://amplifylabsai.com/blog/ai-better-father)
 
-[Does your calendar reflect what you say matters most? →](https://amplifylabsai.com/blog/ai-calendar-values-alignment.html)
+[Does your calendar reflect what you say matters most? →](https://amplifylabsai.com/blog/ai-calendar-values-alignment)
 
-[Ask AI to ask you a better question. →](https://amplifylabsai.com/blog/ai-for-self-reflection.html)
+[Ask AI to ask you a better question. →](https://amplifylabsai.com/blog/ai-for-self-reflection)

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "I tried to solve email overload in 2011. AI changes the experiment."
-url: https://amplifylabsai.com/blog/emailreducer-to-ai-email-triage.html
+url: https://amplifylabsai.com/blog/emailreducer-to-ai-email-triage
 description: "EmailReducer was an early browser extension that attempted to prevent unwanted email. Learn why modern AI triage should optimize attention and verify important messages."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Founder history / AI systems / 2011–2012 / Revisited December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Founder history / AI systems / 2011–2012 / Revisited December 11, 2026
 
 # I tried to solve email overload in 2011. AI changes the experiment.
 
@@ -26,7 +26,7 @@ AI introduces a different possibility. A system could classify messages against 
 ## Three levels of inbox assistance
 
 | Level | What changes | What to verify | Prevent | Reduce avoidable messages with clear communication norms. | Necessary updates still arrive. | Prioritize | Group messages by importance and required action. | Important messages are not missed. | Assist | Prepare drafts and extract commitments, with source links. | Dates, recipients, requests and decisions match the original. |
-Our current [AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff.html) explores persistent context, specialized agents and verification. The difference from the earlier product is not that email has ceased to be a problem; it is that we can now experiment with systems that adapt to the work and the people involved. These are research directions, not a claim that our system never misses messages.
+Our current [AI Chief of Staff research](https://amplifylabsai.com/research/chief-of-staff) explores persistent context, specialized agents and verification. The difference from the earlier product is not that email has ceased to be a problem; it is that we can now experiment with systems that adapt to the work and the people involved. These are research directions, not a claim that our system never misses messages.
 
 ## Try a five-day inbox experiment
 
@@ -48,7 +48,7 @@ Act as an inbox workflow designer. Using only the authorized messages I supply, 
 
 **Source:** David Silva Smith, [How I got my first Venture Capitalist Pitch Meeting](https://medium.com/ds-does/how-i-got-my-first-venture-capitalist-pitch-meeting-5e5d8872ea91), DS Does, March 13, 2019. Original account credits Rick Mason for draft review. This AI-assisted retrospective connects the published 2011–2012 experience to modern research; the worksheet and numbers are illustrative, not newly measured results.
 
-[Explore a scoped business problem →](https://amplifylabsai.com/services.html#inquiry)[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter.html)
+[Explore a scoped business problem →](https://amplifylabsai.com/services#inquiry)[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter)
 
 The takeaway
 
@@ -56,8 +56,8 @@ The takeaway
 
 ### Explore further
 
-[Persistent AI organization →](https://amplifylabsai.com/research/chief-of-staff.html)
+[Persistent AI organization →](https://amplifylabsai.com/research/chief-of-staff)
 
-[Verify that a data pipeline actually learned →](https://amplifylabsai.com/blog/ai-data-pipeline-reliability.html)
+[Verify that a data pipeline actually learned →](https://amplifylabsai.com/blog/ai-data-pipeline-reliability)
 
-[Validate demand before building →](https://amplifylabsai.com/blog/validate-demand-before-building-ai.html)
+[Validate demand before building →](https://amplifylabsai.com/blog/validate-demand-before-building-ai)

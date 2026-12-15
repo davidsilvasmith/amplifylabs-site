@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "The best AI prompt is the one you never have to type again."
-url: https://amplifylabsai.com/blog/scheduled-ai-tasks.html
+url: https://amplifylabsai.com/blog/scheduled-ai-tasks
 description: "Turn repetitive prompts into proactive work. Start with a scheduled task, copy a practical instruction and verify that it actually delivers."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Agent systems / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Agent systems / December 9, 2026
 
 # The best AI prompt is the one you never have to type again.
 
@@ -62,11 +62,11 @@ The real unlock: you no longer have to remember to prompt the AI. The next unloc
 
 Choose one low-risk task you already repeat. Define a useful output, not just a notification. Let the first real scheduled run happen, check that it used fresh authorized inputs and delivered what you expected, and review two more runs before expanding. If it doesn't arrive, investigate the missing result instead of adding another reminder.
 
-For more on preventing invisible failures, read [what happened when our AI manager stopped working](https://amplifylabsai.com/blog/who-manages-the-ai-manager.html).
+For more on preventing invisible failures, read [what happened when our AI manager stopped working](https://amplifylabsai.com/blog/who-manages-the-ai-manager).
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-[Explore our research →](https://amplifylabsai.com/research/chief-of-staff.html)[More insights](https://amplifylabsai.com/blog/index.html)
+[Explore our research →](https://amplifylabsai.com/research/chief-of-staff)[More insights](https://amplifylabsai.com/blog/)
 
 Practical field notes
 
@@ -80,6 +80,6 @@ Operating research workflows and observed failure modes, not a guarantee of unat
 
 ### Related research
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[Portable AI memory →](https://amplifylabsai.com/blog/portable-ai-memory.html)
+[Portable AI memory →](https://amplifylabsai.com/blog/portable-ai-memory)

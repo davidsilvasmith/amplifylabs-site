@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/06/adobe-photoshop-releases-ai-tools-game-ch
 description: "Adobe Photoshop has released a beta version of its AI tools."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)June 10, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)June 10, 2023 / From the archive
 
 # Adobe Photoshop Releases AI Tools: Game Changer or Dud? (Demo)
 

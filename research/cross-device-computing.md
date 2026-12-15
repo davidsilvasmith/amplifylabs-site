@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Cross-Device Computer Use"
-url: https://amplifylabsai.com/research/cross-device-computing.html
+url: https://amplifylabsai.com/research/cross-device-computing
 description: "Route work across Linux, Macs, browser interfaces and documents, with authorized access and evidence of the actual outcome."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Agent systems / Project 11
+[← All research](https://amplifylabsai.com/#work)Agent systems / Project 11
 Verified capabilities · integration research
 
 # Cross-Device Computer Use
@@ -39,7 +39,7 @@ November–December 2026 / Mac troubleshooting
 
 One Mac image-preview investigation identified cloud-only image placeholders, recovered local copies and verified 15 successful image decodes and preview thumbnails. A subsequent graphical-control check corrected a Finder presentation setting and verified a working preview. In a separate authorized storage-cleanup experiment, the owner reported about 57 GiB recovered and confirmed selected services were still running. The latter was not a comprehensive functional test of every installed application.
 
-These experiments motivate a remote technician that can work across Linux and macOS, but only within the owner's authorization. A repair must respect the intended system, avoid unrelated changes, preserve recoverable data when required, and stop for genuine access or consent requirements. [Local models and forensic computing →](https://amplifylabsai.com/research/local-model-research.html)
+These experiments motivate a remote technician that can work across Linux and macOS, but only within the owner's authorization. A repair must respect the intended system, avoid unrelated changes, preserve recoverable data when required, and stop for genuine access or consent requirements. [Local models and forensic computing →](https://amplifylabsai.com/research/local-model-research)
 
 ## What we are learning
 
@@ -49,7 +49,7 @@ A successful connection is not proof of access, and a successful click is not pr
 
 Measure actual cross-device completion rates, authorization correctness and recovery behavior; prefer reusable interfaces and restrict graphical automation to tasks where it adds value.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -69,9 +69,9 @@ Business operations, research, document preparation and workflow automation acro
 
 ### Related research
 
-[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
 ### Research status
 

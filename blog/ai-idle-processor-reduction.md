@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "How AI cut idle processor load by nearly 99% on a real phone"
-url: https://amplifylabsai.com/blog/ai-idle-processor-reduction.html
+url: https://amplifylabsai.com/blog/ai-idle-processor-reduction
 description: "A measured mobile Linux performance experiment shows how a focused AI engineering loop found unnecessary redraws and reduced idle processing on physical hardware."
 ---
 
-[← The Autonomous Organization](https://amplifylabsai.com/blog/index.html#autonomous-organization)The Autonomous Organization / Measured engineering / December 13, 2026
+[← The Autonomous Organization](https://amplifylabsai.com/blog/#autonomous-organization)The Autonomous Organization / Measured engineering / December 13, 2026
 
 # How AI cut idle processor load by nearly 99% on a real phone
 
@@ -51,7 +51,7 @@ Help me investigate this process before we automate it. Define a baseline for el
 
 **Research status:** These are selected results and lessons from our own experimental work, with AI-assisted drafting and editorial synthesis. We distinguish measured outcomes from proposed business applications. No client results or commercial readiness are implied.
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Bring us a business problem →](https://amplifylabsai.com/services.html#inquiry)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Bring us a business problem →](https://amplifylabsai.com/services#inquiry)
 
 The Autonomous Organization
 
@@ -61,12 +61,12 @@ Field experiments in organizing AI around real objectives, evidence and responsi
 
 ### Continue reading
 
-- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight.html)
+- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight)
 
-- [Can an AI organization improve how it works?](https://amplifylabsai.com/blog/ai-organization-continuous-improvement.html)
+- [Can an AI organization improve how it works?](https://amplifylabsai.com/blog/ai-organization-continuous-improvement)
 
-- [Giving AI eyes: when the screen is still black.](https://amplifylabsai.com/blog/giving-ai-eyes.html)
+- [Giving AI eyes: when the screen is still black.](https://amplifylabsai.com/blog/giving-ai-eyes)
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[All articles in this series →](https://amplifylabsai.com/blog/index.html#autonomous-organization)
+[All articles in this series →](https://amplifylabsai.com/blog/#autonomous-organization)

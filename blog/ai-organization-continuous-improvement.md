@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Can an AI organization improve how it works?"
-url: https://amplifylabsai.com/blog/ai-organization-continuous-improvement.html
+url: https://amplifylabsai.com/blog/ai-organization-continuous-improvement
 description: "A measured testing-speed experiment illustrates continuous improvement in autonomous AI organizations and how to preserve quality while changing a process."
 ---
 
-[← The Autonomous Organization](https://amplifylabsai.com/blog/index.html#autonomous-organization)The Autonomous Organization / Continuous improvement / December 13, 2026
+[← The Autonomous Organization](https://amplifylabsai.com/blog/#autonomous-organization)The Autonomous Organization / Continuous improvement / December 13, 2026
 
 # Can an AI organization improve how it works?
 
@@ -57,7 +57,7 @@ Look for one recurring inefficiency in the work we already do. Measure the curre
 
 **Research status:** These are selected results and lessons from our own experimental work, with AI-assisted drafting and editorial synthesis. We distinguish measured outcomes from proposed business applications. No client results or commercial readiness are implied.
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Bring us a business problem →](https://amplifylabsai.com/services.html#inquiry)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Bring us a business problem →](https://amplifylabsai.com/services#inquiry)
 
 The Autonomous Organization
 
@@ -67,12 +67,12 @@ Field experiments in organizing AI around real objectives, evidence and responsi
 
 ### Continue reading
 
-- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight.html)
+- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight)
 
-- [How AI cut idle processor load by nearly 99% on a real phone](https://amplifylabsai.com/blog/ai-idle-processor-reduction.html)
+- [How AI cut idle processor load by nearly 99% on a real phone](https://amplifylabsai.com/blog/ai-idle-processor-reduction)
 
-- [Stop asking AI to try harder. Start telling it how to win.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)
+- [Stop asking AI to try harder. Start telling it how to win.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[All articles in this series →](https://amplifylabsai.com/blog/index.html#autonomous-organization)
+[All articles in this series →](https://amplifylabsai.com/blog/#autonomous-organization)

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?"
-url: https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html
+url: https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl
 description: "Learn what OmaMobile is, which phones are supported, the Pixel 11 Pro XL development status, the upstream download route and Amplify Labs AI's experimental pilot."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)OmaMobile / Installation and availability / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)OmaMobile / Installation and availability / December 11, 2026
 
 # What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?
 
@@ -48,9 +48,9 @@ No. Google markets the Pixel 11 Pro and Pixel 11 Pro XL as separate models. Mode
 ## What we have actually tested on our Pixel 11 Pro XL
 
 ![The actual Pixel 11 Pro XL on a tripod facing a laptop webcam, connected by a blue cable for display testing.](https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg)
-Original photograph by David Silva Smith: the experimental display verification setup. [The story behind it.](https://amplifylabsai.com/blog/giving-ai-eyes.html) This is not an image of a retail-ready phone.
+Original photograph by David Silva Smith: the experimental display verification setup. [The story behind it.](https://amplifylabsai.com/blog/giving-ai-eyes) This is not an image of a retail-ready phone.
 
-For the plain-language story of how our first seven days went—and what a coordinated AI engineering team learned taking a working phone from a blank screen on experimental software to a visible prototype—read [A different kind of smartphone: what we accomplished in seven days](https://amplifylabsai.com/blog/omamobile-first-week.html).
+For the plain-language story of how our first seven days went—and what a coordinated AI engineering team learned taking a working phone from a blank screen on experimental software to a visible prototype—read [A different kind of smartphone: what we accomplished in seven days](https://amplifylabsai.com/blog/omamobile-first-week).
 
 On December 10, our engineering findings were submitted to the independent OmaMobile project. The [open public contribution](https://github.com/derekross/omamobile/pull/1351) records tests on a development mainline Linux build, running from the alternate boot slot with a temporary memory-backed system and internal data storage kept read-only. Here is a deliberately narrow summary of the published measurements:
 
@@ -104,11 +104,11 @@ Status checked December 11, 2026. Upstream device support and pilot terms may ch
 
 ## Related guides
 
-- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge.html)
+- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge)
 
-- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile.html)
+- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile)
 
-- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice.html)
+- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice)
 
 Personalized mobile computing
 
@@ -120,8 +120,8 @@ A phone that can adapt to its owner's needs, not just execute a predefined list 
 
 Google Pixel 11 Pro XL · experimental secondary device · active research.
 
-[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing.html)
+[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing)
 
-[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 [Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=omamobile-pixel-11-pro-xl#editions)

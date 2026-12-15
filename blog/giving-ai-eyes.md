@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Giving AI eyes: when the screen is still black."
-url: https://amplifylabsai.com/blog/giving-ai-eyes.html
+url: https://amplifylabsai.com/blog/giving-ai-eyes
 description: "A real Linux phone experiment shows why autonomous AI needs independent evidence of physical outcomes, not just successful tests and logs."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Autonomous engineering / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Autonomous engineering / December 9, 2026
 
 # Giving AI eyes: when the screen is still black.
 
@@ -20,7 +20,7 @@ My AI agents kept telling me they were making progress getting Linux running on 
 
 The screen was still black.
 
-As part of our [OmaMobile research](https://amplifylabsai.com/research/mobile-computing.html), we have been working toward a phone designed around an intelligent assistant. Autonomous engineering agents investigate drivers, build kernels, run tests, reboot the experimental device and examine the results. The goal is a phone that works the way its owner wants, not just another interface for a chatbot.
+As part of our [OmaMobile research](https://amplifylabsai.com/research/mobile-computing), we have been working toward a phone designed around an intelligent assistant. Autonomous engineering agents investigate drivers, build kernels, run tests, reboot the experimental device and examine the results. The goal is a phone that works the way its owner wants, not just another interface for a chatbot.
 
 ## Good diagnostics. Wrong finish line.
 
@@ -59,9 +59,9 @@ For one task, write down the difference between a signal of activity and the out
 
 - **Creative work:** a video rendered versus a video that plays and communicates its intended message.
 
-These are examples, not additional experimental results. Pick the simplest independent check at the relevant finish line. For the broader management lesson, read [what happened when our AI workforce made us wait](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html).
+These are examples, not additional experimental results. Pick the simplest independent check at the relevant finish line. For the broader management lesson, read [what happened when our AI workforce made us wait](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering).
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Discuss your business workflow →](https://amplifylabsai.com/services.html#inquiry)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Discuss your business workflow →](https://amplifylabsai.com/services#inquiry)
 
 The engineering lesson
 
@@ -79,8 +79,8 @@ The engineering lesson
 
 ### Related research
 
-[Reimagining the Smartphone →](https://amplifylabsai.com/research/mobile-computing.html)
+[Reimagining the Smartphone →](https://amplifylabsai.com/research/mobile-computing)
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[Seven lessons from managing an AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[Seven lessons from managing an AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)

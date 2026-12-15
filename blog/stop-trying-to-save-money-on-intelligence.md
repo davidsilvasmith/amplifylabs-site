@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Stop Trying to Save Money on Intelligence"
-url: https://amplifylabsai.com/blog/stop-trying-to-save-money-on-intelligence.html
+url: https://amplifylabsai.com/blog/stop-trying-to-save-money-on-intelligence
 description: "When access to some of the world's most capable AI costs $20 a month, are we optimizing the wrong thing? A personal field note on defaulting to smarter."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html) Field note / Choosing AI / December 15, 2026
+[← All insights](https://amplifylabsai.com/blog/) Field note / Choosing AI / December 15, 2026
 
 # Stop Trying to Save Money on Intelligence
 
@@ -95,7 +95,7 @@ When frontier intelligence costs $20 a month, those may be very different things
 
 For short, evidence-led lessons from building real AI systems, subscribe to **One Minute AI**.
 
- [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter.html)
+ [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter)
 
 *An Amplify Labs AI field note, based on firsthand experimentation and developed with AI-assisted writing.*
 
@@ -117,8 +117,8 @@ Start with highly capable AI and downgrade only once a cheaper model has proven 
 
 ### Continue reading
 
-- [I left my AI engineering team working overnight](https://amplifylabsai.com/blog/ai-engineering-team-overnight.html)
+- [I left my AI engineering team working overnight](https://amplifylabsai.com/blog/ai-engineering-team-overnight)
 
-- [I gave my AI agent a credit card](https://amplifylabsai.com/blog/ai-agent-credit-card.html)
+- [I gave my AI agent a credit card](https://amplifylabsai.com/blog/ai-agent-credit-card)
 
-[All insights →](https://amplifylabsai.com/blog/index.html)
+[All insights →](https://amplifylabsai.com/blog/)

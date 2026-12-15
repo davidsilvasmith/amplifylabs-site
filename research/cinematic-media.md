@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Generative Family Cinema"
-url: https://amplifylabsai.com/research/cinematic-media.html
+url: https://amplifylabsai.com/research/cinematic-media
 description: "Automated photo curation, motion design, typography, music-aware editing and occasion-specific storytelling."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Creative intelligence / Project 05
+[← All research](https://amplifylabsai.com/#work)Creative intelligence / Project 05
 Prototype & technique lab
 
 # Generative Family Cinema
@@ -37,27 +37,27 @@ We are studying the final mile of media production: making a film easy to discov
 
 We recently got an Amazon Alexa application working for Family Cinema, making voice an additional interface to our personal media system. This was a striking contrast to David's earlier unsuccessful attempt to connect OpenClaw to Alexa. In his experience, the newer AI models made building the application remarkably easy.
 
-[Read the two Alexa experiments and what changed →](https://amplifylabsai.com/research/real-time-voice.html#alexa-experiments)
+[Read the two Alexa experiments and what changed →](https://amplifylabsai.com/research/real-time-voice#alexa-experiments)
 
-**Related research:** [Intelligent television and media access →](https://amplifylabsai.com/research/intelligent-television.html)
+**Related research:** [Intelligent television and media access →](https://amplifylabsai.com/research/intelligent-television)
 
 ## Directing AI-generated music
 
-Our August–September 2025 songwriting experiments explored Suno, musical form, emotional dynamics, vocal direction and repeated listening. [Watch Welcome Ariana and explore the songwriting research →](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting.html)
+Our August–September 2025 songwriting experiments explored Suno, musical form, emotional dynamics, vocal direction and repeated listening. [Watch Welcome Ariana and explore the songwriting research →](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting)
 
 ## Early creative quality experiments
 
-Personal projects explored weighted quality matrices, iterative critique and preservation of the strongest artifact. [The August birthday song](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html) and [the September painting](https://amplifylabsai.com/blog/birthday-painting-champion-method.html) document lessons and limits of those experiments.
+Personal projects explored weighted quality matrices, iterative critique and preservation of the strongest artifact. [The August birthday song](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration) and [the September painting](https://amplifylabsai.com/blog/birthday-painting-champion-method) document lessons and limits of those experiments.
 
 ## Case study: the OmaMobile teaser
 
-A 30-second vision film made with original footage, three creative treatments, six rendered versions and two independent AI review passes. [Watch the film and get the production prompt →](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html)
+A 30-second vision film made with original footage, three creative treatments, six rendered versions and two independent AI review passes. [Watch the film and get the production prompt →](https://amplifylabsai.com/blog/omamobile-teaser-making-of)
 
 ## Where it goes next
 
 Build stronger automated audiovisual review and compare creative treatments on controlled material.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 

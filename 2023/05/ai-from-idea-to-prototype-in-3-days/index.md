@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/05/ai-from-idea-to-prototype-in-3-days/
 description: "Imagine waking up with an idea — and before your head hits the pillow that same night, your app is already in development! Expert Connexions recently featured Amplify…"
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)May 3, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)May 3, 2023 / From the archive
 
 # AI: From Idea to Prototype in 3 Days
 

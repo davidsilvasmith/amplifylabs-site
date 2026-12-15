@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "What are the alternatives to iPhone if I want more control over my phone?"
-url: https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives.html
+url: https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives
 description: "Compare an existing iPhone, standard Android, Android customization and native mobile Linux. Choose based on the behavior you want and how much reliability you need."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Phone alternatives / Comparison / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Phone alternatives / Comparison / December 11, 2026
 
 # What are the alternatives to iPhone if I want more control over my phone?
 
@@ -79,11 +79,11 @@ Status checked December 11, 2026. Upstream device support and pilot terms may ch
 
 ## Related guides
 
-- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice.html)
+- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice)
 
-- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
-- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile.html)
+- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile)
 
 Personalized mobile computing
 
@@ -95,8 +95,8 @@ A phone that can adapt to its owner's needs, not just execute a predefined list 
 
 Google Pixel 11 Pro XL · experimental secondary device · active research.
 
-[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing.html)
+[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing)
 
-[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 [Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=iphone-android-linux-phone-alternatives#editions)

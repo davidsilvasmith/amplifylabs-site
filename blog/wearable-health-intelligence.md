@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "What if you could have a conversation with your fitness tracker?"
-url: https://amplifylabsai.com/blog/wearable-health-intelligence.html
+url: https://amplifylabsai.com/blog/wearable-health-intelligence
 description: "How a three-day 2023 wearable-data prototype explored natural-language health context, and a privacy-conscious way to ask better questions about your own trends."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Health intelligence / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Health intelligence / December 9, 2026
 
 # What if you could have a conversation with your fitness tracker?
 
@@ -72,9 +72,9 @@ Here are the dated wearable trends I chose to share. Summarize what changed comp
 
 Wearables can miss or mismeasure events. This exercise is for organizing observations and preparing questions, not replacing medical advice.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-[Explore the Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)[Scheduled AI tasks](https://amplifylabsai.com/blog/scheduled-ai-tasks.html)
+[Explore the Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)[Scheduled AI tasks](https://amplifylabsai.com/blog/scheduled-ai-tasks)
 
 Research history
 
@@ -92,4 +92,4 @@ Original prototype corroborated by public follow-up and correspondence. Open-sou
 
 ### Related reading
 
-[Portable AI memory →](https://amplifylabsai.com/blog/portable-ai-memory.html)
+[Portable AI memory →](https://amplifylabsai.com/blog/portable-ai-memory)

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Continuous Intelligent Broadcasting"
-url: https://amplifylabsai.com/research/live-media.html
+url: https://amplifylabsai.com/research/live-media
 description: "Market-data visualization, automated editorial workflows, synthesized speech, audio mixing and stream monitoring."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Media systems / Project 04
+[← All research](https://amplifylabsai.com/#work)Media systems / Project 04
 Broadcast experiments
 
 # Continuous Intelligent Broadcasting
@@ -59,13 +59,13 @@ A broadcast that is technically running can still be unwatchable. Quality monito
 
 Our broadcast research also explores on-demand text-to-speech, multiple synthetic presenters, audio mixing, fact-gated scripts and timestamped transcripts. A deployed experiment reported five distinct voices; interactive latency and listening quality remain separate evaluation questions.
 
-**Related research:** [Real-time voice generation →](https://amplifylabsai.com/research/real-time-voice.html)
+**Related research:** [Real-time voice generation →](https://amplifylabsai.com/research/real-time-voice)
 
 ## Where it goes next
 
 Strengthen automatic perceptual quality checks, editorial variety, audio intelligibility and recovery.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 

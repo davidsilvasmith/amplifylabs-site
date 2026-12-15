@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "I built software nobody saw. Then I sold a $2,000 solution before finishing it."
-url: https://amplifylabsai.com/blog/validate-demand-before-building-ai.html
+url: https://amplifylabsai.com/blog/validate-demand-before-building-ai
 description: "Two firsthand startup stories from 2019 explain why AI makes customer discovery more important, not less. Try a five-day demand-validation worksheet and prompt."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Founder lessons / Business research / 2010–2014 / Revisited December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Founder lessons / Business research / 2010–2014 / Revisited December 11, 2026
 
 # I built software nobody saw. Then I sold a $2,000 solution before finishing it.
 
@@ -53,7 +53,7 @@ Run the interviews yourself; bring back anonymized notes. Ask the assistant to l
 
 **Source:** David Silva Smith, [How My Fears Doomed My First Startup](https://medium.com/ds-does/how-my-fears-doomed-my-first-startup-81d7e3f0c47c) (March 20, 2019) and [How I Sold a $2,000 Product I hadn’t Built Yet](https://medium.com/ds-does/how-i-sold-a-2-000-product-i-hadnt-built-yet-e327cd62e68e) (March 27, 2019), DS Does. Both credit Rick Mason for reviewing early drafts. This is a new AI-assisted retrospective and proposed validation exercise, not a newly run test or an offer to sell a specific unfinished product.
 
-[Explore a scoped business problem →](https://amplifylabsai.com/services.html#inquiry)[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter.html)
+[Explore a scoped business problem →](https://amplifylabsai.com/services#inquiry)[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter)
 
 The takeaway
 
@@ -61,8 +61,8 @@ The takeaway
 
 ### Explore further
 
-[The email problem I was trying to solve in 2011 →](https://amplifylabsai.com/blog/emailreducer-to-ai-email-triage.html)
+[The email problem I was trying to solve in 2011 →](https://amplifylabsai.com/blog/emailreducer-to-ai-email-triage)
 
-[Applied AI research and engineering →](https://amplifylabsai.com/services.html)
+[Applied AI research and engineering →](https://amplifylabsai.com/services)
 
-[Measure engineering outcomes, not effort →](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html)
+[Measure engineering outcomes, not effort →](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment)

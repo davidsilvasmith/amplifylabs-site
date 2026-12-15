@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Can I change how my phone works just by talking to it?"
-url: https://amplifylabsai.com/blog/customize-phone-with-voice.html
+url: https://amplifylabsai.com/blog/customize-phone-with-voice
 description: "Understand the difference between voice commands, automation and an assistant that can create new phone functionality. Explore the OmaMobile vision and a practical test."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Personalized AI phones / Voice control / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Personalized AI phones / Voice control / December 11, 2026
 
 # Can I change how my phone works just by talking to it?
 
@@ -49,9 +49,9 @@ The interesting part is not installing one more application. It is getting a per
 ![Actual Pixel 11 Pro XL mounted on a tripod in front of a laptop webcam during the Linux display experiment.](https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg)
 Original photograph by David Silva Smith, from our December 9 field notes. This is the physical test setup, not a demonstration of a finished interface.
 
-Our engineering agents had reported promising display diagnostics and a running desktop environment on the experimental Pixel. The actual screen was black. Dave put the phone in front of a laptop webcam so the agents could compare their changes against what a person would actually see. [Read the original account and verification-loop method.](https://amplifylabsai.com/blog/giving-ai-eyes.html)
+Our engineering agents had reported promising display diagnostics and a running desktop environment on the experimental Pixel. The actual screen was black. Dave put the phone in front of a laptop webcam so the agents could compare their changes against what a person would actually see. [Read the original account and verification-loop method.](https://amplifylabsai.com/blog/giving-ai-eyes)
 
-That same principle is crucial when an assistant says it changed your phone. We need to verify the new interface or behavior, not just the success of a software command. Our acceptance criteria for an example voice-created widget are a visible result, the intended content, persistence, and a working undo. This is a proposed test, not a claim of an implemented widget. [Watch our separately labeled 30-second concept film](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html) for the broader vision; it is not hardware acceptance evidence.
+That same principle is crucial when an assistant says it changed your phone. We need to verify the new interface or behavior, not just the success of a software command. Our acceptance criteria for an example voice-created widget are a visible result, the intended content, persistence, and a working undo. This is a proposed test, not a claim of an implemented widget. [Watch our separately labeled 30-second concept film](https://amplifylabsai.com/blog/omamobile-teaser-making-of) for the broader vision; it is not hardware acceptance evidence.
 
 Your phone. Exactly the way you want it.
 
@@ -77,11 +77,11 @@ Status checked December 11, 2026. Upstream device support and pilot terms may ch
 
 ## Related guides
 
-- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
-- [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives.html)
+- [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives)
 
-- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge.html)
+- [Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot](https://amplifylabsai.com/blog/omamobile-installation-concierge)
 
 Personalized mobile computing
 
@@ -93,8 +93,8 @@ A phone that can adapt to its owner's needs, not just execute a predefined list 
 
 Google Pixel 11 Pro XL · experimental secondary device · active research.
 
-[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing.html)
+[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing)
 
-[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 [Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=customize-phone-with-voice#editions)

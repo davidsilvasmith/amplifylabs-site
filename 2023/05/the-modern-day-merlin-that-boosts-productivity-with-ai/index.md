@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/05/the-modern-day-merlin-that-boosts-product
 description: "We all know that time is money. So when we hear that there are AI tools that can save us time and make us money, it's time for a Demo Day! On the docket today: Merlin."
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)May 31, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)May 31, 2023 / From the archive
 
 # The Modern Day Merlin That Boosts Productivity with AI
 

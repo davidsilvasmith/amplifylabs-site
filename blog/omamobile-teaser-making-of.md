@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "My AI made a commercial. Another AI said it would swipe past it."
-url: https://amplifylabsai.com/blog/omamobile-teaser-making-of.html
+url: https://amplifylabsai.com/blog/omamobile-teaser-making-of
 description: "Watch the 30-second OmaMobile concept film and see how an independent AI critique helped turn six versions into a final teaser. Copy the actual production prompt."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Making of / Creative intelligence / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Making of / Creative intelligence / December 9, 2026
 
 # My AI made a commercial. Another AI said it would swipe past it.
 
@@ -37,7 +37,7 @@ The reviewer was an AI, not a real audience panel. But it gave the production ag
 
 ### Want to explore the phone, rather than the filmmaking?
 
-Read our [guide to changing phone behavior by voice](https://amplifylabsai.com/blog/customize-phone-with-voice.html), check [OmaMobile compatibility and the Pixel 11 Pro XL](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html), or [join the free experimental pilot waitlist](https://amplifylabsai.com/founding-customers/?source=teaser-making-of#waitlist). The film above is a vision, not a finished phone demonstration.
+Read our [guide to changing phone behavior by voice](https://amplifylabsai.com/blog/customize-phone-with-voice), check [OmaMobile compatibility and the Pixel 11 Pro XL](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl), or [join the free experimental pilot waitlist](https://amplifylabsai.com/founding-customers/?source=teaser-making-of#waitlist). The film above is a vision, not a finished phone demonstration.
 
 ## It started with a conversation, not a production prompt.
 
@@ -168,14 +168,14 @@ Act as a viewer who has never heard of this product. Inspect the actual creative
 
 Then test the revision with real viewers. A useful critique points to a specific improvement; actual audience behavior is a different kind of evidence.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-[Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=film)Get the prompt ↑[Explore our filmmaking research](https://amplifylabsai.com/research/cinematic-media.html)
+[Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=film)Get the prompt ↑[Explore our filmmaking research](https://amplifylabsai.com/research/cinematic-media)
 
 Inside the case studyWatch the finished teaserThe original requestThree creative treatmentsThe final timelineSix versions and reviewsProduction and verificationThe actual creative promptReusable film processWhat we learned
 
 ### Related research
-[Reimagining the Smartphone](https://amplifylabsai.com/research/mobile-computing.html)[Generative Family Cinema](https://amplifylabsai.com/research/cinematic-media.html)[Managing autonomous AI teams](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[Reimagining the Smartphone](https://amplifylabsai.com/research/mobile-computing)[Generative Family Cinema](https://amplifylabsai.com/research/cinematic-media)[Managing autonomous AI teams](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)
 
 ### Project
 

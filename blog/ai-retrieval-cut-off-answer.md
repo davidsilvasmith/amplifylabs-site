@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Our search found the right document. Then it cut off the answer."
-url: https://amplifylabsai.com/blog/ai-retrieval-cut-off-answer.html
+url: https://amplifylabsai.com/blog/ai-retrieval-cut-off-answer
 description: "Before buying a smarter AI model, check what it is actually reading. A six-case synthetic retrieval test, lessons from 40 million scientific documents, and a practical evidence-checking prompt."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / AI reliability engineering / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / AI reliability engineering / December 11, 2026
 
 # Our search found the right document. Then it cut off the answer.
 

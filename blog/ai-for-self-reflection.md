@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Ask AI to ask you a better question."
-url: https://amplifylabsai.com/blog/ai-for-self-reflection.html
+url: https://amplifylabsai.com/blog/ai-for-self-reflection
 description: "Use AI for thoughtful self-reflection: explore assumptions, ask better questions and turn insight into one real-world action."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Personal growth / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Personal growth / December 9, 2026
 
 # Ask AI to ask you a better question.
 
@@ -25,7 +25,7 @@ In December 2025, Amplify Labs AI cofounder David Silva Smith discussed this app
 
 On November 3, 2025, Dave asked his assistant: “what are questions I should ask you to understand myself better?” That question turns the usual interaction around. Instead of guessing which capabilities are useful, ask the assistant to identify opportunities you might be overlooking.
 
-In a fresh December 2026 interview, the assistant initially wondered whether Dave was distracted during family time. He corrected it: he generally focuses on his children, but recently has been spending more time on work. Better questions changed the direction of the conversation. [Read the actual interview and what we learned.](https://amplifylabsai.com/blog/ai-better-father.html)
+In a fresh December 2026 interview, the assistant initially wondered whether Dave was distracted during family time. He corrected it: he generally focuses on his children, but recently has been spending more time on work. Better questions changed the direction of the conversation. [Read the actual interview and what we learned.](https://amplifylabsai.com/blog/ai-better-father)
 
 ## Start with curiosity instead of a conclusion
 
@@ -75,9 +75,9 @@ Updated December 11, 2026, using AI-assisted writing and the founder's historica
 
 At the end of the week, consider what changed in real life. The measure of success isn't how profound the conversation sounded.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-[Explore our research →](https://amplifylabsai.com/research/chief-of-staff.html)[More insights](https://amplifylabsai.com/blog/index.html)
+[Explore our research →](https://amplifylabsai.com/research/chief-of-staff)[More insights](https://amplifylabsai.com/blog/)
 
 Practical field notes
 
@@ -91,12 +91,12 @@ Personal practice and a published interview; no measured relationship or clinica
 
 ### Related reading
 
-[Assess mode and custom instructions →](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html)
+[Assess mode and custom instructions →](https://amplifylabsai.com/blog/assess-mode-custom-instructions)
 
 ### AI for a better life
 
-[I asked AI to turn my personality into a word. →](https://amplifylabsai.com/blog/ai-personal-values-acronym.html)
+[I asked AI to turn my personality into a word. →](https://amplifylabsai.com/blog/ai-personal-values-acronym)
 
-[I asked AI how to become a better father. It started asking me questions. →](https://amplifylabsai.com/blog/ai-better-father.html)
+[I asked AI how to become a better father. It started asking me questions. →](https://amplifylabsai.com/blog/ai-better-father)
 
-[Does your calendar reflect what you say matters most? →](https://amplifylabsai.com/blog/ai-calendar-values-alignment.html)
+[Does your calendar reflect what you say matters most? →](https://amplifylabsai.com/blog/ai-calendar-values-alignment)

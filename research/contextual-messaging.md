@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Context-Aware Text Messaging"
-url: https://amplifylabsai.com/research/contextual-messaging.html
+url: https://amplifylabsai.com/research/contextual-messaging
 description: "Connect relationship context to individually tailored text drafts, authorized sending and verified conversation-thread outcomes."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Relationship systems / Project 09
+[← All research](https://amplifylabsai.com/#work)Relationship systems / Project 09
 Verified workflow · ongoing research
 
 # Context-Aware Text Messaging
@@ -45,7 +45,7 @@ Separate bridge research investigates access to Apple Messages from Linux and re
 
 Improve recipient matching, timely follow-up context and send-once recovery; measure genuine human outcomes rather than the number of messages generated.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -65,9 +65,9 @@ Relationship maintenance, customer follow-up and service workflows where permiss
 
 ### Related research
 
-[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence.html)
+[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence)
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
 ### Research status
 

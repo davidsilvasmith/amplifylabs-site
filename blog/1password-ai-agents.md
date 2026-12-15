@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In."
-url: https://amplifylabsai.com/blog/1password-ai-agents.html
+url: https://amplifylabsai.com/blog/1password-ai-agents
 description: "An AI agent that hits a sign-in wall cannot finish real work. How to use a password manager like 1Password while keeping login access, allowed actions, and verification separate."
 ---
 
-[← Agent authority & access](https://amplifylabsai.com/blog/index.html#agent-authority) Field Notes / Credentials & Boundaries / December 13, 2026
+[← Agent authority & access](https://amplifylabsai.com/blog/#agent-authority) Field Notes / Credentials & Boundaries / December 13, 2026
 
 # Your AI Agent Can't Do Its Job If It Can't Log In. Here's Where 1Password Comes In.
 
@@ -15,7 +15,7 @@ By David Silva Smith · Amplify Labs AI · AI-assisted writing from documented e
 
 I want AI to run my technology infrastructure. That means it needs more than intelligence. It needs permission to use the tools that do the work.
 
-In my setup, 1Password is a key part of making that possible. When I set up a [dedicated virtual card](https://amplifylabsai.com/blog/ai-agent-credit-card.html) to let my agent pay for infrastructure, I made the payment credentials available through 1Password rather than pasting them into a conversation.
+In my setup, 1Password is a key part of making that possible. When I set up a [dedicated virtual card](https://amplifylabsai.com/blog/ai-agent-credit-card) to let my agent pay for infrastructure, I made the payment credentials available through 1Password rather than pasting them into a conversation.
 
 That is a small example of a much larger operational challenge: a capable agent that reaches a sign-in screen without authorized access cannot finish the job. Asking an assistant to manage infrastructure without a way to authenticate is like hiring a contractor, handing over the blueprint, and locking them out of the building. If I have to stop what I'm doing to log the agent in for every routine task, I become the bottleneck again.
 
@@ -89,7 +89,7 @@ Those risks are reasons to restrict which tools, accounts, and sessions an agent
 
 ## A grounded example: infrastructure purchasing
 
-In my own setup, the connection between credential hygiene and bounded authority shows up in ordinary IT operations. As I described in [giving my AI agent a dedicated virtual card](https://amplifylabsai.com/blog/ai-agent-credit-card.html), the agent provisions servers and manages recurring infrastructure charges using a card capped at $200 a month.
+In my own setup, the connection between credential hygiene and bounded authority shows up in ordinary IT operations. As I described in [giving my AI agent a dedicated virtual card](https://amplifylabsai.com/blog/ai-agent-credit-card), the agent provisions servers and manages recurring infrastructure charges using a card capped at $200 a month.
 
 Keeping the payment credentials in 1Password rather than in a chat thread keeps the secret out of conversation logs, while the dedicated virtual card enforces a monthly spending boundary at the card-provider level. Neither control replaces the other: 1Password protects how the credential is stored and retrieved, and the card limit constrains what that credential can spend.
 
@@ -121,7 +121,7 @@ I want you to handle [specific recurring task] on [tool or service]. Before rece
 
 Get one practical AI workflow lesson each week in **One Minute AI**, or talk with Amplify Labs AI about designing safe credential and approval boundaries for business operations.
 
- [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter.html) [Discuss bounded agent access →](https://amplifylabsai.com/services.html#inquiry)
+ [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter) [Discuss bounded agent access →](https://amplifylabsai.com/services#inquiry)
 
 **Sources & disclosure:** AI-assisted writing developed from David Silva Smith's documented first-person experience using 1Password in his IT infrastructure setup, combined with official 1Password documentation current as of December 2026 ([1Password CLI](https://1password.com/developers/cli), [1Password for Agents](https://support.1password.com/1password-for-agents/), [1Password for Agents Security](https://support.1password.com/1password-for-agents-security/), and [A practical security guide for developers](https://1password.com/blog/developer-guide-to-exposed-credentials)). Firsthand experience is distinguished from general recommendations and vendor-documented capabilities; no specific vault topology, autofill integration test, security audit, or vendor endorsement is implied.
 
@@ -147,10 +147,10 @@ Separate authentication, authorization, and verification before delegating real 
 
 ### Related reading
 
-- [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It. →](https://amplifylabsai.com/blog/ai-agent-credit-card.html)
+- [I Gave My AI Agent a Credit Card. Nine Months Later, I Kind of Forgot About It. →](https://amplifylabsai.com/blog/ai-agent-credit-card)
 
-- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries.html)
+- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries)
 
-- [The AI Chief of Staff research brief](https://amplifylabsai.com/research/chief-of-staff.html)
+- [The AI Chief of Staff research brief](https://amplifylabsai.com/research/chief-of-staff)
 
-[All insights →](https://amplifylabsai.com/blog/index.html)
+[All insights →](https://amplifylabsai.com/blog/)

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "The most interesting thing at MSU Design Day wasn't a robot."
-url: https://amplifylabsai.com/blog/msu-design-day-ai-everywhere.html
+url: https://amplifylabsai.com/blog/msu-design-day-ai-everywhere
 description: "Robots, drones and solar cars were fun. But the surprising part was how naturally engineering students were using AI. Firsthand field notes from Michigan State's Fall 2026 Design Day."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Notes from the Field / Michigan engineering / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)Notes from the Field / Michigan engineering / December 11, 2026
 
 # The most interesting thing at MSU Design Day wasn't a robot.
 
@@ -61,7 +61,7 @@ The **Facility for Rare Isotope Beams (FRIB) AI Knowledge Workspace** stood out 
 
 The students' poster describes a software platform for knowledge discovery, workflow assistance and institutional knowledge preservation. It brings together AI models, retrieval of existing information, databases and engineering analysis, with human review before publication.
 
-That's a fundamentally different ambition from simply giving people a chatbot. The interesting work is connecting the right knowledge to the right decisions, and making it possible to check the result. It's related to our own research on [persistent AI organizations](https://amplifylabsai.com/research/chief-of-staff.html), although their project has a distinct scientific and engineering focus.
+That's a fundamentally different ambition from simply giving people a chatbot. The interesting work is connecting the right knowledge to the right decisions, and making it possible to check the result. It's related to our own research on [persistent AI organizations](https://amplifylabsai.com/research/chief-of-staff), although their project has a distinct scientific and engineering focus.
 
 ## Two Michigan companies I'd like to build with
 
@@ -91,7 +91,7 @@ I'd like to build more connections between those groups. And I'd like to keep go
 
 **Sources and further reading:** [MSU Design Day](https://designday.msu.edu/) · [Fall 2026 event announcement](https://engineering.msu.edu/news/fall-design-day-feature-159-spartan-engineering-teams) · [Fall 2026 computer science capstone projects](https://capstone.cse.msu.edu/2026-08/projects/). Project descriptions are based on the university's public listings and my observations. Photos and video are original; AI assisted with drafting and editing these notes from my firsthand account.
 
-[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter.html)[Explore a business engineering challenge →](https://amplifylabsai.com/services.html#inquiry)
+[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter)[Explore a business engineering challenge →](https://amplifylabsai.com/services#inquiry)
 
 The takeaway
 
@@ -101,10 +101,10 @@ Look beyond AI-powered products. Ask how people are using AI to design, build an
 
 ### Explore the research
 
-[Autonomous engineering & orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous engineering & orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[When does a more rigorous AI engineering process pay off? →](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html)
+[When does a more rigorous AI engineering process pay off? →](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment)
 
 [Michigan State of AI survey →](https://amplifylabsai.com/state-of-ai/2026/)

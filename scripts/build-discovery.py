@@ -51,13 +51,29 @@ def sitemap_urls():
     return re.findall(r"<loc>([^<]+)</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
 
 
-def url_to_file(url):
-    path = urlparse(url).path
+def resolve_path(path):
+    """Map a public URL path to its source file the way GitHub Pages serves it.
+
+    Canonical public routes are extensionless (/about -> about.html) or directory URLs (/blog/ -> blog/index.html).
+    A path that still ends in .html resolves as a legacy alias to the same file. Returns None if nothing is served.
+    """
     rel = path.lstrip("/")
-    if not rel or rel.endswith("/"):
-        rel += "index.html"
-    f = ROOT / rel
-    return f if f.is_file() else None
+    candidates = [rel + "index.html"] if (not rel or rel.endswith("/")) else [rel, rel + ".html", rel + "/index.html"]
+    for c in candidates:
+        f = ROOT / c
+        if f.is_file(): return f
+    return None
+
+
+def url_to_file(url):
+    return resolve_path(urlparse(url).path)
+
+
+def canonical_url(rel):
+    """Clean public URL for a source file: foo.html -> /foo, dir/index.html -> /dir/, index.html -> /."""
+    if rel == "index.html": return ORIGIN + "/"
+    if rel.endswith("/index.html"): return ORIGIN + "/" + rel[:-len("index.html")]
+    return ORIGIN + "/" + (rel[:-5] if rel.endswith(".html") else rel)
 
 
 def md_rel(html_rel):
@@ -195,7 +211,7 @@ def homepage_graph(meta):
     org = {"@type": "Organization", "@id": ORIGIN + "/#organization", "name": SITE_NAME, "url": ORIGIN + "/",
            "logo": {"@type": "ImageObject", "url": LOGO}, "description": SITE_DESC,
            "foundingLocation": {"@type": "Place", "name": "Michigan, USA"},
-           "founder": [dict(p, **{"@id": ORIGIN + "/about.html#" + p["name"].lower().replace(" ", "-")}) for p in FOUNDERS],
+           "founder": [dict(p, **{"@id": ORIGIN + "/about#" + p["name"].lower().replace(" ", "-")}) for p in FOUNDERS],
            "sameAs": ORG_SAMEAS}
     site = {"@type": "WebSite", "@id": ORIGIN + "/#website", "url": ORIGIN + "/", "name": SITE_NAME,
             "description": meta.desc or SITE_DESC, "inLanguage": "en-US", "publisher": {"@id": ORIGIN + "/#organization"}}
@@ -295,6 +311,33 @@ def validate(pages, outputs):
     return errs
 
 
+HTML_LINK = re.compile(r'(?:href|content|action)="((?:https://amplifylabsai\.com)?[^"\s]*?\.html)(?:[#?][^"]*)?"')
+# Documented exceptions where a literal .html path is correct: the 404 page itself (not a routable URL).
+HTML_EXCEPTIONS = {"/404.html"}
+
+
+def clean_url_errors(pages):
+    """Reject public .html in canonical/sitemap/navigation links, and canonical/sitemap/source-file mismatches."""
+    errs, seen = [], {}
+    for p in pages:
+        want = canonical_url(p["rel"])
+        if p["url"] != want: errs.append(f"sitemap: {p['url']} should be the clean route {want}")
+        if p["url"] in seen: errs.append(f"sitemap: duplicate route {p['url']}")
+        seen[p["url"]] = p["rel"]
+        m = re.search(r'<link rel="canonical" href="([^"]*)"', p["html"])
+        if not m or m.group(1) != want: errs.append(f"{p['rel']}: canonical {m.group(1) if m else None} != {want}")
+        for h in HTML_LINK.findall(p["html"]):
+            path = urlparse(h).path if h.startswith("http") else h
+            if path in HTML_EXCEPTIONS: continue
+            errs.append(f"{p['rel']}: public link to .html file {h} (use the clean URL)")
+        for h in re.findall(r'href="([^"#?]+)', p["html"]):
+            if h.startswith(("http", "mailto:", "tel:", "javascript:", "data:")): continue
+            full = urljoin(p["url"], h)
+            target = resolve_path(urlparse(full).path)
+            if target is None and full not in INTENTIONAL_BROKEN: errs.append(f"{p['rel']}: dead internal link {h}")
+    return errs
+
+
 def main():
     check = "--check" in sys.argv
     pages = []
@@ -306,7 +349,7 @@ def main():
     outputs = {p["md_rel"]: p["md"] for p in pages}
     outputs["llms.txt"] = llms(pages); outputs["llms-full.txt"] = llms_full(pages)
     for p in pages: outputs[p["rel"]] = p["html"]
-    errs = validate(pages, {k: v for k, v in outputs.items() if not k.endswith(".html")})
+    errs = validate(pages, {k: v for k, v in outputs.items() if not k.endswith(".html")}) + clean_url_errors(pages)
     stale = [rel for rel, text in outputs.items() if not (ROOT / rel).is_file() or (ROOT / rel).read_text(encoding="utf-8") != text]
     if check:
         for e in errs: print("ERROR", e)

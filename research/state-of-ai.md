@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Michigan State of AI"
-url: https://amplifylabsai.com/research/state-of-ai.html
+url: https://amplifylabsai.com/research/state-of-ai
 description: "An annual challenge-first study of professional AI adoption, investment, outcomes and unmet business needs."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Business research / Project 07
+[← All research](https://amplifylabsai.com/#work)Business research / Project 07
 Inaugural study · questionnaire available
 
 # Michigan State of AI
@@ -43,7 +43,7 @@ The questionnaire is available now. The study is in its inaugural data-collectio
 
 All survey questions are optional. If you share contact information, Amplify Labs AI may follow up about benchmarking, AI research, events and relevant AI offerings. We intend to share aggregate findings and meaningful peer comparisons when sufficient data exists.
 
-[Take the survey →](https://amplifylabsai.com/state-of-ai/2026/)[Discuss this research](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Take the survey →](https://amplifylabsai.com/state-of-ai/2026/)[Discuss this research](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 

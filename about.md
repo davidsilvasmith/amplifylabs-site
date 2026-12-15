@@ -1,7 +1,7 @@
 <!-- discovery:md -->
 ---
 title: "Builders. Educators. Community makers."
-url: https://amplifylabsai.com/about.html
+url: https://amplifylabsai.com/about
 description: "Meet Amplify Labs AI cofounders Julie Holton Smith and David Silva Smith, their specialized AI agents, talks, community initiatives and research."
 ---
 
@@ -39,7 +39,7 @@ Julie is the founder and principal strategist of mConnexions, an entrepreneur, p
 David is a technology entrepreneur, software engineer and former chief technology officer of SPLT, which was acquired by Bosch. He builds and tests agent systems, autonomous engineering workflows and applied AI tools. He founded Singularity Sundays, co-founded the Lansing AI meetup with Julie, and shares practical technical lessons with entrepreneurs and engineering communities.
 
 [David's LinkedIn](https://www.linkedin.com/in/davidssmith/) · [GitHub](https://github.com/davidsilvasmith)
-[Explore his agent-systems research →](https://amplifylabsai.com/research/chief-of-staff.html)
+[Explore his agent-systems research →](https://amplifylabsai.com/research/chief-of-staff)
 
 Experimental research / David Silva Smith
 
@@ -62,35 +62,35 @@ Coordination / Priorities & continuity
 ### Chief of Staff
 
 The Chief of Staff keeps the bigger picture in view: goals, commitments, projects, decisions and the work that still needs attention. It brings specialist updates together, maintains durable knowledge and helps David decide what deserves his attention. Rather than starting from scratch in every conversation, it carries context forward.
-[Explore the Chief of Staff research →](https://amplifylabsai.com/research/chief-of-staff.html)
+[Explore the Chief of Staff research →](https://amplifylabsai.com/research/chief-of-staff)
 
 Execution / Project management & delivery
 
 ### Operations Manager
 
 The Operations Manager turns decisions into sustained execution. It breaks longer projects into stages, routes work to available agents and computing environments, tracks real progress, and coordinates recovery when a worker is interrupted. It looks for evidence of completion rather than treating an activity report as a finished task.
-[Explore agent orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Explore agent orchestration →](https://amplifylabsai.com/research/orchestration)
 
 Communication / Inbox intelligence
 
 ### Email Assistant
 
 The Email Assistant reviews incoming messages, surfaces important follow-ups and helps prepare responses. It separates routine traffic from commitments that need action, brings relevant context into drafts, and helps keep unresolved conversations visible. The human remains responsible for decisions and communication outside delegated authority.
-[Read about proactive assistants →](https://amplifylabsai.com/blog/scheduled-ai-tasks.html)
+[Read about proactive assistants →](https://amplifylabsai.com/blog/scheduled-ai-tasks)
 
 Analysis / Financial oversight
 
 ### Finance Assistant
 
 The Finance Assistant organizes financial context, reviews account activity and recurring obligations, and brings unusual changes or potential payment issues to David’s attention. It helps distinguish ordinary activity from exceptions that require a closer look. Its purpose is information, reconciliation and decision support—not independent investment or payment authority.
-[Explore the specialist-agent architecture →](https://amplifylabsai.com/research/chief-of-staff.html)
+[Explore the specialist-agent architecture →](https://amplifylabsai.com/research/chief-of-staff)
 
 Engineering / Implementation & review
 
 ### Coding Agents
 
 A flexible group of coding agents investigates problems, builds software, runs tests, reviews changes and refines implementation. Different models and environments can take on different parts of a project; a persistent record lets later workers build on earlier results. Their work includes experiments in mobile Linux, media production and agent infrastructure, with testing and review before changes are accepted.
-[Meet the engineering workflow →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[Meet the engineering workflow →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)
 
 These are illustrated profiles of software-agent roles, not human employees, individual fixed models or live activity indicators. The systems operate within defined permissions and are part of our ongoing applied research.
 
@@ -109,7 +109,7 @@ GitHub, email, calendars, documents and persistent project records
 Execution & verification
 Linux, macOS, browser automation, coding tools and testing
 
-[Explore how our systems work across tools and computers →](https://amplifylabsai.com/research/cross-device-computing.html)
+[Explore how our systems work across tools and computers →](https://amplifylabsai.com/research/cross-device-computing)
 
 03 / Building community
 
@@ -148,15 +148,15 @@ May 8, 2024 / Michigan Mortgage Lenders Association, Mid Chapter / David Silva S
 #### Mid Chapter AI Luncheon
 
 David presented on practical applications of artificial intelligence for business growth to the mid-Michigan mortgage and real estate community at Michigan State University's Brody Square in East Lansing. The event was coordinated with a Fifth Third Bank mortgage professional and the association's Mid Chapter.
-[April 2024 association newsletter ↗](https://myemail.constantcontact.com/MMLA-Connect---Keeping-you-informed--.html?aid=-Q1eeO0zhX0&soid=1140024659853)
+[April 2024 association newsletter ↗](https://myemail.constantcontact.com/MMLA-Connect---Keeping-you-informed--?aid=-Q1eeO0zhX0&soid=1140024659853)
 
 December 2026 / Long Angle / David Silva Smith
 
-#### [Beyond the Chatbot — Building a Personal AI Organization](https://amplifylabsai.com/talks/beyond-the-chatbot.html)
+#### [Beyond the Chatbot — Building a Personal AI Organization](https://amplifylabsai.com/talks/beyond-the-chatbot)
 
 A member-community presentation on orchestrating specialized AI agents, persistent knowledge, delegated work and verification. See how a proactive AI organization protected 850 wedding photos and learn how to build your first durable workflow.
-[View the self-guided presentation →](https://amplifylabsai.com/talks/beyond-the-chatbot.html)
-[Explore the related research →](https://amplifylabsai.com/research/chief-of-staff.html)
+[View the self-guided presentation →](https://amplifylabsai.com/talks/beyond-the-chatbot)
+[Explore the related research →](https://amplifylabsai.com/research/chief-of-staff)
 
 2026 / Kart Expo / Julie Holton Smith / Keynote
 
@@ -209,14 +209,14 @@ Originally shared by FOX 47 News; the broadcaster's video was uploaded July 17, 
 #### AI-powered wearable health insights
 
 Julie and David explored an early Oura and GPT-4 application developed with Michigan State University students Riley Cook and Logan Morof. A later episode revisited the project and demonstrated Oura's AI Advisor.
-[Expert Connexions follow-up ↗](https://www.linkedin.com/posts/expert-connexions_ouraring-ai-sleeptech-activity-7240040415779778562-yzLf) [Read the research history →](https://amplifylabsai.com/blog/wearable-health-intelligence.html)
+[Expert Connexions follow-up ↗](https://www.linkedin.com/posts/expert-connexions_ouraring-ai-sleeptech-activity-7240040415779778562-yzLf) [Read the research history →](https://amplifylabsai.com/blog/wearable-health-intelligence)
 
 December 2, 2025 / Michigan Reimagined / David Silva Smith / Interview
 
 #### Using AI for Self-Understanding
 
 David joined host Chris Buck to discuss using AI to uncover more useful questions about himself and translate reflection into action as a father and partner.
-[Watch the original interview ↗](https://www.youtube.com/watch?v=l13PZxLlsx4) [Read the related field notes →](https://amplifylabsai.com/blog/ai-for-self-reflection.html)
+[Watch the original interview ↗](https://www.youtube.com/watch?v=l13PZxLlsx4) [Read the related field notes →](https://amplifylabsai.com/blog/ai-for-self-reflection)
 
 May 2024 / Expert Connexions / Julie Holton Smith / Interview
 
@@ -254,7 +254,7 @@ October 7, 2025 / Long Angle Detroit / David Silva Smith / Workshop host
 #### Values x AI — A Playful Long Angle Detroit Evening
 
 David organized an interactive workshop at Bamboo Royal Oak, designed to demonstrate how ChatGPT and its memory features could help people explore core values, articulate a personal motto and create a memorable acronym. The planned format invited participants to follow along on their own devices and share their reflections.
-[Explore AI for self-reflection →](https://amplifylabsai.com/blog/ai-for-self-reflection.html)
+[Explore AI for self-reflection →](https://amplifylabsai.com/blog/ai-for-self-reflection)
 
 May 19, 2026 / Lansing Codes and Lansing Claw / David Silva Smith / Event co-host
 
@@ -291,9 +291,9 @@ August 2023 / Amplify Labs AI / Cofounder education
 #### How to Design Flyers Using ChatGPT and Midjourney
 
 Practical guidance for combining AI-assisted messaging and image generation with creative judgment.
-[Read the refreshed guide →](https://amplifylabsai.com/2023/08/how-to-design-flyers-using-chatgpt-and-midjourney/index.html)
+[Read the refreshed guide →](https://amplifylabsai.com/2023/08/how-to-design-flyers-using-chatgpt-and-midjourney/)
 
-[Invite us to speak →](mailto:hello@amplifylabsai.com?subject=AI%20speaking%20or%20workshop%20inquiry)[Discuss an event or collaboration](https://amplifylabsai.com/contact.html)
+[Invite us to speak →](mailto:hello@amplifylabsai.com?subject=AI%20speaking%20or%20workshop%20inquiry)[Discuss an event or collaboration](https://amplifylabsai.com/contact)
 
 05 / Our approach
 
@@ -309,7 +309,7 @@ Explore the lab
 
 ### Based in Michigan. Built for the real world.
 
-[Research projects](https://amplifylabsai.com/index.html#work)
+[Research projects](https://amplifylabsai.com/#work)
 
-[Michigan State of AI research](https://amplifylabsai.com/research/state-of-ai.html)
-[Get in touch](https://amplifylabsai.com/contact.html)
+[Michigan State of AI research](https://amplifylabsai.com/research/state-of-ai)
+[Get in touch](https://amplifylabsai.com/contact)

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Intelligent Television & Media Access"
-url: https://amplifylabsai.com/research/intelligent-television.html
+url: https://amplifylabsai.com/research/intelligent-television
 description: "Custom television catalogs, automatic media discovery, artwork, playback and cross-platform device experiments."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Media systems / Project 12
+[← All research](https://amplifylabsai.com/#work)Media systems / Project 12
 Working prototypes · device-tested
 
 # Intelligent Television & Media Access
@@ -41,7 +41,7 @@ The final mile matters. An impressive film has little value if finding it, launc
 
 Expand cross-device compatibility, test seeking and playback reliability under realistic conditions, and explore unified viewing lists without interfering with an active viewer.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -61,9 +61,9 @@ Personalized media libraries, event recaps, digital signage and accessible conte
 
 ### Related research
 
-[Generative family cinema →](https://amplifylabsai.com/research/cinematic-media.html)
+[Generative family cinema →](https://amplifylabsai.com/research/cinematic-media)
 
-[Intelligent photo archives →](https://amplifylabsai.com/research/photo-intelligence.html)
+[Intelligent photo archives →](https://amplifylabsai.com/research/photo-intelligence)
 
 ### Research status
 

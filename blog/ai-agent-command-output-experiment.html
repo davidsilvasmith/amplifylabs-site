@@ -9,7 +9,7 @@
   <meta property="og:type" content="article">
   <meta property="og:title" content="Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?">
   <meta property="og:description" content="Antigravity 1.5.31 fixes background task-log rewrites. Our experiment separates disk writes, context bloat and quota drain, and tests deterministic failure-only output.">
-  <meta property="og:url" content="https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html">
+  <meta property="og:url" content="https://amplifylabsai.com/blog/ai-agent-command-output-experiment">
   <meta property="og:image" content="https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -22,9 +22,9 @@
   <meta name="twitter:image" content="https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg">
   <link rel="icon" href="../mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../lab.css">
-  <link rel="canonical" href="https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html">
+  <link rel="canonical" href="https://amplifylabsai.com/blog/ai-agent-command-output-experiment">
   <script defer src="/analytics.js"></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?","description":"Google Antigravity high token usage, quota drain and SSD write amplification: version 1.5.31 fixes task-log rewrites; our deterministic output-filtering experiment remains in progress.","datePublished":"2026-12-14","dateModified":"2026-12-15","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","@id":"https://amplifylabsai.com/#organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/ai-agent-command-output-experiment.html"},"image":"https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?","description":"Google Antigravity high token usage, quota drain and SSD write amplification: version 1.5.31 fixes task-log rewrites; our deterministic output-filtering experiment remains in progress.","datePublished":"2026-12-14","dateModified":"2026-12-15","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","@id":"https://amplifylabsai.com/#organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/ai-agent-command-output-experiment"},"image":"https://amplifylabsai.com/assets/field-notes/ai-agent-command-output-experiment/command-filter-preview.jpg","inLanguage":"en-US"}</script>
   <style>
     .exp-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:6px 13px;border-radius:999px;background:rgba(66,215,233,.14);border:1px solid #42d7e9;color:#9cf0ff;font-family:var(--mono);font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
     .series-figure{margin:28px 0;padding:clamp(16px,3vw,28px);background:var(--white);border:1px solid var(--line);border-radius:8px}
@@ -98,15 +98,15 @@
   <a href="#main" class="skip">Skip to content</a>
   <header class="top">
     <nav class="wrap nav" aria-label="Main navigation">
-      <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+      <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
       <div class="links">
-        <a href="../index.html#work">Research</a>
-        <a href="../research/state-of-ai.html">State of AI</a>
-        <a href="../services.html">Work with us</a>
-        <a href="../about.html">About</a>
-        <a href="../tools.html">Free tools</a>
-        <a href="../blog/index.html">Insights</a>
-        <a class="navcta" href="../contact.html">Contact</a>
+        <a href="../#work">Research</a>
+        <a href="../research/state-of-ai">State of AI</a>
+        <a href="../services">Work with us</a>
+        <a href="../about">About</a>
+        <a href="../tools">Free tools</a>
+        <a href="../blog/">Insights</a>
+        <a class="navcta" href="../contact">Contact</a>
       </div>
     </nav>
   </header>
@@ -114,7 +114,7 @@
   <main id="main">
     <section class="detail-hero">
       <div class="wrap">
-        <a class="crumb" href="index.html#autonomous-organization">← The Autonomous Organization</a>
+        <a class="crumb" href="./#autonomous-organization">← The Autonomous Organization</a>
         <span class="eyebrow">Field Notes / Experiment in progress · December 14, 2026</span>
         <div class="exp-badge">Experiment in progress</div>
         <h1>Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?</h1>
@@ -126,7 +126,7 @@
     <section class="section">
       <div class="wrap detail">
         <article class="detail-copy">
-          <p>I use AI coding agents for real engineering work, including building and testing Linux software for <a href="../research/mobile-computing.html">OmaMobile</a>. A kernel compilation or verbose test suite can pour thousands of lines into a terminal. Most of that stream is proof that routine steps worked normally.</p>
+          <p>I use AI coding agents for real engineering work, including building and testing Linux software for <a href="../research/mobile-computing">OmaMobile</a>. A kernel compilation or verbose test suite can pour thousands of lines into a terminal. Most of that stream is proof that routine steps worked normally.</p>
           <p>The model usually needs four things: whether the command passed, where it failed, which early warnings matter and what to check next. Why pay an expensive reasoning model—in tokens, context window space, or quota—to read all the rest?</p>
           <p>That question collides with a timely complaint among developers using Google Antigravity: Google Antigravity high token usage, sudden quota drain and excessive disk writes. Before jumping to conclusions, it helps to separate the reports from what we actually observed on our own hardware.</p>
 
@@ -336,7 +336,7 @@ log_ref:  logs/run-20261214-example.log</pre>
             <button class="button outline" type="button" data-editorial-copy="editorial-prompt" hidden>Copy prompt</button>
             <span role="status" style="display:block;font-size:.85rem;margin-top:6px"></span>
           </div>
-          <p>This fits directly into a broader lesson from operating multi-agent workflows: <a href="engineering-the-ai-engineering-system.html">the new software engineer engineers the system that writes the software</a>. A build should surface real errors and warnings. A test suite should speak up when something fails or looks suspicious—and stay quiet when everything passes.</p>
+          <p>This fits directly into a broader lesson from operating multi-agent workflows: <a href="engineering-the-ai-engineering-system">the new software engineer engineers the system that writes the software</a>. A build should surface real errors and warnings. A test suite should speak up when something fails or looks suspicious—and stay quiet when everything passes.</p>
 
           <h2 id="experiment-status">Experiment in progress: what we still do not know</h2>
           <p><strong>This remains an experiment in progress.</strong> We do not know yet how much deterministic output filtering and failure-only test reporting save in real model tokens, quota consumption, disk wear, dollar cost, or engineering time across comparable multi-hour coding campaigns. Measuring matched real runs—and verifying that agents never miss early warnings or silent failures—is the next step.</p>
@@ -349,8 +349,8 @@ log_ref:  logs/run-20261214-example.log</pre>
             <h2 id="next-steps-title" style="margin-top:0">Follow the experiment as results come in</h2>
             <p>Subscribe to <strong>One Minute AI</strong> for practical experiments, measured lessons and techniques you can use right away—or explore our broader engineering orchestration research.</p>
             <div class="actions">
-              <a class="button darkbutton" href="../newsletter.html">Subscribe to One Minute AI →</a>
-              <a class="button outline" href="../research/orchestration.html">Explore engineering orchestration research →</a>
+              <a class="button darkbutton" href="../newsletter">Subscribe to One Minute AI →</a>
+              <a class="button outline" href="../research/orchestration">Explore engineering orchestration research →</a>
             </div>
           </section>
 
@@ -374,10 +374,10 @@ log_ref:  logs/run-20261214-example.log</pre>
           </ol>
           <h3>Related research</h3>
           <ul class="series-links">
-            <li><a href="engineering-the-ai-engineering-system.html">The new software engineer engineers the system that writes the software. →</a></li>
-            <li><a href="pstack-ai-engineering-experiment.html">More AI isn't always better AI: we tested Pstack.</a></li>
-            <li><a href="../research/orchestration.html">Autonomous Engineering &amp; Orchestration →</a></li>
-            <li><a href="index.html#autonomous-organization">The Autonomous Organization series →</a></li>
+            <li><a href="engineering-the-ai-engineering-system">The new software engineer engineers the system that writes the software. →</a></li>
+            <li><a href="pstack-ai-engineering-experiment">More AI isn't always better AI: we tested Pstack.</a></li>
+            <li><a href="../research/orchestration">Autonomous Engineering &amp; Orchestration →</a></li>
+            <li><a href="./#autonomous-organization">The Autonomous Organization series →</a></li>
           </ul>
         </aside>
       </div>
@@ -388,15 +388,15 @@ log_ref:  logs/run-20261214-example.log</pre>
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+          <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
           <p>Independent applied AI research and engineering. Based in Michigan. Built for the real world.</p>
         </div>
         <div class="footlinks">
-          <a href="../tools.html">Free tools</a>
-          <a href="../index.html#work">Projects</a>
-          <a href="../research/state-of-ai.html">Business research</a>
-          <a href="../services.html">Collaborate</a>
-          <a href="../blog/index.html">Insights</a>
+          <a href="../tools">Free tools</a>
+          <a href="../#work">Projects</a>
+          <a href="../research/state-of-ai">Business research</a>
+          <a href="../services">Collaborate</a>
+          <a href="../blog/">Insights</a>
           <a href="mailto:hello@amplifylabsai.com">Email us</a>
         </div>
       </div>

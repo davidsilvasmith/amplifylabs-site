@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Your AI is answering the wrong question. And you asked it."
-url: https://amplifylabsai.com/blog/assess-mode-custom-instructions.html
+url: https://amplifylabsai.com/blog/assess-mode-custom-instructions
 description: "A reusable assess-mode instruction helps AI challenge assumptions, verify facts and improve decisions rather than simply answer the literal prompt."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / Applied AI / December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / Applied AI / December 9, 2026
 
 # Your AI is answering the wrong question. And you asked it.
 
@@ -96,7 +96,7 @@ Our next research direction is to compare default, lightweight and comprehensive
 
 ## Beyond better answers: iterative quality engineering
 
-Assessment-oriented prompting improves the starting question. A quality loop goes further: it evaluates actual artifacts, retains the strongest version and performs evidence-led revisions. [Explore the summer 2026 quality-loop experiments and reusable prompt.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)
+Assessment-oriented prompting improves the starting question. A quality loop goes further: it evaluates actual artifacts, retains the strongest version and performs evidence-led revisions. [Explore the summer 2026 quality-loop experiments and reusable prompt.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)
 
 ## From a prompt to a system
 
@@ -108,9 +108,9 @@ The principle: teach AI what a good decision looks like, then test whether it ac
 
 Take a real decision you haven't made yet. Ask your ordinary assistant for an answer, then repeat the same request with the lightweight instruction above in a fresh conversation. Compare whether each response identified the actual goal, found a better alternative, checked consequential facts and gave a useful next step. Count unnecessary complexity too. These are evaluation criteria, not a promise that the instruction always wins.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-[Explore the AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)[Our project history](https://amplifylabsai.com/blog/building-with-ai-2023-2026.html)
+[Explore the AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)[Our project history](https://amplifylabsai.com/blog/building-with-ai-2023-2026)
 
 Experiment brief
 
@@ -128,6 +128,6 @@ Dated working instructions and practical usage; no controlled comparative outcom
 
 ### Related field notes
 
-[Managing an autonomous AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[Managing an autonomous AI engineering team →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)
 
-[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous engineering and orchestration →](https://amplifylabsai.com/research/orchestration)

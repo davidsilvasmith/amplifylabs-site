@@ -1,7 +1,7 @@
 <!-- discovery:md -->
 ---
 title: "See what we've actually built."
-url: https://amplifylabsai.com/case-studies.html
+url: https://amplifylabsai.com/case-studies
 description: "Evidence from our internal applied AI research, with methods, results and limitations."
 ---
 
@@ -11,7 +11,7 @@ Applied research / Evidence, not hype
 
 Research should reveal what is useful, where it breaks and what it takes to turn an idea into a real capability. These examples come from our own systems and prototypes, not paid client engagements.
 
-[Discuss your business challenge →](https://amplifylabsai.com/services.html#inquiry)[Explore all research](https://amplifylabsai.com/index.html#work)
+[Discuss your business challenge →](https://amplifylabsai.com/services#inquiry)[Explore all research](https://amplifylabsai.com/#work)
 
 December 2026 / Digital operations
 
@@ -35,8 +35,8 @@ December 2026 / Relationship intelligence
 **Evidence:** Historical extraction and import records show 1,687 supported facts added to 296 existing profiles. A separate authorized messaging experiment recorded 84 individually prepared outbound messages through thread readback.
 
 **Limits:** Bounded internal corpus, not every fact independently audited. No customer deployment, sales conversion or guaranteed delivery claim.
-[Relationship research →](https://amplifylabsai.com/research/relationship-intelligence.html) · [Messaging experiment →](https://amplifylabsai.com/research/contextual-messaging.html)
-[New field notes: why successful syncs can still miss knowledge →](https://amplifylabsai.com/blog/ai-data-pipeline-reliability.html)
+[Relationship research →](https://amplifylabsai.com/research/relationship-intelligence) · [Messaging experiment →](https://amplifylabsai.com/research/contextual-messaging)
+[New field notes: why successful syncs can still miss knowledge →](https://amplifylabsai.com/blog/ai-data-pipeline-reliability)
 
 Ongoing / AI operations
 
@@ -49,7 +49,7 @@ Ongoing / AI operations
 **Evidence:** The lab uses an AI Chief of Staff, Operations Manager and multiple engineering workers. Field notes document actual failures and lessons from multi-day engineering.
 
 **Limits:** Individual successes do not establish universal unattended reliability. Physical and external-system tests remain essential.
-[See the system →](https://amplifylabsai.com/research/chief-of-staff.html) · [Read seven lessons →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html)
+[See the system →](https://amplifylabsai.com/research/chief-of-staff) · [Read seven lessons →](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering)
 
 December 2026 / Creative engineering
 
@@ -61,14 +61,14 @@ December 2026 / Creative engineering
 **Evidence:** The making-of article links the film, actual production prompt and revision history.
 
 **Limits:** This is a concept film, not a shipped-phone demonstration or advertising-performance study. Reviewers were AI systems, not human audiences.
-[Watch the concept film →](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html)
+[Watch the concept film →](https://amplifylabsai.com/blog/omamobile-teaser-making-of)
 
 ## Bring us a real problem.
 
 Discuss whether a scoped assessment, research sprint or implementation makes sense for your business.
-[Discuss your challenge →](https://amplifylabsai.com/services.html#inquiry)
+[Discuss your challenge →](https://amplifylabsai.com/services#inquiry)
 
 ### Prefer one tip at a time?
 
 Get a practical AI idea each week.
-[Explore One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Explore One Minute AI →](https://amplifylabsai.com/newsletter)

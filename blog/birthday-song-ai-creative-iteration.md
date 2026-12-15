@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "How do you know when an AI song is good enough?"
-url: https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html
+url: https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration
 description: "A first-birthday song experiment offers a practical approach to creative AI: compare real recordings, preserve the best version and judge emotional impact rather than self-scores."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Creative case study / August 2026 / Published December 9, 2026
+[← All insights](https://amplifylabsai.com/blog/)Creative case study / August 2026 / Published December 9, 2026
 
 # How do you know when an AI song is good enough?
 
@@ -51,13 +51,13 @@ For a song-led video, first lock enough of the music that timing, scene length a
 
 ## An earlier music experiment
 
-The first-birthday project was distinct from the August 2025 *Welcome Ariana* song. That earlier project emphasized Suno revisions and was followed by a substantial songwriting research document. [Listen to the original welcome song and explore the recovered 2025 research.](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting.html)
+The first-birthday project was distinct from the August 2025 *Welcome Ariana* song. That earlier project emphasized Suno revisions and was followed by a substantial songwriting research document. [Listen to the original welcome song and explore the recovered 2025 research.](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting)
 
 ## Why this experiment matters.
 
 Personal creative projects are a demanding test for AI because the quality bar cannot be satisfied by a generic polished answer. Success depends on intention, taste, specificity and actual listening. The goal is not to remove the human creator, but to spend human attention on the decisions that matter and let the system handle more of the exploration and iteration.
 
-The same principle informed our later [30-second OmaMobile film](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html), where the production agent compared distinct concepts, rendered real versions, received unprimed AI critiques, and revised the audiovisual result. Those December records show what the more mature workflow could document that the August project could not.
+The same principle informed our later [30-second OmaMobile film](https://amplifylabsai.com/blog/omamobile-teaser-making-of), where the production agent compared distinct concepts, rendered real versions, received unprimed AI critiques, and revised the audiovisual result. Those December records show what the more mature workflow could document that the August project could not.
 
 **Evidence and limitations.** Sources: August 5 conversation excerpts and dated August 11–12 birthday production notes; founder's December recollection of the summer iteration experiments. The suggested matrix and listening workflow are new recommendations. The song, lyrics, recordings and private family material are not published here.
 
@@ -69,10 +69,10 @@ Help me compare two versions of a song. Define what the intended listener should
 
 Listen to both versions without their previous scores. If you have an independent listener, ask them what they remember and feel before revealing your own preference.
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
-Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method.html)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops.html)
+Series / Iterative AI quality engineering[Stop asking AI to think harder. Give it a quality loop.](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)[The champion method: an AI painting for Julie's birthday.](https://amplifylabsai.com/blog/birthday-painting-champion-method)[A birthday song and the challenge of making AI more creative.](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration)[From ChatGPT on my iPhone to autonomous quality loops.](https://amplifylabsai.com/blog/web-to-computer-use-loops)
 
 ### Related research
-[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026.html)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration.html)
+[OmaMobile: the finished film and its production prompt](https://amplifylabsai.com/blog/omamobile-teaser-making-of)[Assess-mode instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions)[Project history, 2023–2026](https://amplifylabsai.com/blog/building-with-ai-2023-2026)[Autonomous engineering and orchestration](https://amplifylabsai.com/research/orchestration)
 Historical records, retrospective observations, and proposed methods are identified separately. Private creative material is not included.

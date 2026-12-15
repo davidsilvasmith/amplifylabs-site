@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot"
-url: https://amplifylabsai.com/blog/omamobile-installation-concierge.html
+url: https://amplifylabsai.com/blog/omamobile-installation-concierge
 description: "Compare Amplify Labs AI's Explorer, Founder and Concierge pilot options for the experimental Pixel 11 Pro XL. Understand what you are paying for and the current waitlist."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)OmaMobile / Purchase and setup / December 11, 2026
+[← All insights](https://amplifylabsai.com/blog/)OmaMobile / Purchase and setup / December 11, 2026
 
 # Where can I buy a phone with OmaMobile installed? Amplify Labs AI's Pixel 11 Pro XL pilot
 
@@ -45,7 +45,7 @@ What does your phone do that annoys you? What should it do instead? Which critic
 
 ## Evidence before a customer commitment
 
-Our December 10 [submitted hardware findings](https://github.com/derekross/omamobile/pull/1351) are a useful window into the engineering effort: a real development Pixel has been tested for individual Wi-Fi, Bluetooth/audio, touch-controller and suspend behaviors. They are not a release announcement. Our [model-specific hardware checkpoint](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html) summarizes the measured results and limitations; the underlying contribution is open for review. We also [documented a real display failure](https://amplifylabsai.com/blog/giving-ai-eyes.html) rather than treating software diagnostics as proof of a working screen.
+Our December 10 [submitted hardware findings](https://github.com/derekross/omamobile/pull/1351) are a useful window into the engineering effort: a real development Pixel has been tested for individual Wi-Fi, Bluetooth/audio, touch-controller and suspend behaviors. They are not a release announcement. Our [model-specific hardware checkpoint](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl) summarizes the measured results and limitations; the underlying contribution is open for review. We also [documented a real display failure](https://amplifylabsai.com/blog/giving-ai-eyes) rather than treating software diagnostics as proof of a working screen.
 
 For a potential customer, use that same evidence-first standard. Before committing to a particular scope, agree in writing on the target hardware and build, the specific workflows that matter, what each success test looks like, how to keep your main phone and data safe, and which unverified capabilities are outside the agreed delivery. A paid setup service should remove engineering effort for you; it should not transfer an undisclosed hardware risk to you. These are proposed acceptance principles, not new program terms or a guarantee that the requested functions are available.
 
@@ -73,11 +73,11 @@ Status checked December 11, 2026. Upstream device support and pilot terms may ch
 
 ## Related guides
 
-- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+- [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
-- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile.html)
+- [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile)
 
-- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice.html)
+- [Can I change how my phone works just by talking to it?](https://amplifylabsai.com/blog/customize-phone-with-voice)
 
 Personalized mobile computing
 
@@ -89,8 +89,8 @@ A phone that can adapt to its owner's needs, not just execute a predefined list 
 
 Google Pixel 11 Pro XL · experimental secondary device · active research.
 
-[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing.html)
+[Our mobile computing research →](https://amplifylabsai.com/research/mobile-computing)
 
-[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
+[OmaMobile installation and compatibility →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 [Founding Customer Program →](https://amplifylabsai.com/founding-customers/?source=omamobile-installation-concierge#editions)

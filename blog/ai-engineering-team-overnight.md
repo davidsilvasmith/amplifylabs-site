@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "I left my AI engineering team working overnight. Here's what changed."
-url: https://amplifylabsai.com/blog/ai-engineering-team-overnight.html
+url: https://amplifylabsai.com/blog/ai-engineering-team-overnight
 description: "A 14-hour field experiment in autonomous engineering: measured results, open-source contributions, unfinished work and a practical way to delegate outcomes."
 ---
 
-[← The Autonomous Organization](https://amplifylabsai.com/blog/index.html#autonomous-organization)The Autonomous Organization / Field experiment / December 13, 2026
+[← The Autonomous Organization](https://amplifylabsai.com/blog/#autonomous-organization)The Autonomous Organization / Field experiment / December 13, 2026
 
 # I left my AI engineering team working overnight. Here's what changed.
 
@@ -14,7 +14,7 @@ What happens when leaving work for the evening no longer means your projects sto
 Amplify Labs AI · Field notes from David Silva Smith's engineering research
 
 ![Pixel 11 Pro XL on a tripod facing a laptop webcam during an earlier display experiment.](https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg)
-Original lab photograph by David Silva Smith from our earlier [physical-verification experiment](https://amplifylabsai.com/blog/giving-ai-eyes.html). This is the experimental setup, not a photograph from the overnight run.
+Original lab photograph by David Silva Smith from our earlier [physical-verification experiment](https://amplifylabsai.com/blog/giving-ai-eyes). This is the experimental setup, not a photograph from the overnight run.
 
 At 5 p.m. on December 12, the engineering project was still unfinished. At 7:12 the next morning, it was still unfinished. But the distance between those two points had changed considerably.
 
@@ -60,7 +60,7 @@ Choose one project that could make useful progress without me. Define a measurab
 
 **Research status:** These are selected results and lessons from our own experimental work, with AI-assisted drafting and editorial synthesis. We distinguish measured outcomes from proposed business applications. No client results or commercial readiness are implied.
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Bring us a business problem →](https://amplifylabsai.com/services.html#inquiry)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Bring us a business problem →](https://amplifylabsai.com/services#inquiry)
 
 The Autonomous Organization
 
@@ -70,12 +70,12 @@ Field experiments in organizing AI around real objectives, evidence and responsi
 
 ### Continue reading
 
-- [How AI cut idle processor load by nearly 99% on a real phone](https://amplifylabsai.com/blog/ai-idle-processor-reduction.html)
+- [How AI cut idle processor load by nearly 99% on a real phone](https://amplifylabsai.com/blog/ai-idle-processor-reduction)
 
-- [What happens when humans become the bottleneck?](https://amplifylabsai.com/blog/ai-human-review-bottleneck.html)
+- [What happens when humans become the bottleneck?](https://amplifylabsai.com/blog/ai-human-review-bottleneck)
 
-- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries.html)
+- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries)
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[All articles in this series →](https://amplifylabsai.com/blog/index.html#autonomous-organization)
+[All articles in this series →](https://amplifylabsai.com/blog/#autonomous-organization)

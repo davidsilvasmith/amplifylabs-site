@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Three years of building with AI: what survived, what failed, what changed."
-url: https://amplifylabsai.com/blog/building-with-ai-2023-2026.html
+url: https://amplifylabsai.com/blog/building-with-ai-2023-2026
 description: "Explore Amplify Labs AI experiments from 2023 to 2026: failed prototypes, original art and music, AI memory, engineering and practical lessons for your own work."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Project history / 2023–2026
+[← All insights](https://amplifylabsai.com/blog/)Project history / 2023–2026
 
 # Three years of building with AI: what survived, what failed, what changed.
 
@@ -17,11 +17,11 @@ Our research includes an email agent that never worked. It also includes music, 
 
 Start with what interests you
 
-- **Get useful AI techniques:** [better questions](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html), [portable memory](https://amplifylabsai.com/blog/portable-ai-memory.html) and [scheduled work](https://amplifylabsai.com/blog/scheduled-ai-tasks.html).
+- **Get useful AI techniques:** [better questions](https://amplifylabsai.com/blog/assess-mode-custom-instructions), [portable memory](https://amplifylabsai.com/blog/portable-ai-memory) and [scheduled work](https://amplifylabsai.com/blog/scheduled-ai-tasks).
 
-- **See how AI can improve creative work:** [a real painting rubric](https://amplifylabsai.com/blog/birthday-painting-champion-method.html), [original music](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting.html) and [the making of a concept film](https://amplifylabsai.com/blog/omamobile-teaser-making-of.html).
+- **See how AI can improve creative work:** [a real painting rubric](https://amplifylabsai.com/blog/birthday-painting-champion-method), [original music](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting) and [the making of a concept film](https://amplifylabsai.com/blog/omamobile-teaser-making-of).
 
-- **Explore AI for business:** [managing AI workers](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html), [reliable data workflows](https://amplifylabsai.com/blog/ai-data-pipeline-reliability.html) and [the cost of extra engineering process](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html).
+- **Explore AI for business:** [managing AI workers](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering), [reliable data workflows](https://amplifylabsai.com/blog/ai-data-pipeline-reliability) and [the cost of extra engineering process](https://amplifylabsai.com/blog/pstack-ai-engineering-experiment).
 
 Our research is shaped by things we actually try to build. This is a growing record of prototypes, creative work, failed attempts and more mature systems. Some historical artifacts are still being recovered, and reported results are distinguished from independently verified outcomes.
 
@@ -29,31 +29,31 @@ April 2023 · Wearable health prototype
 
 ## Oura AI: conversational wearable data
 
-David collaborated with Michigan State University students Riley Cook and Logan Morof to prototype conversational exploration of wearable data using GPT-4 over a weekend. A public Expert Connexions follow-up documents the earlier work. Later research extended the idea to remote and local data integrations and scheduled health context. [Explore the project history and demonstrations.](https://amplifylabsai.com/blog/wearable-health-intelligence.html)
+David collaborated with Michigan State University students Riley Cook and Logan Morof to prototype conversational exploration of wearable data using GPT-4 over a weekend. A public Expert Connexions follow-up documents the earlier work. Later research extended the idea to remote and local data integrations and scheduled health context. [Explore the project history and demonstrations.](https://amplifylabsai.com/blog/wearable-health-intelligence)
 
 April 22, 2023 · Published experiment
 
 ## Structured prompts and expert perspectives
 
-In an [original Medium article](https://medium.com/ds-does/unlocking-gpt-4s-secrets-my-voyage-with-the-superprompt-and-ai-innovation-293f99d4062b), David explored SuperPrompt, iterative prompt construction, simulated expert roles and AI-assisted writing with GPT-4 and Midjourney. This connects to the [July 2026 assess-mode custom instructions experiment](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html). [Read the modern retrospective and copy the updated prompt.](https://amplifylabsai.com/2023/04/unlocking-gpt-4s-secrets-my-voyage-with-superprompt-and-ai-innovation/#superprompt-2026)
+In an [original Medium article](https://medium.com/ds-does/unlocking-gpt-4s-secrets-my-voyage-with-the-superprompt-and-ai-innovation-293f99d4062b), David explored SuperPrompt, iterative prompt construction, simulated expert roles and AI-assisted writing with GPT-4 and Midjourney. This connects to the [July 2026 assess-mode custom instructions experiment](https://amplifylabsai.com/blog/assess-mode-custom-instructions). [Read the modern retrospective and copy the updated prompt.](https://amplifylabsai.com/2023/04/unlocking-gpt-4s-secrets-my-voyage-with-superprompt-and-ai-innovation/#superprompt-2026)
 
 2011–2012 · Pre-AI founder history
 
 ## EmailReducer: the problem predates generative AI
 
-A 2019 firsthand account describes the earlier browser-extension prototype and efforts to reduce unnecessary email. [Explore what the historical experiment teaches about AI-assisted triage.](https://amplifylabsai.com/blog/emailreducer-to-ai-email-triage.html)
+A 2019 firsthand account describes the earlier browser-extension prototype and efforts to reduce unnecessary email. [Explore what the historical experiment teaches about AI-assisted triage.](https://amplifylabsai.com/blog/emailreducer-to-ai-email-triage)
 
 June 12, 2023 · Public education
 
 ## A practical introduction to AI
 
-The original DS Does beginner guide introduced everyday uses and cautioned about accuracy and privacy. [Try the modern three-task guide.](https://amplifylabsai.com/blog/start-using-ai-three-practical-tasks.html)
+The original DS Does beginner guide introduced everyday uses and cautioned about accuracy and privacy. [Try the modern three-task guide.](https://amplifylabsai.com/blog/start-using-ai-three-practical-tasks)
 
 May 2023–February 2025 · Third-party product evaluation
 
 ## Ambient AI memory: Rewind and Limitless
 
-David began evaluating Rewind on the Mac in May 2023, tested meeting capture and GPT-4 summarization, gave the product team feedback about exporting transcripts and retaining useful context selectively, and was invited to preview its iPhone software. He preordered the wearable in October 2023; the renamed Limitless Pendant shipped in February 2025. These third-party experiments explored the value and costs of ambient memory, rather than representing products we built. [Explore the lessons for meeting intelligence.](https://amplifylabsai.com/research/meeting-intelligence.html)
+David began evaluating Rewind on the Mac in May 2023, tested meeting capture and GPT-4 summarization, gave the product team feedback about exporting transcripts and retaining useful context selectively, and was invited to preview its iPhone software. He preordered the wearable in October 2023; the renamed Limitless Pendant shipped in February 2025. These third-party experiments explored the value and costs of ambient memory, rather than representing products we built. [Explore the lessons for meeting intelligence.](https://amplifylabsai.com/research/meeting-intelligence)
 
 September 2023 · Failed experiment
 
@@ -71,19 +71,19 @@ Multi-year experimentation · Creative and technical research
 
 ## Local AI: thousands of image experiments and language models
 
-Our experiments with Stable Diffusion, DiffusionBee, Ollama and Qwen explore the possibilities and practical limits of running AI on our own hardware. The founder estimates thousands of generated images across the creative work. We have also explored local language models, routing and comparison with stronger hosted models. [Read the local AI research and evaluation lessons.](https://amplifylabsai.com/research/local-model-research.html)
+Our experiments with Stable Diffusion, DiffusionBee, Ollama and Qwen explore the possibilities and practical limits of running AI on our own hardware. The founder estimates thousands of generated images across the creative work. We have also explored local language models, routing and comparison with stronger hosted models. [Read the local AI research and evaluation lessons.](https://amplifylabsai.com/research/local-model-research)
 
 2025 · Creative projects
 
 ## Original songs and music videos
 
-Two personalized music-video projects, [*Michigan to Maria*](https://www.youtube.com/watch?v=rcbE7D0gKOs) and [*Welcome Ariana*](https://www.youtube.com/watch?v=MPdtcUTXBkA), explored AI-assisted music and visual storytelling. The August 19 *Welcome Ariana* song was created with Suno and the video produced by mConnexions. Subsequent September 2025 songwriting research documented Suno v4.5, musical form, emotional direction, vocal phrasing and section-based revision. [Watch the original video and read the songwriting research case study →](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting.html)
+Two personalized music-video projects, [*Michigan to Maria*](https://www.youtube.com/watch?v=rcbE7D0gKOs) and [*Welcome Ariana*](https://www.youtube.com/watch?v=MPdtcUTXBkA), explored AI-assisted music and visual storytelling. The August 19 *Welcome Ariana* song was created with Suno and the video produced by mConnexions. Subsequent September 2025 songwriting research documented Suno v4.5, musical form, emotional direction, vocal phrasing and section-based revision. [Watch the original video and read the songwriting research case study →](https://amplifylabsai.com/blog/welcome-ariana-ai-songwriting)
 
 December 2, 2025 · Public interview
 
 ## AI for self-understanding
 
-On [Michigan Reimagined with Chris Buck](https://www.youtube.com/watch?v=l13PZxLlsx4), David discussed using AI to discover meaningful personal questions and turn reflection into action as a father and partner. [Explore the practical approach.](https://amplifylabsai.com/blog/ai-for-self-reflection.html)
+On [Michigan Reimagined with Chris Buck](https://www.youtube.com/watch?v=l13PZxLlsx4), David discussed using AI to discover meaningful personal questions and turn reflection into action as a father and partner. [Explore the practical approach.](https://amplifylabsai.com/blog/ai-for-self-reflection)
 
 December 2025 · Creative experiment
 
@@ -115,7 +115,7 @@ An OpenClaw agent experimented with repeated review and improvement of a website
 
 While experimenting with OpenClaw, David tried to talk to his AI assistant through Amazon Alexa. It did not work. Later in 2026, he found it remarkably easy to get an Alexa application working for Family Cinema. He attributes much of the difference to more capable AI models: yesterday's difficult integration can become today's straightforward project. The two applications had different scopes, so the experience is anecdotal rather than a controlled benchmark.
 
-[Explore the voice research and the lessons from both attempts →](https://amplifylabsai.com/research/real-time-voice.html#alexa-experiments)
+[Explore the voice research and the lessons from both attempts →](https://amplifylabsai.com/research/real-time-voice#alexa-experiments)
 
 June–September 2026 · Quality-loop experiments
 
@@ -123,7 +123,7 @@ June–September 2026 · Quality-loop experiments
 
 Working extensively through ChatGPT on an iPhone, David experimented with longer reasoning, repeated self-critique, weighted evaluation matrices and the idea of an independent adversarial reviewer. August birthday-song planning and the September 2 painting checkpoint preserve evidence of the creative work. The painting repository contains an actual 92/100 champion assessment and a prompt requesting targeted iteration until two consecutive 98+ scores; the later iterations and threshold attainment are unverified.
 
-[The quality-loop method](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html) · [The birthday song](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration.html) · [The painting champion method](https://amplifylabsai.com/blog/birthday-painting-champion-method.html) · [From web loops to computer use](https://amplifylabsai.com/blog/web-to-computer-use-loops.html).
+[The quality-loop method](https://amplifylabsai.com/blog/iterative-ai-quality-engineering) · [The birthday song](https://amplifylabsai.com/blog/birthday-song-ai-creative-iteration) · [The painting champion method](https://amplifylabsai.com/blog/birthday-painting-champion-method) · [From web loops to computer use](https://amplifylabsai.com/blog/web-to-computer-use-loops).
 
 November 2026 · Creative experiment
 
@@ -135,25 +135,25 @@ April 2026 · Knowledge engineering prototype
 
 ## This Week in Startups Intelligence Hub
 
-Inspired by the podcast's idea for a wiki-style library of episodes, we developed an independent fan prototype that transforms episodes into structured learning resources, maintains evolving founder and company records, and visualizes relationships. The documented initial showcase contains four selected episodes; the broader archive is an aspiration rather than a completed ingestion. [Explore the research and its limitations.](https://amplifylabsai.com/research/knowledge-compilation.html)
+Inspired by the podcast's idea for a wiki-style library of episodes, we developed an independent fan prototype that transforms episodes into structured learning resources, maintains evolving founder and company records, and visualizes relationships. The documented initial showcase contains four selected episodes; the broader archive is an aspiration rather than a completed ingestion. [Explore the research and its limitations.](https://amplifylabsai.com/research/knowledge-compilation)
 
 2026 · Working systems and active research
 
 ## From experiments to systems
 
-The more recent portfolio connects these earlier experiments to practical engineering and everyday use: [relationship intelligence](https://amplifylabsai.com/research/relationship-intelligence.html) (over 210,000 historical message records examined), [personalized text messaging](https://amplifylabsai.com/research/contextual-messaging.html) (84 individually prepared sends with thread readback), [podcast and research intelligence](https://amplifylabsai.com/research/knowledge-compilation.html), [a custom television experience](https://amplifylabsai.com/research/intelligent-television.html), [cinematic and commercial media experiments](https://amplifylabsai.com/research/cinematic-media.html), [intelligent photo archives](https://amplifylabsai.com/research/photo-intelligence.html), [voice and broadcasting](https://amplifylabsai.com/research/real-time-voice.html), [local model experiments](https://amplifylabsai.com/research/local-model-research.html), [cross-device computing](https://amplifylabsai.com/research/cross-device-computing.html) and [mobile Linux engineering](https://amplifylabsai.com/research/mobile-computing.html). These projects have different validation levels; the linked research pages explain the evidence and limitations.
+The more recent portfolio connects these earlier experiments to practical engineering and everyday use: [relationship intelligence](https://amplifylabsai.com/research/relationship-intelligence) (over 210,000 historical message records examined), [personalized text messaging](https://amplifylabsai.com/research/contextual-messaging) (84 individually prepared sends with thread readback), [podcast and research intelligence](https://amplifylabsai.com/research/knowledge-compilation), [a custom television experience](https://amplifylabsai.com/research/intelligent-television), [cinematic and commercial media experiments](https://amplifylabsai.com/research/cinematic-media), [intelligent photo archives](https://amplifylabsai.com/research/photo-intelligence), [voice and broadcasting](https://amplifylabsai.com/research/real-time-voice), [local model experiments](https://amplifylabsai.com/research/local-model-research), [cross-device computing](https://amplifylabsai.com/research/cross-device-computing) and [mobile Linux engineering](https://amplifylabsai.com/research/mobile-computing). These projects have different validation levels; the linked research pages explain the evidence and limitations.
 
 ## Two foundations for the next generation of AI workflows
 
-[Scheduled tasks](https://amplifylabsai.com/blog/scheduled-ai-tasks.html) turn repeated requests into proactive work. [Portable, external knowledge](https://amplifylabsai.com/blog/portable-ai-memory.html) lets authorized assistants share durable project state across providers. Together with [assessment-oriented instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions.html), these are central to our research direction.
+[Scheduled tasks](https://amplifylabsai.com/blog/scheduled-ai-tasks) turn repeated requests into proactive work. [Portable, external knowledge](https://amplifylabsai.com/blog/portable-ai-memory) lets authorized assistants share durable project state across providers. Together with [assessment-oriented instructions](https://amplifylabsai.com/blog/assess-mode-custom-instructions), these are central to our research direction.
 
 ## The thread connecting the work
 
-The most interesting challenge is not merely getting an AI to produce an output. It is combining creative judgment, durable knowledge, tools, review and evidence to produce something useful. [Read the seven operating principles](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering.html) that emerged from our more recent engineering work.
+The most interesting challenge is not merely getting an AI to produce an output. It is combining creative judgment, durable knowledge, tools, review and evidence to produce something useful. [Read the seven operating principles](https://amplifylabsai.com/blog/lessons-from-autonomous-ai-engineering) that emerged from our more recent engineering work.
 
-Want to try something rather than read the entire history? Pick one recurring task or frustrating workflow, define a result you can verify, and start with the simplest useful AI method. Explore the [free tools and practical resources](https://amplifylabsai.com/tools.html) or [discuss a business workflow](https://amplifylabsai.com/services.html#inquiry).
+Want to try something rather than read the entire history? Pick one recurring task or frustrating workflow, define a result you can verify, and start with the simplest useful AI method. Explore the [free tools and practical resources](https://amplifylabsai.com/tools) or [discuss a business workflow](https://amplifylabsai.com/services#inquiry).
 
-[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter.html)
+[Get one useful AI technique each week with One Minute AI →](https://amplifylabsai.com/newsletter)
 
 Explore the timeline
 
@@ -195,4 +195,4 @@ Explore the timeline
 
 Historical accounts and prototypes are identified as such. Original media and source links will be added when recovered and appropriate for public use.
 
-[Explore all research directions →](https://amplifylabsai.com/index.html#work)
+[Explore all research directions →](https://amplifylabsai.com/#work)

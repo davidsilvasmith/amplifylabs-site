@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "More AI isn't always better AI: we tested Pstack."
-url: https://amplifylabsai.com/blog/pstack-ai-engineering-experiment.html
+url: https://amplifylabsai.com/blog/pstack-ai-engineering-experiment
 description: "Two AI coding experiments, the same correct fixes, up to 3.45 times the tokens. Learn when to add engineering rigor and try a practical evidence-first prompt."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/index.html)Field notes / AI engineering / December 10, 2026
+[← All insights](https://amplifylabsai.com/blog/)Field notes / AI engineering / December 10, 2026
 
 # More AI isn't always better AI: we tested Pstack.
 
@@ -17,7 +17,7 @@ Imagine hiring two engineers to fix the same broken light switch. Both fix it. O
 
 AI is starting to face the same management problem. The newest tools can give a coding agent detailed playbooks, specialist reviewers and elaborate verification procedures. That's exciting. But when does adding more process actually improve the result?
 
-At Amplify Labs, we run an experimental [AI Chief of Staff](https://amplifylabsai.com/research/chief-of-staff.html) that coordinates work across different models. On December 7–8, 2026, we tried a promising engineering toolkit called Pstack. Instead of assuming it would make our AI better, we ran a small experiment.
+At Amplify Labs, we run an experimental [AI Chief of Staff](https://amplifylabsai.com/research/chief-of-staff) that coordinates work across different models. On December 7–8, 2026, we tried a promising engineering toolkit called Pstack. Instead of assuming it would make our AI better, we ran a small experiment.
 
 ## What is Pstack?
 
@@ -75,7 +75,7 @@ We want to compare ordinary execution, the lighter evidence-first protocol and f
 
 **Research source:** Amplify Labs AI internal engineering trials, December 7–8, 2026; reported measurements from the disposable test runs. [Pstack source evaluated (pinned revision)](https://github.com/cursor/plugins/tree/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack). These are internal experiments, not customer results or a commercial performance guarantee.
 
-[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter.html)[Bring us an expensive business problem →](https://amplifylabsai.com/services.html#inquiry)
+[Get one useful AI tip each week →](https://amplifylabsai.com/newsletter)[Bring us an expensive business problem →](https://amplifylabsai.com/services#inquiry)
 
 The takeaway
 
@@ -85,10 +85,10 @@ More sophisticated methods are worth using when their added value exceeds their 
 
 ### Explore the research
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[How to build an AI quality loop →](https://amplifylabsai.com/blog/iterative-ai-quality-engineering.html)
+[How to build an AI quality loop →](https://amplifylabsai.com/blog/iterative-ai-quality-engineering)
 
-[When your AI team stops working, who notices? →](https://amplifylabsai.com/blog/who-manages-the-ai-manager.html)
+[When your AI team stops working, who notices? →](https://amplifylabsai.com/blog/who-manages-the-ai-manager)

@@ -8,7 +8,7 @@
   const privacySignal=win.navigator?.globalPrivacyControl===true;
   try{choice=win.localStorage.getItem(key);}catch(_){}
   const disable="ga-disable-"+id;win[disable]=true;
-  const url=new URL(win.location.href),cleanPage=url.origin+url.pathname;
+  const norm=p=>p.replace(/\/index\.html$/,"/").replace(/\.html$/,""),url=new URL(win.location.href),cleanPage=url.origin+norm(url.pathname);
   let referrer="";
   try{const u=new URL(doc.referrer);if(["https:","http:"].includes(u.protocol))referrer=u.origin;}catch(_){}
   const campaign={};
@@ -52,7 +52,7 @@
   const panel=make("section","amplify-analytics-panel");panel.id="amplify-analytics-preferences";panel.setAttribute("aria-label","Cookie preferences");
   panel.appendChild(make("p","","We use optional cookies to understand how our website is used and improve it. You can accept or reject optional cookies and change your choice at any time. See our privacy policy for details."));
   const actions=make("div","amplify-analytics-actions"),allow=make("button","","Accept optional cookies"),decline=make("button","","Reject optional cookies"),privacy=make("a","","Privacy policy");
-  allow.type=decline.type="button";privacy.href="/privacy.html";
+  allow.type=decline.type="button";privacy.href="/privacy";
   if(privacySignal){allow.disabled=true;panel.appendChild(make("p","","Your browser privacy signal is active. Optional cookies and measurement are off."));}
   actions.appendChild(allow);actions.appendChild(decline);actions.appendChild(privacy);panel.appendChild(actions);doc.body.appendChild(panel);
   const settings=make("button","amplify-analytics-settings","Cookie preferences");settings.type="button";settings.setAttribute("aria-controls",panel.id);
@@ -75,9 +75,10 @@
     if(u.hostname==="buy.stripe.com"||u.hostname==="checkout.stripe.com"){event("founding_checkout_intent");return;}
     if((u.hostname==="docs.google.com"&&u.pathname.startsWith("/forms/"))||u.hostname==="forms.gle"){event("survey_open_intent");return;}
     if(u.origin!==url.origin)return;
-    if(u.pathname==="/newsletter.html"&&url.pathname!==u.pathname)event("newsletter_visit_intent");
-    else if((u.pathname==="/services.html"||u.pathname==="/contact.html")&&url.pathname!==u.pathname)event("business_visit_intent");
-    else if(["/state-of-ai/2026/","/state-of-ai/2026/index.html","/survey/","/survey/index.html"].includes(u.pathname))event("survey_open_intent");
-    else if(["/founding-customers/","/founding-customers/index.html"].includes(u.pathname)&&url.pathname!==u.pathname)event("founding_program_visit_intent");
+    const up=norm(u.pathname),cp=norm(url.pathname);
+    if(up==="/newsletter"&&cp!==up)event("newsletter_visit_intent");
+    else if((up==="/services"||up==="/contact")&&cp!==up)event("business_visit_intent");
+    else if(["/state-of-ai/2026/","/survey/"].includes(up))event("survey_open_intent");
+    else if(["/founding-customers/"].includes(up)&&cp!==up)event("founding_program_visit_intent");
   },true);
 })(window, document);

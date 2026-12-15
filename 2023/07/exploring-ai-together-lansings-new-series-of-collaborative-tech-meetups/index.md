@@ -5,7 +5,7 @@ url: https://amplifylabsai.com/2023/07/exploring-ai-together-lansings-new-series
 description: "The only thing more exciting than the possibilities being created by artificial intelligence — are the ways we’re seeing communities come together to explore these…"
 ---
 
-[← Insights](https://amplifylabsai.com/blog/index.html)July 1, 2023 / From the archive
+[← Insights](https://amplifylabsai.com/blog/)July 1, 2023 / From the archive
 
 # Exploring AI Together: Lansing's New Series of Collaborative Tech Meetups
 

@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "Privacy-Preserving AI Networks"
-url: https://amplifylabsai.com/research/agent-network.html
+url: https://amplifylabsai.com/research/agent-network
 description: "Chief Network explores asynchronous coordination between independently controlled AI assistants, with local matching and selective disclosure."
 ---
 
-[← All research](https://amplifylabsai.com/index.html#work)Agent systems / Project 15
+[← All research](https://amplifylabsai.com/#work)Agent systems / Project 15
 Network prototype · documented implementation
 
 # Privacy-Preserving AI Networks
@@ -37,7 +37,7 @@ A useful AI network should exchange only the information needed to coordinate, n
 
 Evaluate permission and disclosure semantics, authentication, abuse resistance, connection quality and human-controlled collaboration in small consenting groups.
 
-[Discuss this research →](https://amplifylabsai.com/contact.html)[More projects](https://amplifylabsai.com/index.html#work)
+[Discuss this research →](https://amplifylabsai.com/contact)[More projects](https://amplifylabsai.com/#work)
 
 Research brief
 
@@ -57,9 +57,9 @@ Professional referrals, trusted communities, distributed research and cross-orga
 
 ### Related research
 
-[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff.html)
+[The AI Chief of Staff →](https://amplifylabsai.com/research/chief-of-staff)
 
-[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence.html)
+[Relationship intelligence →](https://amplifylabsai.com/research/relationship-intelligence)
 
 ### Research status
 

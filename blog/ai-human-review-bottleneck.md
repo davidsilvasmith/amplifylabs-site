@@ -1,11 +1,11 @@
 <!-- discovery:md -->
 ---
 title: "What happens when humans become the bottleneck?"
-url: https://amplifylabsai.com/blog/ai-human-review-bottleneck.html
+url: https://amplifylabsai.com/blog/ai-human-review-bottleneck
 description: "A real open-source engineering backlog illustrates why autonomous AI changes the economics of human review, approval and judgment."
 ---
 
-[← The Autonomous Organization](https://amplifylabsai.com/blog/index.html#autonomous-organization)The Autonomous Organization / Management research / December 13, 2026
+[← The Autonomous Organization](https://amplifylabsai.com/blog/#autonomous-organization)The Autonomous Organization / Management research / December 13, 2026
 
 # What happens when humans become the bottleneck?
 
@@ -49,7 +49,7 @@ Audit my workflow for human review bottlenecks. Separate preparation, review rea
 
 **Research status:** These are selected results and lessons from our own experimental work, with AI-assisted drafting and editorial synthesis. We distinguish measured outcomes from proposed business applications. No client results or commercial readiness are implied.
 
-[Get practical AI tips →](https://amplifylabsai.com/newsletter.html)[Bring us a business problem →](https://amplifylabsai.com/services.html#inquiry)
+[Get practical AI tips →](https://amplifylabsai.com/newsletter)[Bring us a business problem →](https://amplifylabsai.com/services#inquiry)
 
 The Autonomous Organization
 
@@ -59,12 +59,12 @@ Field experiments in organizing AI around real objectives, evidence and responsi
 
 ### Continue reading
 
-- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight.html)
+- [I left my AI engineering team working overnight. Here's what changed.](https://amplifylabsai.com/blog/ai-engineering-team-overnight)
 
-- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries.html)
+- [Teaching AI to know when not to act](https://amplifylabsai.com/blog/ai-autonomy-permission-boundaries)
 
-- [When your AI team stops working, who notices?](https://amplifylabsai.com/blog/who-manages-the-ai-manager.html)
+- [When your AI team stops working, who notices?](https://amplifylabsai.com/blog/who-manages-the-ai-manager)
 
-[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration.html)
+[Autonomous Engineering & Orchestration →](https://amplifylabsai.com/research/orchestration)
 
-[All articles in this series →](https://amplifylabsai.com/blog/index.html#autonomous-organization)
+[All articles in this series →](https://amplifylabsai.com/blog/#autonomous-organization)
