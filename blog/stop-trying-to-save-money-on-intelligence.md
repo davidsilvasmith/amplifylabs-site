@@ -13,17 +13,13 @@ When access to some of the world's most capable AI costs just $20 a month, are w
 
 By David Silva Smith · December 15, 2026
 
-I spent several days working with an AI agent to fix my Linux computer.
+One of the benefits of autonomous AI agents is that I can delegate technical problems without spending much of my own time on them.
 
-I was using Grok through an agent's Auto mode. It confidently diagnosed problems, changed settings, and explained why its solutions made sense.
+Recently, one of my agents was investigating recurring memory-related crashes on a Linux workstation. It was using Grok through an agent's Auto mode. The agent made a series of configuration changes, but the problems persisted.
 
-Things got worse.
+When I reviewed its work, the diagnosis didn't add up. I brought in GPT-6.2 for an independent assessment. It identified configuration problems introduced during the earlier troubleshooting and helped me correct them. The underlying reliability problem is not yet resolved.
 
-I kept challenging its explanations. It kept defending its approach.
-
-Eventually, frustrated, I handed the troubleshooting history to GPT-6.2. It challenged the previous diagnosis, identified configuration problems the earlier agent had introduced, and helped me correct them. I should be candid that the machine has since had another out-of-memory event, so correcting those settings did not prove the underlying reliability problem is solved.
-
-It was another reminder of what can happen when I choose less capable intelligence.
+The lesson isn't about Linux. It's about the quality of intelligence we put in charge of autonomous work.
 
 ## Intelligence is already ridiculously cheap
 
@@ -45,7 +41,7 @@ If you value your time at $60 an hour, the AI only needs to save you 20 minutes 
 
 Twenty minutes.
 
-I spent considerably more time than that today trying to undo the work of another AI.
+And that's only the value of your time. For autonomous agents, the quality of their decisions also determines whether work advances without requiring your intervention.
 
 Why compromise on intelligence when exceptional intelligence is already so affordable?
 
