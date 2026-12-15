@@ -61,6 +61,8 @@ Start with the problem you want to solve. Our guides cover fixes for existing ph
 
 - [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives.html)
 
+- [Seven days from a new Pixel to native Linux: our first week with OmaMobile](https://amplifylabsai.com/blog/omamobile-first-week.html)
+
 - [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
 
 - [Can I switch from an iPhone to OmaMobile without losing my photos, messages or number?](https://amplifylabsai.com/blog/switch-iphone-to-omamobile.html)

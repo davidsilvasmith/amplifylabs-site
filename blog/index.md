@@ -40,6 +40,7 @@ What we're learning about organizing AI to accomplish ambitious objectives: real
 December 14, 2026 / The Autonomous Organization / Livestream replay
 
 ### [How to Keep Your AI Working When You Stop Prompting — Live Demo, Round 2](https://amplifylabsai.com/blog/keep-ai-working-when-you-stop-prompting.html)
+
 Watch the December 10 livestream replay and explore David Silva Smith’s setup: persistent AI memory, scheduled work, specialized agents, bounded tools and verified outcomes.
 [Watch the replay and explore the setup →](https://amplifylabsai.com/blog/keep-ai-working-when-you-stop-prompting.html)
 
@@ -95,6 +96,13 @@ An engineering team prepared an installation candidate but stopped before a cons
 ## One Minute AI: everyday problem-solving
 
 Short, practical techniques you can try on a real problem today.
+
+December 15, 2026 / Field Notes / OmaMobile
+
+### [Seven days from a new Pixel to native Linux: our first week with OmaMobile](https://amplifylabsai.com/blog/omamobile-first-week.html)
+[![Branded preview card: Seven days from a new Pixel to native Linux, beside a photo of the phone test setup](https://amplifylabsai.com/assets/field-notes/omamobile-first-week/first-week-preview.jpg)](https://amplifylabsai.com/blog/omamobile-first-week.html)
+A dated engineering field note: the dark screen, the setbacks, how an AI team checked its work, and what it means for your business.
+[Read the field note →](https://amplifylabsai.com/blog/omamobile-first-week.html)
 
 December 13, 2026 / One Minute AI / Everyday problem-solving
 

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Seven days from a new Pixel to native Linux: our first week with OmaMobile | Amplify Labs AI</title>
+  <meta name="description" content="A dated engineering field note on the first week of a Pixel 11 Pro XL port: a screen that stayed dark, the setbacks, how an AI team checked its own work, and what it means for your business.">
+  <meta name="theme-color" content="#060a36">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Seven days from a new Pixel to native Linux: our first week with OmaMobile">
+  <meta property="og:description" content="A dated engineering field note on the first week of a Pixel 11 Pro XL port: a screen that stayed dark, the setbacks, how an AI team checked its own work, and what it means for your business.">
+  <meta property="og:url" content="https://amplifylabsai.com/blog/omamobile-first-week.html">
+  <meta property="og:image" content="https://amplifylabsai.com/assets/field-notes/omamobile-first-week/first-week-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Branded preview card titled Seven days from a new Pixel to native Linux, beside a photo of the test setup: a phone on a tripod facing a laptop, connected by a blue cable.">
+  <meta property="article:published_time" content="2026-12-15">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Seven days from a new Pixel to native Linux: our first week with OmaMobile">
+  <meta name="twitter:description" content="A dated engineering field note on the first week of a Pixel 11 Pro XL port: a screen that stayed dark, the setbacks, how an AI team checked its own work, and what it means for your business.">
+  <meta name="twitter:image" content="https://amplifylabsai.com/assets/field-notes/omamobile-first-week/first-week-preview.jpg">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../lab.css">
+  <link rel="canonical" href="https://amplifylabsai.com/blog/omamobile-first-week.html">
+  <script defer src="/analytics.js"></script>
+  <style>
+    .series-figure{margin:28px 0;padding:clamp(14px,2.5vw,22px);background:var(--white);border:1px solid var(--line);border-radius:8px}
+    .series-figure img{display:block;width:100%;height:auto;border-radius:6px}
+    .series-figure figcaption{font-size:.86rem;line-height:1.55;color:var(--muted);margin-top:14px}
+    .series-links li{margin:0 0 10px}
+    .legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 18px;padding:0;list-style:none;font-size:.88rem}
+    .tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1.5px solid currentColor;background:var(--white)}
+    .t-remote{color:#1f3fb8}.t-native{color:#0a6b4a}.t-built{color:#6a4a00}.t-fail{color:#a3123a}
+    .timeline{list-style:none;margin:8px 0 28px;padding:0 0 0 22px;border-left:3px solid var(--line)}
+    .timeline li{position:relative;margin:0 0 22px;padding:16px 18px;background:var(--white);border:1px solid var(--line);border-radius:8px}
+    .timeline li::before{content:"";position:absolute;left:-33px;top:22px;width:15px;height:15px;border-radius:50%;background:var(--accent);border:3px solid var(--paper)}
+    .timeline li.win{border-color:#0a6b4a;box-shadow:0 0 0 2px rgba(10,107,74,.15)}
+    .timeline li.win::before{background:#0a6b4a}
+    .timeline li.setback::before{background:#a3123a}
+    .timeline h3{margin:6px 0 8px;font-size:1.12rem}
+    .timeline p{margin:0 0 8px}
+    .timeline .day{font-weight:700;color:var(--muted);font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;margin-right:8px}
+    .bars{margin:6px 0 0;padding:0;list-style:none}
+    .bars li{margin:0 0 16px}
+    .bars .lab{display:flex;justify-content:space-between;gap:12px;font-size:.92rem;margin-bottom:5px}
+    .bars .track{height:22px;background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+    .bars .fill{height:100%;min-width:3px;background:var(--accent)}
+    .bars .fill.good{background:#0a6b4a}
+    .bars .fill.mid{background:#4a5578}
+    .checklist li{margin:0 0 8px}
+  </style>
+<script type="application/ld+json" data-generated="discovery">{"@context":"https://schema.org","@type":"Article","headline":"Seven days from a new Pixel to native Linux: our first week with OmaMobile","description":"A dated engineering field note on the first week of a Pixel 11 Pro XL port: a screen that stayed dark, the setbacks, how an AI team checked its own work, and what it means for your business.","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","@id":"https://amplifylabsai.com/#organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/omamobile-first-week.html"},"inLanguage":"en-US","datePublished":"2026-12-15","dateModified":"2026-12-15","image":"https://amplifylabsai.com/assets/field-notes/omamobile-first-week/first-week-preview.jpg"}</script><link rel="alternate" type="text/markdown" href="https://amplifylabsai.com/blog/omamobile-first-week.md"><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'" data-generated="discovery"><meta name="referrer" content="strict-origin-when-cross-origin" data-generated="discovery"></head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+      <div class="links">
+        <a href="../index.html#work">Research</a>
+        <a href="../research/state-of-ai.html">State of AI</a>
+        <a href="../services.html">Work with us</a>
+        <a href="../about.html">About</a>
+        <a href="../tools.html">Free tools</a>
+        <a href="../blog/index.html">Insights</a>
+        <a class="navcta" href="../contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+    <main id="main">
+    <section class="detail-hero">
+      <div class="wrap">
+        <a class="crumb" href="index.html">← All insights</a>
+        <span class="eyebrow">Engineering field note / OmaMobile / December 15, 2026</span>
+        <h1>Seven days from a new Pixel to native Linux: our first week with OmaMobile</h1>
+        <p>A brand-new phone arrived on December 3. By day seven its own screen was showing a Linux desktop. It was not a finished phone, and the road was not a straight line.</p>
+        <p>By Amplify Labs AI · <time datetime="2026-12-15">December 15, 2026</time> · First-week window: December 3–9 · Development prototype</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap detail">
+        <article class="detail-copy">
+          <p>For most of the first week, the phone's screen was black. Not broken, just silent: the operating system could run, we could talk to it over a cable, and the glass still showed nothing.</p>
+          <p>On December 3, a new Google Pixel 11 Pro XL arrived. By December 9, a native Linux desktop was showing on its own physical display at 1344 × 2992 and 120 Hz. That is a remarkable distance to travel in seven days. It is also a long way from a phone you can use. This is the honest version of how we got there, including the days that went wrong.</p>
+          <p>We wanted to explore a different kind of mobile computer, one where you can describe what you want and an AI agent can work with the operating system instead of being confined to a pile of separate apps. <a href="https://omamobile.org/" rel="noopener noreferrer">OmaMobile</a> is an independent open-source mobile Linux project maintained by Derek Ross. We are independent contributors working on the Pixel 11 Pro XL port. We are not affiliated with Google, and we are not the official or exclusive source of OmaMobile. Existing community work, including the Pixel 7 Pro and the wider Tensor-phone effort, such as <a href="https://github.com/adrienlacombe/linux-omarchy-mobile" rel="noopener noreferrer">Adrien Lacombe's kernel work</a>, was an essential starting point. We did not write Linux or OmaMobile from scratch.</p>
+
+          <h2 id="timeline">The first seven days</h2>
+          <p>Every entry below is labeled by the kind of evidence behind it, because "it worked" means very different things at different stages.</p>
+          <ul class="legend" aria-label="Evidence labels">
+            <li><span class="tag t-remote">Remote</span> worked over a cable; the screen was not the test</li>
+            <li><span class="tag t-native">On hardware</span> observed on the real phone</li>
+            <li><span class="tag t-built">Built only</span> compiled or tested offline</li>
+            <li><span class="tag t-fail">Setback</span> failed or stalled</li>
+          </ul>
+          <ol class="timeline">
+            <li>
+              <span class="day">Dec 3</span><span class="tag t-native">On hardware</span>
+              <h3>First boot, stored data protected</h3>
+              <p>A pre-release build of Linux 7.3 ran from the phone's spare boot slot and stayed up for 1 hour 4 minutes over a USB network link. The phone's storage was set to read-only, so a mistake could not damage the existing system. That recovery-first rule shaped every day that followed.</p>
+            </li>
+            <li>
+              <span class="day">Dec 4</span><span class="tag t-remote">Remote</span> <span class="tag t-built">Built only</span>
+              <h3>A temporary desktop, seen from another computer</h3>
+              <p>Using the phone's stock-kernel rescue environment, we ran a temporary Linux desktop with an on-screen keyboard, clipboard and notification shade, and we confirmed the touch controller was detected. We also prepared native hardware descriptions and the first fixes for upstream. This was a remote view of a temporary setup, not a working screen on a native Linux kernel.</p>
+            </li>
+            <li>
+              <span class="day">Dec 5</span><span class="tag t-native">On hardware</span> <span class="tag t-built">Built only</span>
+              <h3>Building the engineering factory</h3>
+              <p>We split the work among separate agents: shell and desktop, boot packaging, drivers, and independent verification. A memory-only test of the shell and boot package passed on the phone with storage verified read-only before and after. Plans for connectivity, touch and haptics, and Android app compatibility went to the upstream project as <a href="https://github.com/derekross/omamobile/pull/1283" rel="noopener noreferrer">pull request #1283</a>, which was merged the next day. Most new drivers were still only compiled, not released.</p>
+            </li>
+            <li>
+              <span class="day">Dec 6</span><span class="tag t-native">On hardware</span> <span class="tag t-fail">Setback</span>
+              <h3>The display wakes up, but shows nothing</h3>
+              <p>The native display driver powered the panel and Linux registered a 1344 × 2992, 120 Hz screen, and the panel's timing signals were visible. But the stage that actually sends pixels to the glass stayed idle. Linux believed it had a display. A person looking at the phone saw none.</p>
+            </li>
+            <li>
+              <span class="day">Dec 7</span><span class="tag t-fail">Setback</span>
+              <h3>Another run at the same wall</h3>
+              <p>We reworked the display controller's clocks and test-pattern settings and tried again on the phone. The attempt is recorded as failed. We list it here because a week of progress is mostly days like this one.</p>
+            </li>
+            <li class="setback">
+              <span class="day">Dec 8</span><span class="tag t-fail">Setback</span> <span class="tag t-built">Built only</span>
+              <h3>Locked in the bootloader</h3>
+              <p>The new test images made the phone stop in its bootloader with a boot-failure reason, and getting it back needed a physical unplug and manual recovery. Our safety rules meant we could not simply keep flashing until something worked. Meanwhile, power-management hardening fixes were compiled, and several focused driver changes were split into smaller proposals for upstream review. None of that counts as working hardware yet.</p>
+            </li>
+            <li class="win">
+              <span class="day">Dec 9</span><span class="tag t-native">On hardware</span>
+              <h3>The physical screen comes alive</h3>
+              <p>Two display-link fixes did it: a swapped clock-lane connection on the display interface and the high-speed transfer settings. Eight-color test bars appeared on the real panel, followed by a solid blue framebuffer and then a live Sway 1.12 desktop at 1344 × 2992 and 120 Hz. The day-seven checkpoint also recorded 905 of 905 internal automated tests passing across 92 modules, with none skipped. Those are regression tests for our tooling, not 905 phone features. The system was still a temporary development setup that runs from memory, not an installed phone.</p>
+            </li>
+          </ol>
+
+          <h2 id="eyes">Why the camera mattered</h2>
+          <p>When the screen is the thing being debugged, a screenshot of what the computer thinks it is drawing is not proof. The compositor can happily "render" to a display nobody can see. So we pointed a webcam at the real phone and treated the camera as an independent observer. If the camera could not see it, we did not call it a success.</p>
+          <figure class="series-figure">
+            <img src="../assets/giving-ai-eyes-original.jpg" width="1536" height="1152" loading="lazy" alt="The actual Pixel 11 Pro XL on a tripod facing a laptop webcam, connected by a blue cable for display testing.">
+            <figcaption>Our real test setup (original photograph by David Silva Smith): the phone faces a laptop webcam so the AI can observe the physical display. This photo shows the setup, not the December 9 moment itself. The full story is in <a href="giving-ai-eyes.html">Giving AI eyes</a>.</figcaption>
+          </figure>
+
+          <h2 id="lessons">What we learned about AI engineering</h2>
+          <p>The speed did not come from asking a chatbot to write an operating system. It came from a clear objective, reused open-source code, focused lanes of work, repeatable tests, and a strict separation between "compiled," "simulated," "verified on the real device," "merged upstream," and "released." Agents could work on independent problems in parallel while one owner controlled every potentially destructive step on the device. Failed experiments were not wasted; each one handed the next iteration evidence.</p>
+          <p>The lesson applies well beyond phones. If your business is automating something with AI, such as invoicing, support, scheduling or reporting, the same question matters: what proof would a skeptical person accept that it really works?</p>
+          <section class="list-panel" aria-labelledby="checklist-title">
+            <h3 id="checklist-title" style="margin-top:0">A checklist you can copy</h3>
+            <ol class="study-steps checklist">
+              <li>Define the real-world success criterion in plain words before you start.</li>
+              <li>Give independent tasks to separate agents, and keep one owner for risky actions.</li>
+              <li>Make every result reproducible by someone else.</li>
+              <li>Test the physical or real system when the claim is about the physical or real world.</li>
+              <li>Keep a safe recovery path before each risky step.</li>
+              <li>Label every status honestly: proposed, compiled, verified on the real thing, merged, released.</li>
+              <li>Feed real failures into the next experiment instead of hiding them.</li>
+              <li>Never stretch one passing test into "ready for production."</li>
+            </ol>
+          </section>
+
+          <h2 id="next">What happened next (a separate update, December 15)</h2>
+          <p>Everything above covers December 3–9. These later results come from different dates and are kept apart on purpose.</p>
+          <ul>
+            <li><strong>Idle load dropped sharply (merged December 14).</strong> Our merged contribution <a href="https://github.com/derekross/omamobile/pull/1377" rel="noopener noreferrer">#1377</a> stopped the interface from redrawing itself when nothing was happening. In two 60-second tests with the screen on, using software rendering on the same phone, average processor use across all cores fell from 92.48% to 1.01%, about a 98.9% reduction. A packaged image built from the same changes measured 2.9%. This is processor load, not a battery-life result.</li>
+            <li><strong>A temporary Android environment (December 14).</strong> An Android compatibility layer booted in 27 seconds, reached the internet and displayed Android Settings. That is one app in a test, not general app compatibility.</li>
+            <li><strong>Storage and sleep (December 15, morning).</strong> Two consecutive cold boots passed our read-only storage probes, with a short suspend test. Cellular work achieved five consecutive controlled modem sleep-and-wake cycles after a fix to previously failing transitions. During that test, the cleanup step crashed the kernel, and the phone's automatic recovery brought it back. We are reporting that because the run was not perfectly clean. Our internal fast test suite stood at 1,964 of 1,964 passing across 291 modules, which again describes our tooling.</li>
+          </ul>
+          <figure class="series-figure" aria-labelledby="chart-cap">
+            <ul class="bars" aria-label="Average processor use across all cores, 60-second idle test, screen on">
+              <li><div class="lab"><span>Before the fix (unmodified shell)</span><strong>92.48%</strong></div><div class="track" aria-hidden="true"><div class="fill mid" style="width:92.48%"></div></div></li>
+              <li><div class="lab"><span>After the fix (same hardware, test build)</span><strong>1.01%</strong></div><div class="track" aria-hidden="true"><div class="fill good" style="width:1.01%"></div></div></li>
+              <li><div class="lab"><span>Packaged image built from the same changes (separate measurement)</span><strong>2.9%</strong></div><div class="track" aria-hidden="true"><div class="fill good" style="width:2.9%"></div></div></li>
+            </ul>
+            <figcaption id="chart-cap">Idle processor use, Pixel 11 Pro XL, home screen visible, screen on, software rendering, 60 seconds per run. Source: upstream pull request <a href="https://github.com/derekross/omamobile/pull/1377" rel="noopener noreferrer">#1377</a>. Two test runs plus one packaged-image measurement; not a battery or lifetime claim.</figcaption>
+          </figure>
+          <p>We make no claim of continuous uptime, real battery endurance, full graphics acceleration or production readiness. In the current test builds the display also runs at 60 Hz in some configurations, not the 120 Hz of the December 9 milestone.</p>
+          <p>The next real milestones are a repeatable persistent install that survives a reboot, working cellular calls, texts and data, measured unplugged standby, and accelerated graphics. Today the phone is a promising engineering prototype, not a replacement for your primary phone. The upstream <a href="https://omamobile.org/devices/" rel="noopener noreferrer">device support matrix</a> remains the authority on released device support.</p>
+
+          <section class="list-panel" aria-labelledby="next-steps-title">
+            <h2 id="next-steps-title" style="margin-top:0">Want to follow along?</h2>
+            <p>We are running an experimental Pixel 11 Pro XL pilot. Learn how it works and join the free priority waitlist; nothing is promised on shipping, and nothing is sold on this page. For practical, evidence-led engineering lessons like these, subscribe to <strong>One Minute AI</strong>.</p>
+            <div class="actions">
+              <a class="button darkbutton" href="../founding-customers/">Explore the Pixel 11 Pro XL pilot →</a>
+              <a class="button outline" href="../newsletter.html">Subscribe to One Minute AI →</a>
+            </div>
+          </section>
+
+          <p class="note"><strong>Disclosure &amp; sources:</strong> This article was researched and written with AI assistance from our dated engineering logs and public upstream contributions. Private logs are not published. Public sources: our <a href="omamobile-pixel-11-pro-xl.html">Pixel 11 Pro XL guide</a>, upstream <a href="https://github.com/derekross/omamobile/issues/199" rel="noopener noreferrer">issue #199</a> (device facts), <a href="https://github.com/derekross/omamobile/pull/1283" rel="noopener noreferrer">#1283</a>, <a href="https://github.com/derekross/omamobile/pull/1351" rel="noopener noreferrer">#1351</a>, <a href="https://github.com/derekross/omamobile/pull/1377" rel="noopener noreferrer">#1377</a> and the <a href="https://omamobile.org/devices/" rel="noopener noreferrer">official device matrix</a>. Amplify Labs AI is an independent contributor and is not affiliated with Google. Credit to Derek Ross and the upstream contributors whose work made the port possible.</p>
+        </article>
+
+        <aside class="sidebar">
+          <span class="eyebrow">Development prototype</span>
+          <h3>Not a finished phone.</h3>
+          <p>Screen working on day seven; persistent install, cellular service and standby are still open.</p>
+          <h3>In this article</h3>
+          <ol>
+            <li><a href="#timeline">The first seven days</a></li>
+            <li><a href="#eyes">Why the camera mattered</a></li>
+            <li><a href="#lessons">What we learned</a></li>
+            <li><a href="#next">What happened next</a></li>
+          </ol>
+          <h3>Continue reading</h3>
+          <ul class="series-links">
+            <li><a href="omamobile-pixel-11-pro-xl.html">What is OmaMobile? Can I install it on a Pixel 11 Pro XL? →</a></li>
+            <li><a href="giving-ai-eyes.html">Giving AI eyes</a></li>
+            <li><a href="../research/mobile-computing.html">Mobile computing research</a></li>
+          </ul>
+          <p><a href="index.html">All insights →</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../index.html"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+          <p>Independent applied AI research and engineering. Based in Michigan. Built for the real world.</p>
+        </div>
+        <div class="footlinks">
+          <a href="../tools.html">Free tools</a>
+          <a href="../index.html#work">Projects</a>
+          <a href="../research/state-of-ai.html">Business research</a>
+          <a href="../services.html">Collaborate</a>
+          <a href="../blog/index.html">Insights</a>
+          <a href="mailto:hello@amplifylabsai.com">Email us</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amplify Labs AI. Research illustrations are conceptual, not live dashboards or private data.</div>
+    </div>
+  </footer>
+
+  <script defer src="../lab.js"></script>
+</body>
+</html>
