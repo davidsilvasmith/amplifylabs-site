@@ -99,9 +99,9 @@ Short, practical techniques you can try on a real problem today.
 
 December 15, 2026 / Field Notes / OmaMobile
 
-### [Seven days from a new Pixel to native Linux: our first week with OmaMobile](https://amplifylabsai.com/blog/omamobile-first-week.html)
-[![Branded preview card: Seven days from a new Pixel to native Linux, beside a photo of the phone test setup](https://amplifylabsai.com/assets/field-notes/omamobile-first-week/first-week-preview.jpg)](https://amplifylabsai.com/blog/omamobile-first-week.html)
-A dated engineering field note: the dark screen, the setbacks, how an AI team checked its work, and what it means for your business.
+### [Can we turn a new Android phone into a native Linux phone? Our first seven days](https://amplifylabsai.com/blog/omamobile-first-week.html)
+[![Branded preview card titled Can we turn a new Android phone into a native Linux phone? Our first seven days, beside a photo of the phone test setup](https://amplifylabsai.com/assets/field-notes/omamobile-first-week/first-week-preview.jpg)](https://amplifylabsai.com/blog/omamobile-first-week.html)
+A Google Pixel works normally on stock Android. Here is our dated seven-day field note on bringing up experimental native Linux on a Pixel 11 Pro XL, the setbacks, and how an AI team checked real hardware outcomes.
 [Read the field note →](https://amplifylabsai.com/blog/omamobile-first-week.html)
 
 December 13, 2026 / One Minute AI / Everyday problem-solving

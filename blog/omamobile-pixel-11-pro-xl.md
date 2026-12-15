@@ -50,7 +50,7 @@ No. Google markets the Pixel 11 Pro and Pixel 11 Pro XL as separate models. Mode
 ![The actual Pixel 11 Pro XL on a tripod facing a laptop webcam, connected by a blue cable for display testing.](https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg)
 Original photograph by David Silva Smith: the experimental display verification setup. [The story behind it.](https://amplifylabsai.com/blog/giving-ai-eyes.html) This is not an image of a retail-ready phone.
 
-For the dated story of how the first seven days went, including the failures, read [Seven days from a new Pixel to native Linux](https://amplifylabsai.com/blog/omamobile-first-week.html).
+For the dated story of how the first seven days went—why a working Android phone still needs new kernel and display drivers for native Linux, and the setbacks along the way—read [Can we turn a new Android phone into a native Linux phone? Our first seven days](https://amplifylabsai.com/blog/omamobile-first-week.html).
 
 On December 10, our engineering findings were submitted to the independent OmaMobile project. The [open public contribution](https://github.com/derekross/omamobile/pull/1351) records tests on a development mainline Linux build, running from the alternate boot slot with a temporary memory-backed system and internal data storage kept read-only. Here is a deliberately narrow summary of the published measurements:
 
