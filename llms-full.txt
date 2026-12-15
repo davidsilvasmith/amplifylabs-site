@@ -7744,6 +7744,14 @@ The model usually needs four things: whether the command passed, where it failed
 
 That question collides with a timely complaint among developers using Google Antigravity: Google Antigravity high token usage, sudden quota drain and excessive disk writes. Before jumping to conclusions, it helps to separate the reports from what we actually observed on our own hardware.
 
+## December 15 update: Google Antigravity 1.5.31 fixes task-log rewrites
+
+Google's December 15, 2026 (UTC) release notes for Antigravity CLI 1.5.31 confirm the background shell-command logging problem: accumulated task output had been rewritten repeatedly, even when only a little new output arrived. The release switches to incremental appends, backs off when writes keep failing, and reduces redundant writes to the local conversation database. See the [official release notes](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31).
+
+If you are running an affected Antigravity CLI version on Linux, finish or safely stop your active work, exit the session, run `agy update && agy --version` from your terminal, verify version 1.5.31 or newer, and restart the agent. If you keep separate installations, check which executable you are updating first with `type -a agy`. The update command is documented in Google's [command reference](https://antigravity.google/docs/cli/reference/).
+
+This is a vendor-reported fix, not a measured result from our workstation. We have not yet verified the new version against a matched long-running build or measured the reduction in disk writes. Our output-filtering experiment still matters: fixing internal log writes does not automatically keep unnecessary compiler output or passing tests out of a model's context, nor does it establish lower token usage or quota consumption.
+
 ## Four separate problems that often get lumped together
 
 Developers have posted distinct complaints on the Google AI developer forum. A [December 14 thread on SSD write amplification](https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749) reports severe background task-log rewrites in one developer's Linux setup. A separate [December 13 thread on quota burn](https://discuss.ai.google.dev/t/excessive-quota-burn-10s-run-command-cap-manage-task-polling-late-compaction/213263) describes another developer's single Windows Desktop session telemetry—pointing to backgrounded commands, repeated status polling, late context compaction and global plugin/MCP tool schemas.
@@ -7885,7 +7893,7 @@ Subscribe to **One Minute AI** for practical experiments, measured lessons and t
 
  [Subscribe to One Minute AI →](https://amplifylabsai.com/newsletter.html) [Explore engineering orchestration research →](https://amplifylabsai.com/research/orchestration.html)
 
-**Research status & disclosure:** Experiment in progress. AI-assisted writing based on David Silva Smith's documented December 14, 2026 workstation disk-write audit, pre-refinement controlled byte tests, and adopted engineering standard for failure-only test output (implementation and live campaign measurement still pending). Controlled byte measurements are historical baselines predating the passing-test refinement—not a claim of lower token bills, quota relief, faster runtime, or reduced SSD wear in production. References to [Google Antigravity context/token docs](https://antigravity.google/docs/learn/context-and-tokens/) and [CLI quota docs](https://antigravity.google/docs/cli/commands/usage/) reflect documented features checked December 14, 2026; the linked [December 13 quota thread](https://discuss.ai.google.dev/t/excessive-quota-burn-10s-run-command-cap-manage-task-polling-late-compaction/213263) and [December 14 SSD write-amplification thread](https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749) reflect their respective authors' separate unverified community reports, not our replication or confirmed vendor defects.
+**Research status & disclosure:** Experiment in progress. AI-assisted writing based on David Silva Smith's documented December 14, 2026 workstation disk-write audit, pre-refinement controlled byte tests, and adopted engineering standard for failure-only test output (implementation and live campaign measurement still pending). Controlled byte measurements are historical baselines predating the passing-test refinement—not a claim of lower token bills, quota relief, faster runtime, or reduced SSD wear in production. References to [Google Antigravity context/token docs](https://antigravity.google/docs/learn/context-and-tokens/) and [CLI quota docs](https://antigravity.google/docs/cli/commands/usage/) reflect documented features checked December 14, 2026; the linked [December 13 quota thread](https://discuss.ai.google.dev/t/excessive-quota-burn-10s-run-command-cap-manage-task-polling-late-compaction/213263) and [December 14 SSD write-amplification thread](https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749) reflect their respective authors' community reports, not our own replication. Google's December 15 release confirms the background task-log problem and describes its fix, but does not establish the severity on our hardware or confirm the separate quota report.
 
  Experiment in progress
 
@@ -7894,6 +7902,8 @@ Subscribe to **One Minute AI** for practical experiments, measured lessons and t
 Pre-refinement byte baseline: 99.5% fewer bytes on a compiler fixture, 71.3% fewer on a unit-test suite. Failure-only test implementation and live token/quota measurements pending.
 
 ### In this field note
+
+1. December 15 update: Antigravity 1.5.31
 
 1. Four separate problems
 
