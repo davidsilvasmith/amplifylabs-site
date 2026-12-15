@@ -61,7 +61,7 @@ Start with the problem you want to solve. Our guides cover fixes for existing ph
 
 - [What are the alternatives to iPhone if I want more control over my phone?](https://amplifylabsai.com/blog/iphone-android-linux-phone-alternatives.html)
 
-- [Can we turn a new Android phone into a native Linux phone? Our first seven days](https://amplifylabsai.com/blog/omamobile-first-week.html)
+- [A different kind of smartphone: what we accomplished in seven days](https://amplifylabsai.com/blog/omamobile-first-week.html)
 
 - [What is OmaMobile? Can I install it on a Google Pixel 11 Pro XL?](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl.html)
 
