@@ -97,6 +97,13 @@ An engineering team prepared an installation candidate but stopped before a cons
 
 Short, practical techniques you can try on a real problem today.
 
+December 15, 2026 / Field Notes / Choosing AI
+
+### [Stop Trying to Save Money on Intelligence](https://amplifylabsai.com/blog/stop-trying-to-save-money-on-intelligence.html)
+
+When access to some of the world's most capable AI costs $20 a month, are we optimizing the wrong thing? A personal field note on defaulting to smarter.
+[Read the field note →](https://amplifylabsai.com/blog/stop-trying-to-save-money-on-intelligence.html)
+
 December 15, 2026 / Field Notes / OmaMobile
 
 ### [Can we turn a new Android phone into a native Linux phone? Our first seven days](https://amplifylabsai.com/blog/omamobile-first-week.html)
