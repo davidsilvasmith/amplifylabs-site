@@ -1,131 +1,148 @@
 <!-- discovery:md -->
 ---
-title: "Your phone. Your rules."
+title: "Tired of fighting with your phone?"
 url: https://amplifylabsai.com/founding-customers/
-description: "Your phone. Your rules. Join the priority waitlist for Amplify Labs AI's experimental AI-native mobile computing pilot."
+description: "We’re building a smartphone you can change just by talking to it. See the concept, explore our Pixel pilot and join the free founding customer waitlist."
 ---
 
-[← Mobile computing research](https://amplifylabsai.com/research/mobile-computing) Founding Customer Program / Experimental mobile computing
+Founding Customer Program
 
-# Your phone.
+# Tired of fighting with your phone?
 
-*Your rules.*
+Tell it how you want it to work.
 
-What if every time your phone annoyed you, you could just tell it to change? Join the priority waitlist for an experimental secondary mobile computer built around an assistant that works for you.
+We’re building a smartphone you can change just by talking to it. Add a feature, fix a daily frustration or redesign your home screen in your own words.
+ Join the free waitlist →
+Experimental second phone · From $2,000 · No payment today
 
-**Target hardware:** Google Pixel 11 Pro XL. This is an independent experimental program, not a fully supported phone available for immediate shipment. [Check installation and compatibility](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl) · [Compare setup options](https://amplifylabsai.com/blog/omamobile-installation-concierge).
+30-second concept film · Features in development [Watch on YouTube ↗](https://youtu.be/KDlv8GjKviU)
 
- Experimental secondary device Conditional Jan 2027 pilot goal 20-deposit total cap
+## Imagine saying this once.
 
- Join free priority waitlist → Compare editions
+See how one request could change what happens next time. These examples are still in development.
 
- Priority waitlist open · Deposits pending activation
+> “After every customer call, ask me what I promised. Keep it on my home screen until I do it.”
 
-## Paid checkout is not active yet
+Next time you hang up, say “Send Alex the estimate by Friday.” It stays in sight until you check it off.
 
-We are finalizing merchant verification and fulfillment readiness before activating the capped $500 refundable deposit link (20 total slots across all editions). Join the free priority waitlist now to get first notice.
- Join the free priority waitlist ↓
-No payment collected today · Priority email & phone follow-up only with your consent.
+9:41
 
- The concept / 30-second vision film
+ After your call with Alex
+Send the estimate
+ Due Friday
 
-## What if the best phone was the one you barely used?
+> “Give me a summary at lunch and dinner instead of interrupting me all day. Always let my family through.”
 
-Concept film: *OmaMobile: A Day Without Touching My Phone*. [Watch directly on YouTube ↗](https://youtu.be/RMEjh2ZsfOY) · [Read how the concept film was made →](https://amplifylabsai.com/blog/omamobile-teaser-making-of). Illustrates the vision for an open-source mobile computing experience, not a demonstration of a finished consumer phone.
+A message from your sister comes straight through. The group chat, shopping alerts and sports scores wait for your summary.
 
- **Important distinction: experimental pilot vs. shipping guarantee**
-This program covers an **experimental secondary Linux-based mobile device**, not a primary-phone replacement or a guaranteed shipment. January 2027 is a conditional pilot goal, not a shipping promise. Hardware parity, carrier/cellular compatibility, battery life, and final specifications remain active open-source engineering work.
+12:00
 
- Three editions / Shared 20-slot pilot cap
+ Your lunchtime summary **6 messages · 2 scores** Next summary at 6 pm
 
-## Choose the level of access you want.
+> “Put my five favorite people on the home screen. Make their pictures big enough to tap without my glasses.”
 
-When paid priority deposits open, reservations are capped at **20 total completed $500 deposits across all editions combined**, not 20 per tier.
+Unlock your phone and see the people you call most. One tap on a face starts a call.
 
- 01 / Self-service hardware
+4:05
+
+ Mom Alex Jo Max Sam
+
+> “When I arrive at a job, show me what broke last time, what to do today and where to add a photo.”
+
+At each stop, the technician gets the right work order, the last repair note and a shortcut to attach a photo to that job.
+
+8:30
+
+ Elm Street Bakery **Check the freezer seal** Last visit · Replaced hinge ＋ Add job photo
+
+ ![A Pixel 11 Pro XL on a tripod facing the laptop camera during a display test.](https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg)
+Our Pixel display test setup. Photo by David Silva Smith.
+
+ Inside the lab
+
+## We’re already building it.
+
+To let people change what happens when a call ends or a screen unlocks, we’re working on the software that runs the phone itself.
+
+On December 9, 2026, we got a Linux desktop running on the Google Pixel 11 Pro XL’s own display. A laptop camera helped us check what actually appeared on the glass.
+
+**What’s still ahead?** We’re testing cellular service, hardware features and battery life. Creating features by voice is still a research goal.
+ [See our first seven days of progress →](https://amplifylabsai.com/blog/omamobile-first-week)
+
+ Pilot editions
+
+## How much help would you like?
+
+Keep your everyday phone. This pilot is for people and teams who want to test an experimental second device and help shape what we build next.
 
 ### Explorer
 
 $2,000
 
-Self-service pilot unit · No bundled monthly fee
+I want to set it up myself.
 
-- Experimental secondary mobile hardware configured for the pilot software stack.
+Get a Pixel configured with the pilot software, setup instructions and notes on the initial release. Best if you’re comfortable troubleshooting Linux.
 
-- Core setup documentation and initial software image notes.
-
-- $500 refundable priority deposit (once activated) applies as credit if you subsequently elect to purchase.
-
-- Designed for technical builders comfortable with early-stage mobile Linux systems.
-
+No monthly fee.
  Select Explorer →
-
- 02 / Guided pilot setup
 
 ### Founder
 
 $10,000
 
-Optional managed support: $500/month after deployment & agreement
+Help me customize my phone.
 
-- Everything in Explorer, plus guided onboarding and tailored assistant workflow setup.
+Get everything in Explorer, plus guided setup. Work directly with our team to adapt the assistant to the routines that matter most to you.
 
-- Direct working sessions to adapt key workflows to your daily routines.
-
-- Optional managed support ($500/month) begins only after deployment and your separate agreement.
-
-- $500 refundable deposit credit applies if you elect to proceed.
-
+Optional managed support for $500/month after deployment and separate agreement.
  Select Founder →
-
- 03 / High-touch custom pilot
 
 ### Concierge
 
 $20,000
 
-Optional managed support: $1,000/month after deployment & agreement
+Build around the way my team works.
 
-- Custom system integration, workflow engineering, and priority founder-level onboarding.
+Our founders work with you to design a custom pilot. You get priority setup and engineering to connect your phone to your existing systems. We agree on the scope in writing first.
 
-- Dedicated engineering scope agreed in writing before any balance or support commitment.
-
-- Optional managed support ($1,000/month) begins only after deployment and your separate agreement.
-
-- Any on-site migration or travel scope is scoped and agreed separately prior to commitment.
-
+Optional managed support for $1,000/month after deployment and separate agreement.
  Select Concierge →
 
- Clear terms before any commitment
-
-## How reservations and refunds work.
-
-No surprises, no automatic full-balance charges, and no automatic subscriptions.
-
-### What a $500 reservation is — and isn't
-
-- **Priority credit, not a binding purchase:** If paid reservations open, a $500 deposit is held as a fully refundable priority deposit/credit toward an edition if you subsequently elect to purchase.
-
-- **No guaranteed shipment:** Placing your name on the waitlist or placing a future deposit creates no binding obligation for you to buy or for Amplify Labs AI to ship on a fixed date.
-
-- **No automatic charges:** We never charge the remaining edition balance or start a $500/mo or $1,000/mo support plan automatically. Both require deployment readiness and your separate written agreement.
-
-### Refunds, scope & current status
-
-- **Prompt full refund:** Any future reservation deposit is 100% refundable upon request or cancellation by emailing [dave@amplifylabsai.com](mailto:dave@amplifylabsai.com?subject=Founding%20Customer%20Program%20Inquiry).
-
-- **Early-stage limitations:** This is an experimental secondary device built on open-source mobile Linux research (independent of upstream OmaMobile endorsement). Carrier support, hardware features, and timelines are subject to active testing.
-
-- **Current checkout status:** Live payment processing is intentionally disabled today while merchant verification and readiness checks are completed. Waitlist signup is completely free.
+Joining the waitlist is free. Choosing an edition only tells us what interests you.
+ Pilot timing and refund terms ↓
 
  Free priority waitlist
 
-## Get first notice when slots open.
+## What drives you crazy about your phone?
 
-Whether checkout has not opened yet or the 20-slot cap is reached, the free waitlist puts you in line without paying anything today.
+Tell us about the last time you fought with your phone. Your answer helps us decide what to build first.
 
-We collect your name, email, phone number, preferred edition, and an optional note about what your phone does that drives you crazy so we can follow up directly when pilot spots open.
+Be first to hear when pilot spots open. No payment or purchase commitment.
 
-**Questions or refund inquiries?**
+## Pilot questions
 
-Email [dave@amplifylabsai.com](mailto:dave@amplifylabsai.com?subject=Founding%20Customer%20Program) or call [517-944-1872](tel:+15179441872).
+Ask Dave at [dave@amplifylabsai.com](mailto:dave@amplifylabsai.com)
+
+or call [517-944-1872](tel:+15179441872).
+
+When can I get a phone?
+
+We’re aiming for a limited pilot in January 2027, subject to testing and readiness. We can’t promise a shipping date or guarantee a device. Joining the free waitlist or making a future deposit creates no obligation to buy.
+
+Can this replace my everyday phone?
+
+Plan to keep your current phone. We’re developing this pilot on a Google Pixel 11 Pro XL running Linux. We’re still testing carrier compatibility, battery life and hardware support. Final specifications may change.
+
+Amplify Labs AI contributes to the open-source OmaMobile project. We run this pilot independently of Google and OmaMobile. [Check device compatibility](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl) or [compare setup options](https://amplifylabsai.com/blog/omamobile-installation-concierge).
+
+What would a $500 deposit cover?
+
+Paid reservations are limited to 20 deposits across all editions combined. If you choose to reserve when deposits open, your $500 is fully refundable and counts toward the price if you buy. The free waitlist does not reserve a device.
+
+How do I get a refund?
+
+To cancel or request a full refund of a deposit, email [dave@amplifylabsai.com](mailto:dave@amplifylabsai.com?subject=Founding%20Customer%20Program%20Refund). We’ll promptly refund 100% of your deposit.
+
+Will I be charged automatically?
+
+No. The balance and any optional monthly support require deployment readiness and your separate written agreement. Support starts only after deployment. For Concierge, we agree in writing on the engineering work before any balance or support commitment. We agree on any on-site migration or travel separately before you commit.

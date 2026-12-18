@@ -9,55 +9,63 @@
   const checkoutLive = mode === 'open' && cfg.checkoutEnabled === true && validStripeUrl;
   const maxDeposits = Number.isInteger(cfg.maxTotalDeposits) && cfg.maxTotalDeposits > 0 ? cfg.maxTotalDeposits : 20;
 
-  const statusEyebrow = $('fc-status-eyebrow');
-  const statusTitle = $('fc-status-title');
   const statusBody = $('fc-status-body');
   const statusAction = $('fc-status-action');
-  const statusMeta = $('fc-status-meta');
   const heroPrimaryCta = $('fc-hero-primary');
 
+  // The default page is a free waitlist, including when no configuration loads.
   if (checkoutLive) {
-    statusEyebrow.textContent = 'Reservations open · ' + maxDeposits + ' total slots max';
-    statusTitle.textContent = '$500 refundable priority deposit';
-    statusBody.textContent = 'Reserve a place in the conditional January 2027 pilot across any edition. Deposits are capped at ' + maxDeposits + ' completed reservations total across all tiers combined.';
-    statusAction.textContent = 'Reserve with $500 refundable deposit ↗';
+    statusBody.textContent = 'Refundable $500 reservations are open. We accept ' + maxDeposits + ' deposits total across all editions. Joining the waitlist is still free.';
     statusAction.href = cfg.checkoutUrl;
-    statusAction.setAttribute('rel', 'noopener');
-    statusMeta.textContent = 'Hosted by Stripe · No automatic balance charge or subscription · Or join the free waitlist below.';
-    if (heroPrimaryCta) {
-      heroPrimaryCta.textContent = 'Reserve $500 slot ↗';
-      heroPrimaryCta.href = cfg.checkoutUrl;
-      heroPrimaryCta.setAttribute('rel', 'noopener');
-    }
+    statusAction.textContent = 'Reserve with a $500 deposit ↗';
+    statusAction.rel = 'noopener';
+    heroPrimaryCta.href = cfg.checkoutUrl;
+    heroPrimaryCta.textContent = 'Reserve with a $500 deposit ↗';
+    heroPrimaryCta.rel = 'noopener';
+    $('fc-payment-note').textContent = 'Fully refundable deposit';
   } else if (mode === 'closed_cap') {
-    statusEyebrow.textContent = 'Reservations closed · Cap reached';
-    statusTitle.textContent = 'All ' + maxDeposits + ' founding deposit slots are filled';
-    statusBody.textContent = 'Paid reservations are currently closed after reaching the ' + maxDeposits + '-deposit limit. Join the free priority waitlist below so we can contact you by email or phone if slots open.';
-    statusAction.textContent = 'Join the free priority waitlist ↓';
-    statusAction.href = '#waitlist';
-    statusMeta.textContent = 'Free priority waitlist open · No payment required · No obligation.';
-  } else {
-    statusEyebrow.textContent = 'Priority waitlist open · Deposits pending activation';
-    statusTitle.textContent = 'Paid checkout is not active yet';
-    statusBody.textContent = 'We are finalizing merchant verification and fulfillment readiness before activating the capped $500 refundable deposit link (' + maxDeposits + ' total slots). Join the free priority waitlist now to get first notice.';
-    statusAction.textContent = 'Join the free priority waitlist ↓';
-    statusAction.href = '#waitlist';
-    statusMeta.textContent = 'No payment collected today · Priority email & phone follow-up only with your consent.';
+    statusBody.textContent = 'All ' + maxDeposits + ' reservations are taken. Join the free waitlist to hear if a spot opens.';
   }
 
+  // Without JavaScript every example is shown in reading order.
+  const tablist = document.querySelector('.fc-tabs');
+  const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+  function selectTab(active) {
+    for (const tab of tabs) {
+      const selected = tab === active;
+      const panel = $(tab.getAttribute('aria-controls'));
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      panel.hidden = !selected;
+    }
+  }
+  tabs.forEach((tab, index) => {
+    const panel = $(tab.getAttribute('aria-controls'));
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', tab.id);
+    panel.tabIndex = 0;
+    tab.addEventListener('click', () => selectTab(tab));
+    tab.addEventListener('keydown', (event) => {
+      const next = {
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        ArrowRight: (index + 1) % tabs.length,
+        Home: 0,
+        End: tabs.length - 1
+      }[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      selectTab(tabs[next]);
+      tabs[next].focus();
+    });
+  });
+  selectTab(tabs[0]);
+  tablist.hidden = false;
+
   document.querySelectorAll('[data-select-edition]').forEach((btn) => {
-    btn.addEventListener('click', (e) => {
-      const edition = btn.getAttribute('data-select-edition');
+    btn.addEventListener('click', () => {
+      // Follow the native #waitlist link so Back returns to the edition comparison.
       const select = $('wl-edition');
-      if (select && edition) {
-        select.value = edition;
-      }
-      const target = $('waitlist');
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
-        $('wl-name')?.focus({ preventScroll: true });
-      }
+      if (select && !select.disabled) select.value = btn.dataset.selectEdition;
     });
   });
 
@@ -66,12 +74,21 @@
   const submitBtn = $('wl-submit');
   const msgEl = $('wl-message');
   const connEl = $('wl-conn');
-  const doneEl = $('wl-done');
-  const doneReceipt = $('wl-receipt');
+  const confirmation = $('wl-confirmation');
 
   if (!form || !frame) return;
 
-  const allowedSources = ['direct', 'home', 'mobile-research', 'film', 'services', 'blog', 'qr', 'email', 'linkedin', 'x'];
+  // Keep the public article tags and the private waitlist's source list in sync.
+  const guideSources = [
+    'customize-phone-with-voice', 'iphone-android-linux-phone-alternatives',
+    'omamobile-installation-concierge', 'omamobile-pixel-11-pro-xl',
+    'siri-calls-wrong-person', 'stop-phone-notifications', 'switch-iphone-to-omamobile',
+    'teaser-making-of'
+  ];
+  const allowedSources = [
+    'direct', 'home', 'mobile-research', 'film', 'services', 'blog',
+    'qr', 'email', 'linkedin', 'x', ...guideSources
+  ];
   const rawSource = new URLSearchParams(location.search).get('source') || '';
   const source = allowedSources.includes(rawSource) ? rawSource : 'direct';
 
@@ -92,7 +109,7 @@
 
   const showUnavailable = () => {
     setConn('');
-    showMessage('Online waitlist registration is temporarily unavailable here. Please email dave@amplifylabsai.com with your name, phone number, and preferred edition to join the priority waitlist.', true);
+    showMessage('Online waitlist registration is temporarily unavailable here. Please email dave@amplifylabsai.com with your first name and a request to join the waitlist.', true);
     if (submitBtn) submitBtn.disabled = true;
   };
 
@@ -160,7 +177,7 @@
     const delay = RETRY_DELAYS[attempts - 1];
     if (delay === undefined) {
       connectFailed = true;
-      setConn('');
+      showUnavailable();
       flushWaiters(false);
       return;
     }
@@ -198,11 +215,18 @@
           flushWaiters(false);
           if (res && res.code === 'closed') {
             showMessage(res.message || 'The priority waitlist is currently closed.', true);
+            submitBtn.disabled = true;
+          } else {
+            showUnavailable();
           }
           return;
         }
         clearTimeout(attemptTimer);
         token = res.token;
+        // A rollback of the web app must not silently reject an email-only signup.
+        $('wl-phone').required = !res.optionalPhone;
+        $('wl-phone-status').textContent = res.optionalPhone ? '(optional)' : '(required)';
+        submitBtn.disabled = false;
         connected = true;
         connectFailed = false;
         setConn('');
@@ -257,20 +281,15 @@
 
     const phone = phoneEl.value.trim();
     const digits = phone.replace(/\D/g, '');
-    if (!phone || phone.length > 40 || !/^[+\d\s().-]+$/.test(phone) || digits.length < 7 || digits.length > 18) {
+    if ((!phone && phoneEl.required) ||
+        (phone && (phone.length > 40 || !/^[+\d\s().-]+$/.test(phone) || digits.length < 7 || digits.length > 18))) {
       phoneEl.setAttribute('aria-invalid', 'true');
-      showMessage('Please enter a valid phone number including area code.', true);
+      showMessage(phoneEl.required ? 'Please enter a phone number with an area code.' : 'Please include the area code or leave the phone number blank.', true);
       phoneEl.focus();
       return null;
     }
 
-    const edition = editionEl.value.trim();
-    if (!edition) {
-      editionEl.setAttribute('aria-invalid', 'true');
-      showMessage('Please choose your preferred edition.', true);
-      editionEl.focus();
-      return null;
-    }
+    const edition = editionEl.value.trim() || 'Undecided / help me choose';
 
     const frustration = frustrationEl.value.trim();
     if (frustration.length > 1000) {
@@ -303,8 +322,8 @@
   function setBusy(on) {
     busy = on;
     if (submitBtn) {
-      submitBtn.disabled = on;
-      submitBtn.textContent = on ? 'Saving waitlist entry…' : 'Join the priority waitlist →';
+      submitBtn.disabled = on || !connected;
+      submitBtn.textContent = on ? 'Saving waitlist entry…' : 'Join the free waitlist →';
     }
     form.querySelectorAll('input, select, textarea').forEach((el) => {
       el.disabled = on;
@@ -346,13 +365,11 @@
         submitted = true;
         form.hidden = true;
         showMessage('');
-        if (doneReceipt) {
-          doneReceipt.textContent = 'Confirmation reference: ' + res.receipt + '. We saved your priority waitlist entry for ' + data.edition + '.';
-        }
-        if (doneEl) {
-          doneEl.hidden = false;
-          doneEl.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
-        }
+        const doneEl = confirmation.content.firstElementChild.cloneNode(true);
+        doneEl.querySelector('#wl-receipt').textContent = 'Confirmation reference ' + res.receipt;
+        confirmation.after(doneEl);
+        doneEl.focus({ preventScroll: true });
+        doneEl.scrollIntoView({ block: 'center' });
         return;
       }
 
@@ -364,5 +381,6 @@
     }
   });
 
+  setConn('Connecting to the waitlist…');
   connect();
 })();

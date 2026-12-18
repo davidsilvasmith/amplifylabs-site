@@ -98,4 +98,4 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 
 ## Programs
 
-- [Your phone. Your rules.](https://amplifylabsai.com/founding-customers/index.md): Your phone. Your rules. Join the priority waitlist for Amplify Labs AI's experimental AI-native mobile computing pilot.
+- [Tired of fighting with your phone?](https://amplifylabsai.com/founding-customers/index.md): We’re building a smartphone you can change just by talking to it. See the concept, explore our Pixel pilot and join the free founding customer waitlist.
