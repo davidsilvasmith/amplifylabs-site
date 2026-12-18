@@ -59,9 +59,11 @@ During a hands-on phone test, I waited about 45 minutes while agents compiled a 
 
 One display-driver investigation consumed roughly eight hours and 25 commits across five cycles using Gemini 4 Hydrogen. A subsequent Gemini 4 Carbon diagnostic pass identified three plausible root causes in about 48 minutes. Later device experiments revealed additional problems, so the diagnosis was not a completed fix or a controlled model benchmark.
 
+The model name in a plan was not enough evidence for us. We went back to the execution records to separate the model supervising a workflow from the model actually running the diagnostic. The records support Hydrogen for the stalled cycles and a direct Carbon command for the 48-minute diagnostic; they do not establish that Gemini 4 Neon supervised that work. We now treat requested model, executing route, elapsed time, test outcome and measured cost—or “unavailable” when the provider does not expose it—as separate fields.
+
 We added a rule to escalate stalled hardware investigations to a stronger diagnostic model after two cycles without evidence of progress. A second safeguard was needed later: stop repeated escalation when the same physical dependency remains unavailable.
 
-**Try this:** Route routine work economically. Escalate on evidence of a stall, not merely elapsed time. Stop retrying when the next step genuinely requires outside input.
+**Try this:** Route routine work economically. Escalate on evidence of a stall, not merely elapsed time. Record which model actually executed the escalation rather than inferring it from the supervisor or prompt. Stop retrying when the next step genuinely requires outside input.
 
 ## 03. Feedback should improve the organization, not just the output.
 

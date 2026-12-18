@@ -117,6 +117,8 @@ Temporary Linux prototype; installation, cellular service and everyday reliabili
 
 ### Continue reading
 
+- [Week 2 — When the engineering gets hard →](https://amplifylabsai.com/blog/omamobile-second-week)
+
 - [Pixel 11 Pro XL guide →](https://amplifylabsai.com/blog/omamobile-pixel-11-pro-xl)
 
 - [Giving AI eyes →](https://amplifylabsai.com/blog/giving-ai-eyes)

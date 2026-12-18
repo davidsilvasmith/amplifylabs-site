@@ -104,6 +104,13 @@ December 15, 2026 / Field Notes / Choosing AI
 When access to some of the world's most capable AI costs $20 a month, are we optimizing the wrong thing? A personal field note on defaulting to smarter.
 [Read the field note →](https://amplifylabsai.com/blog/stop-trying-to-save-money-on-intelligence)
 
+December 18, 2026 / Field Notes / OmaMobile
+
+### [Building a Phone With AI: Week 2 — When the Engineering Gets Hard](https://amplifylabsai.com/blog/omamobile-second-week)
+
+Real hardware testing, engineering setbacks and lessons from autonomous AI engineers.
+[Read the field note →](https://amplifylabsai.com/blog/omamobile-second-week)
+
 December 15, 2026 / Field Notes / OmaMobile
 
 ### [A different kind of smartphone: what we accomplished in seven days](https://amplifylabsai.com/blog/omamobile-first-week)
