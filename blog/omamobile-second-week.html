@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Building a Phone With AI: Week 2 — When the Engineering Gets Hard | Amplify Labs AI</title>
+  <meta name="description" content="Two weeks into building a customizable smartphone with autonomous AI engineers: real hardware testing, engineering setbacks and lessons learned.">
+  <meta name="theme-color" content="#060a36">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Building a Phone With AI: Week 2 — When the Engineering Gets Hard">
+  <meta property="og:description" content="Two weeks into building a customizable smartphone with autonomous AI engineers: real hardware testing, engineering setbacks and lessons learned.">
+  <meta property="og:url" content="https://amplifylabsai.com/blog/omamobile-second-week">
+  <meta property="og:image" content="https://amplifylabsai.com/assets/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Amplify Labs AI">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Building a Phone With AI: Week 2 — When the Engineering Gets Hard">
+  <meta name="twitter:description" content="Two weeks into building a customizable smartphone with autonomous AI engineers: real hardware testing, engineering setbacks and lessons learned.">
+  <meta name="twitter:image" content="https://amplifylabsai.com/assets/brand/og-image.png">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../lab.css">
+  <link rel="canonical" href="https://amplifylabsai.com/blog/omamobile-second-week">
+  <script defer src="/analytics.js"></script>
+  <style>
+    .story-figure{margin:28px 0;padding:clamp(14px,2.5vw,22px);background:var(--white);border:1px solid var(--line);border-radius:8px}
+    .story-figure img{display:block;width:100%;height:auto;border-radius:6px}
+    .story-figure figcaption{font-size:.88rem;line-height:1.55;color:var(--muted);margin-top:12px}
+    .milestones{list-style:none;margin:18px 0 28px;padding:0 0 0 22px;border-left:3px solid var(--line)}
+    .milestones li{position:relative;margin:0 0 18px;padding:18px 20px;background:var(--white);border:1px solid var(--line);border-radius:8px}
+    .milestones li::before{content:"";position:absolute;left:-32px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--paper)}
+    .milestones li.is-win{border-color:#0a6b4a;box-shadow:0 0 0 2px rgba(10,107,74,.12)}
+    .milestones li.is-win::before{background:#0a6b4a}
+    .milestones h3{margin:0 0 8px;font-size:1.12rem;line-height:1.35}
+    .milestones p{margin:0}
+    .series-links li{margin:0 0 10px}
+  </style>
+<script type="application/ld+json" data-generated="discovery">{"@context":"https://schema.org","@type":"Article","headline":"Building a Phone With AI: Week 2 — When the Engineering Gets Hard","description":"Two weeks into building a customizable smartphone with autonomous AI engineers: real hardware testing, engineering setbacks and lessons learned.","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","@id":"https://amplifylabsai.com/#organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/omamobile-second-week"},"inLanguage":"en-US","datePublished":"2026-12-18","dateModified":"2026-12-18","image":"https://amplifylabsai.com/assets/brand/og-image.png"}</script><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'" data-generated="discovery"><meta name="referrer" content="strict-origin-when-cross-origin" data-generated="discovery"></head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+      <div class="links">
+        <a href="../#work">Research</a>
+        <a href="../research/state-of-ai">State of AI</a>
+        <a href="../services">Work with us</a>
+        <a href="../about">About</a>
+        <a href="../tools">Free tools</a>
+        <a href="../blog/">Insights</a>
+        <a class="navcta" href="../contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="detail-hero">
+      <div class="wrap">
+        <a class="crumb" href="./">← All insights</a>
+        <span class="eyebrow">Field note / OmaMobile / December 18, 2026</span>
+        <h1>Building a Phone With AI: Week 2 — When the Engineering Gets Hard</h1>
+        <p>Two weeks into building a customizable smartphone with autonomous AI engineers: real hardware testing, engineering setbacks and lessons learned.</p>
+        <p>By Amplify Labs AI · <time datetime="2026-12-18">December 18, 2026</time></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap detail">
+        <article class="detail-copy"><p>Two weeks ago, we began exploring a deceptively simple question: What if you could change how your phone works just by asking?</p>
+<p>For people tired of fighting with their phones, the promise is compelling. Instead of adapting to decisions made by a manufacturer, your phone could adapt to you.</p><p>But delivering that experience requires more than a clever artificial intelligence interface. It requires a functioning mobile operating system, reliable hardware support and a tremendous amount of engineering. This week, we got a closer look at what that actually takes.</p>
+<h2>From writing code to testing real hardware</h2><p>One of the most encouraging moments was testing Bluetooth on physical hardware. Our development testing included connecting a device, listening to audio, using a microphone and reconnecting. These are ordinary things we expect our phones to do. Our goal isn't simply to produce code. It's to produce a phone that someone can actually use.</p>
+<figure class="story-figure"><img src="../assets/giving-ai-eyes-original.jpg" width="1536" height="1152" alt="Pixel phone facing a laptop camera during development testing"><figcaption>Our existing physical test setup, previously featured in Week 1. Photograph by David Silva Smith.</figcaption></figure>
+<h2>Eight hours stuck. Forty-eight minutes to new leads.</h2><p>Not everything went smoothly. According to our internal engineering account, while working on Pixel 11 hardware support, Hydrogen spent eight hours investigating a difficult problem without meaningful progress. We escalated to Carbon, which identified three plausible root causes within 48 minutes.</p><p>That doesn't mean the problem was solved. Those explanations still need to be tested. Sometimes you need a different engineer, a different approach or a fresh perspective. We're working to improve how our engineering organization recognizes stalled work, escalates difficult problems and measures actual progress.</p><p>The phone is one experiment. The organization building it is another.</p>
+<h2>Building in the open</h2><p>We're continuing to work within the open-source mobile Linux ecosystem rather than attempting to build every component ourselves. That means contributing improvements, participating in code review, testing hardware and working through feedback.</p><p>A contribution isn't finished simply because an artificial intelligence engineer says it is. It needs to be reviewed, tested and demonstrated to work. We're learning how to make that process more efficient without compromising engineering quality.</p>
+<h2>What does this mean for customers?</h2><p>We're not building a phone because the world needs another smartphone. We're building it because people are tired of fighting with their phones.</p><p>Imagine being able to say:</p><ul><li>“Stop showing me distracting notifications while I'm working.”</li><li>“Make my phone easier for my dad to use.”</li><li>“Change how my home screen works when I'm traveling.”</li><li>“Make this task take one step instead of five.”</li></ul><p>Instead of searching through settings, downloading another application or accepting that something simply cannot be changed, you could tell your phone what you want. That's the experience we're working toward, not a claim about current prototype functionality.</p><p>We're also exploring how this flexibility could help people with disabilities, families who want more control over their children's devices and businesses that need phones designed around specific workflows.</p>
+<h2>What we're working toward next</h2><p>Our next major milestone is moving closer to a phone that can be used alongside an existing smartphone in everyday life. That means prioritizing:</p><ul><li>Reliable installation and booting.</li><li>Essential hardware functionality.</li><li>Everyday communication.</li><li>Stability and recovery.</li><li>Practical demonstrations of voice-driven customization.</li></ul><p>We don't expect everything to work perfectly immediately. But we want to get real devices into people's hands as early as we responsibly can. The sooner we can observe how people actually use these phones, the sooner we can learn what matters most.</p>
+<h2>Two experiments, one extraordinary opportunity</h2><p>We're learning how to build a fundamentally different kind of phone. We're also learning how a small team can use artificial intelligence to undertake engineering projects that would previously have required far more people, time and capital.</p><p>Both experiments are still underway. There will be setbacks. There will be unexpected discoveries. And we'll continue sharing what works, what doesn't and what we learn along the way.</p><p>If you're tired of fighting with your phone, we'd love to hear from you.</p><p><strong><a href="../founding-customers/">Become a founding customer or join the free waitlist.</a></strong></p><p><a href="omamobile-first-week">Missed the beginning? Read Week 1.</a></p><p class="note">Amplify Labs AI is an independent contributor to <a href="https://omamobile.org/">OmaMobile</a>, not affiliated with Google. Credit to Derek Ross, Adrien Lacombe and upstream contributors. Written with AI assistance. Engineering observations are internal reports, not independent verification.</p></article>
+
+        <aside class="sidebar">
+          <span class="eyebrow">Prototype status</span>
+          <h3>Not a finished phone.</h3>
+          <p>Temporary Linux prototype; installation, cellular service and everyday reliability are still under development.</p>
+          <h3>Continue reading</h3>
+          <ul class="series-links"><li><a href="omamobile-first-week">Week 1 →</a></li>
+            <li><a href="omamobile-pixel-11-pro-xl">Pixel 11 Pro XL guide →</a></li>
+            <li><a href="giving-ai-eyes">Giving AI eyes →</a></li>
+            <li><a href="../research/mobile-computing">Mobile research →</a></li>
+          </ul>
+          <p><a href="./">All insights →</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+          <p>Independent applied AI research and engineering. Based in Michigan. Built for the real world.</p>
+        </div>
+        <div class="footlinks">
+          <a href="../tools">Free tools</a>
+          <a href="../#work">Projects</a>
+          <a href="../research/state-of-ai">Business research</a>
+          <a href="../services">Collaborate</a>
+          <a href="../blog/">Insights</a>
+          <a href="mailto:hello@amplifylabsai.com">Email us</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amplify Labs AI. Research illustrations are conceptual, not live dashboards or private data.</div>
+    </div>
+  </footer>
+
+  <script defer src="../lab.js"></script>
+</body>
+</html>
