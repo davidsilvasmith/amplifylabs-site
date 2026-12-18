@@ -309,6 +309,45 @@ section[id], #vision { scroll-margin-block-start: 4px; }
   .fc-example > div:first-child { padding-right: 0; }
 }
 @media (max-width: 820px) {
+  /* Use the film's native YouTube link when the embedded controls would crowd the image. */
+  .fc-player { display: none; }
+  .fc-film figcaption { flex-direction: column-reverse; margin-top: 0; gap: 11px; }
+  .fc-watch {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    box-shadow: 0 0 0 1px #879dce55, 0 16px 34px #03062b4d;
+    background: var(--night) url("https://i.ytimg.com/vi/KDlv8GjKviU/maxresdefault.jpg") center / cover no-repeat;
+    color: white;
+    text-decoration: none;
+  }
+  .fc-watch:focus-visible { outline-offset: -4px; }
+  .fc-watch::before, .fc-watch::after { content: ""; grid-area: 1 / 1; }
+  .fc-watch::before {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    background: var(--white);
+    box-shadow: 0 3px 18px #03062b66;
+  }
+  .fc-watch::after {
+    margin-left: 5px;
+    border-left: 19px solid var(--deep);
+    border-block: 12px solid transparent;
+  }
+  .fc-watch span {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 4px 9px;
+    border-radius: 5px;
+    background: #040729e0;
+    font-size: .8rem;
+    font-weight: 580;
+  }
   .fc-hero-grid, .fc-progress-grid, .fc-waitlist-grid, .fc-questions-grid, .fc-tiers { grid-template-columns: 1fr; }
   .top .nav { min-height: 65px; padding-block: 11px; }
   .top .links a[href="#progress"] { display: none; }
@@ -343,8 +382,7 @@ section[id], #vision { scroll-margin-block-start: 4px; }
   .fc-lead { font-size: 1rem; line-height: 1.5; margin-bottom: 20px; }
   .fc-action { width: 100%; justify-content: center; min-height: 50px; }
   .fc-facts { text-align: center; font-size: .82rem; margin-top: 12px; }
-  .fc-player { border-radius: 10px; }
-  .fc-film figcaption { font-size: .8rem; margin-top: 11px; }
+  .fc-film figcaption { font-size: .8rem; }
   .fc-section { padding-block: 44px; }
   .fc-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; border: 0; margin: 21px 0 15px; }
   .fc-tabs button { font-size: .92rem; padding: 12px 4px; margin: 0; border: 1px solid var(--line); border-radius: 6px; }
