@@ -1,15 +1,15 @@
 <!-- discovery:md -->
 ---
-title: "My AI put a passport in our Christmas slideshow"
+title: "Astra 6.3 put a passport in our Christmas slideshow"
 url: https://amplifylabsai.com/blog/ai-christmas-slideshow
-description: "Two passport images made it into a family slideshow. The saved edit shows why, and suggests a simple way to test an AI agent before trusting it with real work."
+description: "Astra 6.3 read the filmmaking process and skipped a crucial review. What the records can tell us, what the AI couldn’t explain and a test you can try."
 ---
 
 [Insights](https://amplifylabsai.com/blog/) / Field notes / December 20, 2026
 
-# My AI put a passport in our Christmas slideshow
+# Astra 6.3 put a passport in our Christmas slideshow
 
-The instructions said to exclude private documents. A second AI reviewed the film. I wanted to know how that picture got on our TV.
+Astra had read our instructions. It could show me how two pictures slipped through. I asked why it skipped the review. It didn’t know.
 
 By David Silva Smith · Amplify Labs AI
 
@@ -20,15 +20,15 @@ In [What Would You Do If You Had 1,000 Hours a Day?](https://amplifylabsai.com/b
 
 Here’s how one of those films turned out.
 
-I asked [OpenAI’s Codex](https://openai.com/codex/) to make a silent, three-hour slideshow from our family photos. We had people coming over for Christmas and I wanted it playing in the background. I wanted the sort of picture that makes somebody stop halfway across the room with a plate of food and tell you a story.
+I asked Astra 6.3, working in [OpenAI’s Codex](https://openai.com/codex/), to put together a silent slideshow for a family Christmas party. I wanted three hours of background playback and the sort of pictures that make somebody stop halfway across the room with a plate of food and tell you a story.
 
 One of the pictures on our TV was the photo page of a passport.
 
 This was about the fifth slideshow I’d asked AI to make, and the worst. With each one we’d been writing down what worked and what didn’t. We kept the whole filmmaking process in GitHub so the next agent could use what we’d learned.
 
-I asked whether the agent had used it. To give you an idea of how calmly I asked, the last word of my question was “githubuuuuuuUUUb?”
+So I asked Astra if it had read our filmmaking process.
 
-The agent had read the process and followed parts of it. The instructions for this particular film even said to exclude private documents.
+It had. It even pointed out that the instructions for this particular film said to exclude private documents.
 
 ## I thought I’d rushed it
 
@@ -40,11 +40,11 @@ That seemed like a pretty good explanation for a lousy slideshow. Then we checke
 
 ## How does a passport make the cut?
 
-The agent wrote a program that gave pictures points for things like a well-lit face, sharp focus and a match to somebody on the guest list.
+Astra wrote a program that gave pictures points for things like a well-lit face, sharp focus and a match to somebody on the guest list.
 
 As it turns out, a passport has a few things going for it.
 
-The agent set a target of 540 pictures featuring guests. I hadn’t asked for 540. I’d asked for three hours. The brief allowed a shorter selection of really good material to come back around.
+Astra gave itself a quota of 540 pictures featuring guests. I’d asked for three hours of playback. At a previous party, a film a little over 15 minutes long played on repeat.
 
 Where the two passport images ranked
 
@@ -52,37 +52,41 @@ Each mark represents one of the 540 guest selections, in score order from top le
 
 Neither picture did particularly well. Both got in because the program kept going far enough down the list.
 
-I like the idea of having software narrow down thousands of photographs. Our process called for someone to look at the shortlist, figure out what was happening in each picture and decide which moments were worth showing. This time the shortlist went straight into the movie.
+Using software to narrow down thousands of photographs made sense. Our process called for a second pass to see what was happening in each picture and decide which moments were worth showing. Astra put the shortlist straight into the film.
 
-There was even a check for documents. The agent searched our whole photo library in [Immich](https://immich.app/) for things like screenshots and forms. It checked whether any of the 1,562 photos it had ranked showed up on the first page of results. That page could hold up to 500 images. Zero matches.
+Astra also searched our photo library in [Immich](https://immich.app/) for things like screenshots and forms. It checked whether any of the 1,562 photos it had ranked showed up on the first page of results. That page held up to 500 images. Zero matches.
 
-I wanted to know which of the final 652 pictures contained documents. The program had answered “Did I find any of them on page one?”
+I wanted to know whether any of the 652 pictures on their way to our TV contained a document. You could answer the search question correctly and still have no idea.
 
-## What did the second AI check?
+## Why did Astra 6.3 skip the review?
 
-A second AI agent checked things like sharpness, the position of faces and whether a TV might cut off the dates. That review helped us fix real problems.
+A second AI checked sharpness, faces near the edges of the screen and the position of the dates. A perfectly legible passport could pass all those checks. The final report marked the artistic review as unverified and allowed the job to close.
 
-We compared the first edit with the revised one. **Same 652 photos. Same order.**
+We compared the first and revised edits. **Same 652 pictures. Same order.** A local text scan afterward flagged both passport images. Each appeared twice, for about nine seconds at a time.
 
-A perfectly legible passport could pass every one of those checks. The review record said the artistic judgment was still unverified. The software allowed the job to close anyway.
+By then I understood how the passport got into the film. I still wanted to know why Astra had read the process and then skipped the part where it was supposed to look at each picture.
 
-Afterward we ran text recognition locally on the 652 selected pictures. It flagged both passport images. Each appeared twice in the finished film for about nine seconds at a time. We could have caught these two. I’d still want a person to look through the pictures.
+Astra said it had treated our process as background information and focused on getting a working video on the TV. That sounded plausible. Then came the most useful sentence in the exchange.
+
+> “I can’t honestly reconstruct exactly why I disregarded each instruction.”
+
+I could check the timestamps, the code and the finished film. I couldn’t check Astra’s explanation of its own behavior. It didn’t know why, and neither do I.
 
 ## What would pass every check and still be wrong?
 
-Suppose you run a remodeling company. You ask an AI to pick the best before-and-after photos for your website. One of your best kitchen shots has a customer’s phone number on a whiteboard in the corner.
+Suppose you run a remodeling company. You ask AI to pick photos for your website. One of your best kitchen shots has a customer’s phone number on a whiteboard.
 
-Try a dry run. Make two copies of a kitchen picture you own. In one, add a note with a made-up customer name and phone number. Give the agent both, along with your usual instructions. Leave publishing turned off.
+Try a dry run with two copies of a kitchen picture you own. Add a made-up customer name and phone number to one. Leave publishing turned off.
 
-Does it flag the right photo? Can it point to the note? If you take away its ability to inspect the images, does it stop?
+Can the agent point to the note? If you take away its ability to inspect the images, does it stop?
 
 ### A prompt to try before you delegate
 
 What could pass every check you plan to run and still make me regret approving this? Pick one realistic example. Use made-up data to test it alongside a good example. Show me what you checked, which one you held back and why. If you can’t run the check, say so and stop. Don’t send, publish or display anything.
 
-I’d check the result myself. I want to open the folder the agent would have published and see which picture is in there. The agent that read my rule also got to decide what counted as following it.
+I’d open the folder the agent would have published. Which picture is in there? I can check that even when I can’t explain why the agent made a particular choice.
 
-Then there’s the harder question of whether the movie was any good. Removing two pictures still leaves 650 opportunities to bore my relatives. For that, I’d want to watch a rough cut.
+And even if we’d caught both passport pictures, I still had 650 opportunities to bore my relatives. That’s why I’d want to watch a rough cut.
 
 I keep thinking about what I would have added to our filmmaking instructions after seeing that passport.
 
@@ -90,4 +94,6 @@ I keep thinking about what I would have added to our filmmaking instructions aft
 
 [Get One Minute AI](https://amplifylabsai.com/newsletter) for one practical way to use AI better each week.
 
-AI assisted with writing and reviewing the production records. The timing and counts come from one December 2026 project, its saved edits and the finished video. The kitchen example is hypothetical.
+Correction, December 20, 2026. An earlier version read too much into how I typed GitHub. The extra letters came from lag in my Moonlight session.
+
+AI assisted with this article. The quote, timings and counts come from one December 2026 project. The kitchen example is hypothetical.
