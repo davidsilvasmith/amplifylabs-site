@@ -1,4 +1,17 @@
+<!-- discovery:md -->
+---
+title: "What Would You Do If You Had 1,000 Hours a Day?"
+url: https://amplifylabsai.com/blog/1000-hours-a-day
+description: "What changes when AI lets you undertake projects that previously required weeks of work or entire teams?"
+---
+
+[← All insights](https://amplifylabsai.com/blog/)Field notes / December 20, 2026
+
 # What Would You Do If You Had 1,000 Hours a Day?
+
+What changes when AI lets you undertake projects that previously required weeks of work or entire teams?
+
+By David Silva Smith · Amplify Labs AI
 
 Yesterday morning, I sent a few prompts to AI systems working on films for my family. The amount of video production work they accomplished would have taken me weeks.
 
@@ -23,6 +36,8 @@ Video production is different.
 I recently produced a commercial for our [founding customer program](https://amplifylabsai.com/founding-customers/). I estimate I spent somewhere between 10 and 30 minutes of my own time directing its production.
 
 You can [watch the commercial here](https://youtu.be/KDlv8GjKviU).
+
+Founding customer commercial.
 
 It would have taken me considerably longer to produce without AI, and I don't think I could have made it as good.
 

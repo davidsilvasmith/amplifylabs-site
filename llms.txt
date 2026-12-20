@@ -95,6 +95,8 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 - [Google Antigravity High Usage: Why Am I Paying AI to Read Thousands of Lines of Compiler Output?](https://amplifylabsai.com/blog/ai-agent-command-output-experiment.md): Google Antigravity high token usage, quota drain and SSD write amplification: version 1.5.31 fixes task-log rewrites; our deterministic output-filtering experiment remains in progress.
 - [Stop Trying to Save Money on Intelligence](https://amplifylabsai.com/blog/stop-trying-to-save-money-on-intelligence.md): When access to some of the world's most capable AI costs $20 a month, are we optimizing the wrong thing? A personal field note on defaulting to smarter.
 - [How to Keep Your AI Working When You Stop Prompting — Live Demo, Round 2](https://amplifylabsai.com/blog/keep-ai-working-when-you-stop-prompting.md): Watch David Silva Smith’s December 10 livestream replay and learn how his AI Chief of Staff, scheduled tasks, shared memory, specialist agents and verification loops turn prompts into ongoing work.
+- [What Would You Do If You Had 1,000 Hours a Day?](https://amplifylabsai.com/blog/1000-hours-a-day.md): What changes when AI lets you undertake projects that previously required weeks of work or entire teams?
+- [My AI put a passport in our Christmas slideshow](https://amplifylabsai.com/blog/ai-christmas-slideshow.md): Two passport images made it into a family slideshow. The saved edit shows why, and suggests a simple way to test an AI agent before trusting it with real work.
 
 ## Programs
 

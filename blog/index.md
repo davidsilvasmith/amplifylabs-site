@@ -11,6 +11,20 @@ Insights / Field notes
 
 Practical ideas, research questions and lessons from building real systems.
 
+December 20, 2026 / Field notes
+
+## [My AI put a passport in our Christmas slideshow](https://amplifylabsai.com/blog/ai-christmas-slideshow)
+[![Illustration of a closed blue passport among holiday snapshots of a sled, a snowman and a Christmas tree.](https://amplifylabsai.com/assets/field-notes/ai-christmas-slideshow/holiday-photos-720.webp)](https://amplifylabsai.com/blog/ai-christmas-slideshow)
+The instructions said to exclude private documents. A second AI reviewed the film. I wanted to know how that picture got on our TV.
+[Read the field note →](https://amplifylabsai.com/blog/ai-christmas-slideshow)
+
+December 20, 2026 / Field notes
+
+## [What Would You Do If You Had 1,000 Hours a Day?](https://amplifylabsai.com/blog/1000-hours-a-day)
+
+What changes when AI lets you undertake projects that previously required weeks of work or entire teams?
+[Read the field note →](https://amplifylabsai.com/blog/1000-hours-a-day)
+
 New field notes / Bounded delegation
 
 ## Agent authority & access
