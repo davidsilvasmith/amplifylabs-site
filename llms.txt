@@ -96,6 +96,7 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 - [Stop Trying to Save Money on Intelligence](https://amplifylabsai.com/blog/stop-trying-to-save-money-on-intelligence.md): When access to some of the world's most capable AI costs $20 a month, are we optimizing the wrong thing? A personal field note on defaulting to smarter.
 - [How to Keep Your AI Working When You Stop Prompting — Live Demo, Round 2](https://amplifylabsai.com/blog/keep-ai-working-when-you-stop-prompting.md): Watch David Silva Smith’s December 10 livestream replay and learn how his AI Chief of Staff, scheduled tasks, shared memory, specialist agents and verification loops turn prompts into ongoing work.
 - [What Would You Do If You Had 1,000 Hours a Day?](https://amplifylabsai.com/blog/1000-hours-a-day.md): What changes when AI lets you undertake projects that previously required weeks of work or entire teams?
+- [This camera move never happened. It started as a photo.](https://amplifylabsai.com/blog/photo-to-3d-camera-move.md): A camera flies out of a baby’s mouth and past a yogurt spoon. Nobody filmed it. How we rebuilt a room around one family photo, and the check that fooled us.
 - [Astra 6.3 put a passport in our Christmas slideshow](https://amplifylabsai.com/blog/ai-christmas-slideshow.md): Astra 6.3 read the filmmaking process and skipped a crucial review. What the records can tell us, what the AI couldn’t explain and a test you can try.
 
 ## Programs

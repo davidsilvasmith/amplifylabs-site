@@ -11,6 +11,13 @@ Insights / Field notes
 
 Practical ideas, research questions and lessons from building real systems.
 
+December 25, 2026 / Field notes
+
+## [This camera move never happened. It started as a photo.](https://amplifylabsai.com/blog/photo-to-3d-camera-move)
+[![Left, a baby with a yogurt-covered mouth holding up a spoon. Right, the same scene as a 3D model, with a yellow outline marking the virtual camera.](https://amplifylabsai.com/assets/field-notes/photo-to-3d-camera-move/preview-720.webp)](https://amplifylabsai.com/blog/photo-to-3d-camera-move)
+We rebuilt a room around one family photo and flew a camera through it. One version matched the photo almost perfectly and still looked fake.
+[Watch and read the field note →](https://amplifylabsai.com/blog/photo-to-3d-camera-move)
+
 December 20, 2026 / Field notes
 
 ## [Astra 6.3 put a passport in our Christmas slideshow](https://amplifylabsai.com/blog/ai-christmas-slideshow)
