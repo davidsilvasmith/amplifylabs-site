@@ -98,6 +98,7 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 - [What Would You Do If You Had 1,000 Hours a Day?](https://amplifylabsai.com/blog/1000-hours-a-day.md): What changes when AI lets you undertake projects that previously required weeks of work or entire teams?
 - [This camera move never happened. It started as a photo.](https://amplifylabsai.com/blog/photo-to-3d-camera-move.md): A camera flies out of a baby’s mouth and past a yogurt spoon. Nobody filmed it. How we rebuilt a room around one family photo, and the check that fooled us.
 - [Astra 6.3 put a passport in our Christmas slideshow](https://amplifylabsai.com/blog/ai-christmas-slideshow.md): Astra 6.3 read the filmmaking process and skipped a crucial review. What the records can tell us, what the AI couldn’t explain and a test you can try.
+- [Heard the AI billing horror stories? Here's how to avoid a surprise API bill.](https://amplifylabsai.com/blog/prevent-surprise-api-bills.md): We audited eleven Google Cloud projects with AI, found billing disabled on all eleven, and learned how to distinguish budget alerts from real spending caps.
 
 ## Programs
 

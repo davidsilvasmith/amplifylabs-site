@@ -11,6 +11,13 @@ Insights / Field notes
 
 Practical ideas, research questions and lessons from building real systems.
 
+December 26, 2026 / Field notes
+
+## [Heard the AI billing horror stories? Here's how to avoid a surprise API bill.](https://amplifylabsai.com/blog/prevent-surprise-api-bills)
+[![Audit result: 11 of 11 Google Cloud projects had billing disabled.](https://amplifylabsai.com/assets/field-notes/prevent-surprise-api-bills/billing-audit-720.webp)](https://amplifylabsai.com/blog/prevent-surprise-api-bills)
+We audited eleven Google Cloud projects with AI, found billing disabled on all eleven, and learned how to distinguish budget alerts from real spending caps.
+[Read the field note →](https://amplifylabsai.com/blog/prevent-surprise-api-bills)
+
 December 25, 2026 / Field notes
 
 ## [This camera move never happened. It started as a photo.](https://amplifylabsai.com/blog/photo-to-3d-camera-move)
