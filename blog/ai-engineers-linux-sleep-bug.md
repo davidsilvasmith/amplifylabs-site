@@ -2,14 +2,14 @@
 ---
 title: "How AI Engineers Fixed a Linux Sleep Bug in 40 Minutes"
 url: https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug
-description: "Five deep-sleep register tests failed before a Linux kernel fix and all five passed afterward on the same physical Pixel 11 Pro XL. Here is how the team got there."
+description: "Five observations showed register corruption after deep sleep; five targeted probes passed after an upstream Linux fix on the Pixel 11 Pro XL. Here is how the team got there."
 ---
 
 [← All insights](https://amplifylabsai.com/blog/) Engineering case study / OmaMobile / December 26, 2026
 
 # How AI Engineers Fixed a Linux Sleep Bug in 40 Minutes
 
-Five deep-sleep register tests failed before a Linux kernel fix and all five passed afterward on the same physical Pixel 11 Pro XL. Here is how the team got there.
+Five observations showed register corruption after deep sleep; five targeted probes passed after an upstream Linux fix on the Pixel 11 Pro XL. Here is how the team got there.
 
 By David Silva Smith · December 26, 2026
 
@@ -21,11 +21,11 @@ It is part of a much larger effort to build [OpenThumb](https://getopenthumb.com
 
 **Before · 10:28 p.m.**
 
-5 of 5 checks failed
+5 of 5 observations showed corruption
 
 **After · 11:08 p.m.**
 
-5 of 5 checks passed
+5 of 5 targeted probes passed
 
 Measured developer-device test results, Dec. 22, 2026. Five observations of the failing register state before and five passing probes after the fix. Not an overall phone reliability benchmark.
 

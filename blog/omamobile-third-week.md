@@ -19,7 +19,7 @@ I'm building [OpenThumb](https://getopenthumb.com/) because I want a phone that 
 
 ## What changed this week
 
-- **Sleep and wake:** a repeatable deep-sleep failure went from five failed checks to five passing checks. The phone later slept for 30 minutes on the charger, woke up, and got back on Wi-Fi.
+- **Sleep and wake:** five observations of corrupted processor state after deep sleep led to a fix that passed all five targeted probes. The phone later slept for 30 minutes on the charger, woke up, and got back on Wi-Fi.
 
 - **Battery:** 3 hours and 4 minutes awake with the screen on and Wi-Fi up, off the charger. Battery fell from 85% to 65%.
 

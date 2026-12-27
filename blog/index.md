@@ -22,7 +22,7 @@ December 26, 2026 / Engineering case study / OmaMobile
 
 ## [How AI Engineers Fixed a Linux Sleep Bug in 40 Minutes](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug)
 
-Five deep-sleep register tests failed before a Linux kernel fix and all five passed afterward on the same physical Pixel 11 Pro XL. Here is how the team got there.
+Five observations showed register corruption after deep sleep; five targeted probes passed after an upstream Linux fix on the Pixel 11 Pro XL. Here is how the team got there.
 [Read the case study →](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug)
 
 December 26, 2026 / Field notes
