@@ -11,6 +11,13 @@ Insights / Field notes
 
 Practical ideas, research questions and lessons from building real systems.
 
+December 26, 2026 / Field notes / OmaMobile
+
+## [Building a Phone With AI, Week 3 — What the Pixel Heard](https://amplifylabsai.com/blog/omamobile-third-week)
+
+I tapped the microphone and got nowhere. Six hours later our AI engineers played eight words to the Pixel. Here’s what it typed.
+[Read the field note →](https://amplifylabsai.com/blog/omamobile-third-week)
+
 December 26, 2026 / Field notes
 
 ## [Heard the AI billing horror stories? Here's how to avoid a surprise API bill.](https://amplifylabsai.com/blog/prevent-surprise-api-bills)
