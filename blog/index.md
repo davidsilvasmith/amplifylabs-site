@@ -13,10 +13,17 @@ Practical ideas, research questions and lessons from building real systems.
 
 December 26, 2026 / Field notes / OmaMobile
 
-## [Building a Phone With AI, Week 3 — From Five Failed Wake Tests to Five Passes](https://amplifylabsai.com/blog/omamobile-third-week)
+## [Building a Phone With AI, Week 3 — Getting Closer to Everyday Use](https://amplifylabsai.com/blog/omamobile-third-week)
 
-In 40 minutes our AI engineers took a deep sleep bug from five failures to five passes. By Saturday the Pixel had run for three hours unplugged, and OmaMobile had merged five of my changes.
+Android apps on Linux, a measured battery baseline, recovery from a full power-off and six upstream contributions. Here is what changed in week three.
 [Read the field note →](https://amplifylabsai.com/blog/omamobile-third-week)
+
+December 26, 2026 / Engineering case study / OmaMobile
+
+## [How AI Engineers Fixed a Linux Sleep Bug in 40 Minutes](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug)
+
+Five deep-sleep register tests failed before a Linux kernel fix and all five passed afterward on the same physical Pixel 11 Pro XL. Here is how the team got there.
+[Read the case study →](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug)
 
 December 26, 2026 / Field notes
 

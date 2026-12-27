@@ -1,67 +1,75 @@
 <!-- discovery:md -->
 ---
-title: "Building a Phone With AI, Week 3 — From Five Failed Wake Tests to Five Passes"
+title: "Building a Phone With AI, Week 3 — Getting Closer to Everyday Use"
 url: https://amplifylabsai.com/blog/omamobile-third-week
-description: "In 40 minutes our AI engineers took a deep sleep bug from five failures to five passes. By Saturday the Pixel had run for three hours unplugged, and OmaMobile had merged five of my changes."
+description: "Android apps on Linux, a measured battery baseline, recovery from a full power-off and six upstream contributions. Here is what changed in week three."
 ---
 
 [← All insights](https://amplifylabsai.com/blog/) Field note / OmaMobile / December 26, 2026
 
-# Building a Phone With AI, Week 3 — From Five Failed Wake Tests to Five Passes
+# Building a Phone With AI, Week 3 — Getting Closer to Everyday Use
 
-In 40 minutes our AI engineers took a deep sleep bug from five failures to five passes. By Saturday the Pixel had run for three hours unplugged, and OmaMobile had merged five of my changes.
+Android apps on Linux, a measured battery baseline, recovery from a full power-off and six upstream contributions. Here is what changed in week three.
 
 By David Silva Smith · December 26, 2026
 
-At 10:28 Tuesday night, my AI engineers had a test that failed five times out of five on my Pixel 11 Pro XL. At 11:08, the same check had passed five times in a row. In those 40 minutes they’d built a new version of the Linux kernel, installed it on the phone and put the phone back to sleep.
+When I bought the Pixel 11 Pro XL earlier this month, I wiped Android and ended up staring at a black screen. I was excited just to get anything to appear on it. This week we ran Android apps on Linux, tested how the phone sleeps and wakes, measured actual battery drain off the charger, and proved that the AI engineers could undo a software update. Six of my contributions were also merged into the open-source OmaMobile project.
 
-A couple of weeks ago I was excited to see anything on the screen. This week we were debugging what happens inside the processor while the screen is off.
+I'm building [OpenThumb](https://getopenthumb.com/) because I want a phone that I can change by talking to it. Before it can become that phone, I need a device that can do the ordinary things I do every day. This week we got measurably closer.
 
-By Saturday we’d also run Android apps on Linux, rolled the phone back to an earlier build and forward again without losing the settings we checked, and measured more than three hours of continuous time off the charger with the display on. The open-source OmaMobile project merged five of my contributions across four repositories.
+## What changed this week
 
-## What broke when the phone went to sleep
+- **Sleep and wake:** a repeatable deep-sleep failure went from five failed checks to five passing checks. The phone later slept for 30 minutes on the charger, woke up, and got back on Wi-Fi.
 
-We had three crash reports from tests run after the Pixel woke up. The engineers compared the reports and found the same clue in each one. The address the program was trying to use was tied to a value stored in a particular spot in the processor.
+- **Battery:** 3 hours and 4 minutes awake with the screen on and Wi-Fi up, off the charger. Battery fell from 85% to 65%.
 
-So they wrote a tiny program that put a known value there, sent the phone into deep sleep and checked what came back. They could reproduce the problem every time. That gave them a much faster way to test a fix than waiting for another application to crash.
+- **Recovery:** we rolled back the phone's boot software and restored the newer build; all 12 groups of user data and settings checked survived both changes. A full power-off later brought us back to a working home screen.
 
-They found an existing Linux fix by Wei Wang that saves and restores that value. They applied it to our build and ran the five tests again. This time the value came back intact every time.
+- **Android compatibility:** Settings and Calculator appeared on the physical display under Linux, and an Android file and setting survived a restart.
 
-The next day the Pixel spent **30 minutes in deep sleep**, woke up and got back on Wi-Fi. It was plugged in for that test. We needed a separate experiment to find out what happened on battery power.
+- **Upstream:** six contributions merged across four OmaMobile repositories, including Pixel 11 Pro XL Wi-Fi support and a safer reinstall check.
+
+## A phone that can sleep and wake
+
+On Tuesday night, we traced a series of application crashes after deep sleep to one processor register that our kernel did not preserve. At 10:28 p.m. the failure was reproducible. At 11:08 p.m. the corrected development build had passed all five tests. The engineers had found and applied an existing upstream Linux fix by Wei Wang, then tested it on the physical device.
+
+The next day, it slept for 30 minutes while plugged in and reconnected to Wi-Fi. Neither experiment proves overnight battery life. I've written up the [40-minute debugging case study](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug) separately because the way the AI engineers approached this problem deserves its own article.
 
 ## What we measured with the cable out
 
-On Saturday the phone collected 576 readings over roughly nine hours and 37 minutes. There were two stretches with the cable disconnected. During the longer one, the screen stayed on for **3 hours and 4 minutes** and the battery went from **85% to 65%**. The Wi-Fi interface was up at every unplugged reading.
+On Saturday the phone collected 576 readings over roughly nine hours and 37 minutes. There were two stretches with the cable disconnected. During the longer one, the screen stayed on for **3 hours and 4 minutes** and the battery went from **85% to 65%**. Wi-Fi was up at every unplugged reading.
 
-That gives us a baseline of about 6.5 percentage points per hour under those conditions. The experiment I want next is to leave it unplugged overnight with the screen off and see how much charge it has when I wake up.
+That's about 6.5 percentage points of battery per hour under those conditions. I'm particularly interested in what happens when the screen is off and the phone is in my pocket. We now have a baseline and a logger that can keep working across reboots, rather than trying to judge battery life from a number on the screen.
 
 ## Can the AI engineers undo an update?
 
-This matters to me because I want them to be able to keep working on a physical phone while I’m asleep. If they break something at two in the morning and I have to get up and plug the phone into a computer, the whole project waits for me.
+I want the engineers to keep working on a physical phone while I'm asleep. If they break something at two in the morning and I have to get up and rescue the phone, everything waits for me.
 
-At 2:18 Saturday morning the team logged a hands-free rehearsal. They went back one version of the boot software, checked the home screen, then put the newer version back. All 12 groups of user data and settings they checked survived both changes.
+At 2:18 Saturday morning the team logged a hands-free rehearsal. They went back one version of the boot software, checked the home screen, then put the newer version back. All 12 groups of user data and settings they checked survived both changes. Later that day the phone came back from a full power-off: the home screen was visible, Wi-Fi was up, and the battery logger had started itself again. The cold power-off and the warm rollback were separate tests. There are still additional boot reliability checks to complete.
 
-Later that day the Pixel came back from a full power-off. The home screen was visible, Wi-Fi was up and the battery logger had started itself again. That last detail means we can keep collecting measurements across restarts.
+## Android apps on a Linux phone
 
-## Two operating systems on the same screen
+We used Waydroid, which runs Android apps inside Linux. On Christmas Day the engineers saved a file in Android's Documents folder, changed an Android setting, and restarted the phone. Both were still there. They launched Calculator and checked Android could reach the internet.
 
-We used Waydroid, which lets Android apps run inside Linux. On Christmas Day the engineers saved a file in Android’s Documents folder, changed an Android setting and restarted the phone. Both were still there. They launched Calculator and checked that Android could reach the internet.
+On Saturday a camera pointed at the Pixel confirmed that Android Settings and Calculator actually appeared on the display. The team also checked the Linux home screen before and after. That camera has become one of my favorite pieces of the setup. A program can report that it launched successfully while I'm sitting there looking at a blank screen.
 
-On Saturday a camera pointed at the Pixel confirmed that Android Settings and Calculator actually appeared on the display. The team also checked the Linux home screen before and after. That camera has become one of my favorite pieces of the setup. A program can report that it launched successfully while I’m sitting there looking at a blank screen.
+Calculator isn't a reason to buy a new phone. But running these first Android apps gives us a way to test whether people can keep the apps they rely on while changing how their phone works. We have not tested broad third-party app compatibility yet.
 
-## Five changes made it into OmaMobile
+## Six changes made it into OmaMobile
 
-The one I’m most excited about landed Christmas Day. The maintainers merged [support for the Wi-Fi chip in the Pixel 11 Pro XL](https://github.com/omamobile/linux-omamobile/pull/481). We’d already been using Wi-Fi on our development phone. Now other people building from the shared kernel can use that work too.
+The one I'm most excited about landed on Christmas Day. The maintainers merged [support for the Wi-Fi chip in the Pixel 11 Pro XL](https://github.com/omamobile/linux-omamobile/pull/481). We'd already been using Wi-Fi on our development phone. Now the change is part of the shared kernel source.
 
-The other four covered [Quick Settings](https://github.com/omamobile/omamobile/pull/1527), [getting out of the camera app when it can’t find a camera](https://github.com/omamobile/omacam/pull/7), [factory image downloads](https://github.com/omamobile/omamobile-installer/pull/26) and [testing how the installer handles a crash](https://github.com/omamobile/omamobile-installer/pull/27).
+The other five covered [Quick Settings](https://github.com/omamobile/omamobile/pull/1527), [getting out of the camera app when it can't find a camera](https://github.com/omamobile/omacam/pull/7), [factory image download behavior](https://github.com/omamobile/omamobile-installer/pull/26), [an installer crash-handling test](https://github.com/omamobile/omamobile-installer/pull/27), and [a check that prevents certain unsafe reinstalls](https://github.com/omamobile/omamobile-installer/pull/30). These are merged changes, not all necessarily in a released installer or phone image.
+
+Another contributor, Somnius, independently tested an upstream USB fix on a Pixel 8 Pro: [seven failures in 24 transfers before, and all 24 successful afterward](https://github.com/omamobile/linux-omamobile/pull/225#issuecomment-8103953007). That was the upstream fix alone, not the draft's sleep and reconnect changes. It is great to see work on different phones feeding back into the same project.
 
 ## What I saw on Tuesday morning
 
-I recorded this on my living room floor, about 12 hours before the sleep fix. You can see me opening apps, browsing the web, pairing earbuds and trying to dictate a search.
+I recorded this on my living room floor on December 22, about 12 hours before the sleep fix. You can see me opening apps, browsing the web, pairing earbuds and trying to dictate a search. This is what the development phone looked like then, not a demo of all the progress since.
 
 December 22, 2026 · 1 min 26 sec · [Watch on YouTube](https://www.youtube.com/watch?v=DQtD-ilAvjE)
 
-At 9:57 a.m. the keyboard told me the dictation software wasn’t running. By 4:08 p.m. the team had a computer playing a sentence through its speaker into the Pixel’s microphone.
+At 9:57 a.m. the keyboard told me the dictation software wasn't running. By 4:08 p.m. the team had a computer playing a sentence through its speaker into the Pixel's microphone.
 
 > Pixel audio check. Today is clear and sunny.
 
@@ -69,9 +77,17 @@ At low volume the phone got “Come here.” Turned up, it got this.
 
 > I don’t know how many. Pixel audio chat. Today is clear and sadh.
 
-Six of the eight target words matched. I’d have missed the five extra words at the beginning if I’d settled for the score. I want to repeat the test with my thumb on that same button and my own voice.
+Six of the eight target words matched. I'd have missed the five extra words at the beginning if I'd settled for the score. I want to repeat the test with my thumb on that same button and my own voice.
 
-I’m building [OpenThumb](https://getopenthumb.com/) because I want to tell my phone how to change the way it works. To carry this one instead of my iPhone, I still need dependable calls, texts, mobile data and audio. This week I got a much better answer to a question I had when I started this project. How much of the work can AI engineers do on a phone sitting on my desk while I’m doing something else? They can now change the software that boots it, check the screen, and put the previous version back.
+## What is still between me and carrying it every day?
+
+I'm still using my iPhone. Calls, texts, mobile data, dependable audio and screen-off battery life are important outstanding tests. The two phones will have to coexist until the Pixel can handle what I actually need away from my computer.
+
+What changed for me this week was what the AI engineers could accomplish with the phone sitting on my desk. They could modify its boot software, reproduce a hardware bug, check the real screen and restore the previous version. That is a bigger deal than any single feature. The same engineering approach could help a small team tackle difficult projects that used to require a much larger one.
+
+[Have an engineering problem your team wants to tackle with AI? Let's talk about it.](https://amplifylabsai.com/services) Or [follow OpenThumb](https://getopenthumb.com/) if you're interested in the phone itself.
+
+AI-assisted field note based on recorded hardware tests and publicly linked upstream contributions. Development results, not a shipping-device benchmark.
 
  Prototype status
 
@@ -80,6 +96,8 @@ I’m building [OpenThumb](https://getopenthumb.com/) because I want to tell my 
 The Pixel runs Linux and can open Android apps. Calls, texts and mobile data are still in development.
 
 ### Continue reading
+
+- [40-minute sleep bug case study →](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug)
 
 - [Week 2 →](https://amplifylabsai.com/blog/omamobile-second-week)
 
