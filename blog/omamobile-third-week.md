@@ -17,6 +17,8 @@ At 9:57 Tuesday morning I was sitting on the floor with a Pixel 11 Pro XL in one
 
 I missed the most useful part of the video while I was recording it. In pink letters right above the keyboard, the phone was telling me what was wrong. “Voxtype isn’t running.”
 
+December 22, 2026 · 1 min 26 sec · [Watch on YouTube](https://www.youtube.com/watch?v=DQtD-ilAvjE)
+
 Voxtype is the software that turns speech into text. I was trying to test the microphone. I hadn’t even established that the software was listening.
 
 ## What the AI engineers tried that afternoon
