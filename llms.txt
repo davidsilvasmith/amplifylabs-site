@@ -101,6 +101,7 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 - [Heard the AI billing horror stories? Here's how to avoid a surprise API bill.](https://amplifylabsai.com/blog/prevent-surprise-api-bills.md): We audited eleven Google Cloud projects with AI, found billing disabled on all eleven, and learned how to distinguish budget alerts from real spending caps.
 - [Building a Phone With AI, Week 3 — Getting Closer to Everyday Use](https://amplifylabsai.com/blog/omamobile-third-week.md): Android apps on Linux, a measured battery baseline, recovery from a full power-off and six upstream contributions. Here is what changed in week three.
 - [How AI Engineers Fixed a Linux Sleep Bug in 40 Minutes](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug.md): Five observations showed register corruption after deep sleep; five targeted probes passed after an upstream Linux fix on the Pixel 11 Pro XL. Here is how the team got there.
+- [How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week](https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team.md): My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.
 
 ## Programs
 

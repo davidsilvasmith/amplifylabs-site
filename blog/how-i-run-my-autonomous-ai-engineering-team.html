@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week | Amplify Labs AI</title>
+  <meta name="description" content="My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.">
+  <meta name="theme-color" content="#060a36">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week">
+  <meta property="og:description" content="My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.">
+  <meta property="og:url" content="https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team">
+  <meta property="og:image" content="https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1152">
+  <meta property="og:image:alt" content="Real lab photograph of the phone and laptop camera used in physical-device testing">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week">
+  <meta name="twitter:description" content="My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.">
+  <meta name="twitter:image" content="https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../lab.css">
+  <link rel="canonical" href="https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team">
+  <script defer src="/analytics.js"></script>
+  <style>.detail-copy blockquote{margin:1.5em 0;padding:.65em 1em;border-left:4px solid var(--accent);background:var(--white);font-size:1.15em}.series-links li{margin-bottom:.65em}</style>
+<style>
+.engineering-figure{margin:1.8rem 0;padding:clamp(1rem,3vw,1.6rem);border:1px solid #c9cee0;border-radius:12px;background:#fdfdff;color:#0a1030}
+.engineering-figure img{border-radius:8px;width:100%;height:auto}
+.engineering-figure figcaption{font-size:.91rem;color:#4a5578;margin-top:.85rem}
+.team-map{display:grid;gap:.85rem;text-align:center}
+.team-node{padding:1rem;border-radius:8px;background:#e7edf9;border:1px solid #c9cee0}
+.team-node h3{font-size:1.1rem;line-height:1.3;margin:0 0 .3rem;letter-spacing:0}
+.team-node p{font-size:.9rem;line-height:1.5;margin:0}
+.team-node.lead{background:#0b1250;color:white;border:0}
+.team-node.review{background:#e1f4f0;border-color:#b0d9d1}
+.team-lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+.team-arrow{font-size:.85rem;font-weight:bold;color:#344ab1;line-height:1.3}
+@media(max-width:520px){.team-lanes{grid-template-columns:1fr}}
+</style><script type="application/ld+json" data-generated="discovery">{"@context":"https://schema.org","@type":"Article","headline":"How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week","description":"My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","@id":"https://amplifylabsai.com/#organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team"},"inLanguage":"en-US","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg"}</script><link rel="alternate" type="text/markdown" href="https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team.md"><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'" data-generated="discovery"><meta name="referrer" content="strict-origin-when-cross-origin" data-generated="discovery"></head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+      <div class="links">
+        <a href="../#work">Research</a>
+        <a href="../research/state-of-ai">State of AI</a>
+        <a href="../services">Work with us</a>
+        <a href="../about">About</a>
+        <a href="../tools">Free tools</a>
+        <a href="../blog/">Insights</a>
+        <a class="navcta" href="../contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+<section class="detail-hero"><div class="wrap">
+<a class="crumb" href="./">← All insights</a>
+<span class="eyebrow">The Autonomous Organization / Field notes / December 31, 2026</span>
+<h1>How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week</h1>
+<p>My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.</p>
+<p>By David Silva Smith · <time datetime="2026-12-31">December 31, 2026</time></p>
+</div></section>
+<section class="section"><div class="wrap detail"><article class="detail-copy">
+<p>In the first week of my Linux phone project, my AI engineers sometimes needed me several times a day. I'd have to push a button, reset the phone, or tell them to keep going. This week, for the most part, they've just been doing their thing.</p>
+<p>That's the result I wanted. I have an engineering team running on an <a href="https://omarchy.org/">Omarchy</a> Linux workstation 24 hours a day, six days a week. I'm still involved in setting priorities and reviewing contributions, but I don't want to sit there watching it compile software. Here's what I actually use and what I've learned about making it work.</p>
+<figure class="engineering-figure">
+<img src="/assets/giving-ai-eyes-original.jpg" width="1536" height="1152" alt="Original test-bench photograph of the experimental phone positioned in front of a laptop camera" decoding="async" fetchpriority="high">
+<figcaption>Our actual test bench: the experimental phone and a laptop camera give the AI engineers a way to see the physical result of their work.</figcaption>
+</figure>
+<h2>My current engineering setup</h2>
+<p>My primary orchestrator is Gemini Ultra's Neon configuration through the AGY CLI, on Omarchy. It mainly delegates to Helium. The normal arrangement is two parallel tracks: one for work that needs the actual phone, and another for software that can be built and tested on the computer. Over the holidays I increased the intelligence available to the team and added a third track.</p>
+<p>It can also coordinate work through my existing Claude, AGY, Grok, Codex and Cursor accounts when I have capacity available that I won't need myself. These are tools in the engineering organization, not five engineers all randomly editing the same source tree. The orchestrator decides what work belongs where. The important thing is to know which work has a dependency on the physical phone and what can continue without it.</p>
+<figure class="engineering-figure team-map" aria-label="Conceptual map of the engineering organization">
+<div class="team-node lead"><h3>Me: priorities and human decisions</h3><p>Set objectives; review and sign when required</p></div>
+<div class="team-arrow">↓ objectives · ↑ decisions and evidence</div>
+<div class="team-node"><h3>AI orchestrator on Omarchy</h3><p>Gemini Ultra / Neon · AGY CLI · routes work and tracks progress</p></div>
+<div class="team-arrow">↓ separate responsibilities</div>
+<div class="team-lanes">
+<div class="team-node"><h3>Hardware track</h3><p>Physical Pixel tests, camera, microphone, recovery</p></div>
+<div class="team-node"><h3>Software track</h3><p>Builds, automated tests, applications, review</p></div>
+</div>
+<div class="team-arrow">↓ verified outcomes</div>
+<div class="team-node review"><h3>Evidence and feedback</h3><p>Test results, reproducible evidence, pull requests, maintainer comments and reusable lessons</p></div>
+<figcaption>Normal two-track setup. I temporarily added a third track over the holidays. The diagram illustrates responsibilities, not a live dashboard or a claim that each worker runs continuously.</figcaption>
+</figure>
+<h2>Getting myself out of the testing loop</h2>
+<p>One of my priorities was to make the team less dependent on me. It already knew how to read and write source code. It needed to be able to tell whether anything had actually changed on the phone.</p>
+<p>So I made automated reboots and recovery, along with a laptop camera and microphone on the test bench, a priority. Seeing a real display or hearing audio matters far more than an AI telling me a driver was loaded successfully. Sometimes a human still has to intervene, but the system should first exhaust the safe checks it can perform itself.</p>
+<p>Here is an example of the kind of workflow I want. On December 22, the team investigated a Linux deep-sleep failure on the Pixel 11 Pro XL. Three earlier crash reports and two live observations pointed at the same failed register-preservation behavior. The team found an existing upstream Linux fix, applied it, and five targeted checks passed on the physical phone. From the documented root-cause test to the verified fix took 40 minutes. I've written up the <a href="ai-engineers-linux-sleep-bug">full experiment, including the upstream credit and exactly what was tested</a>.</p>
+<p>That doesn't mean the phone is finished. It means the organization can take a specific engineering problem, collect evidence, use somebody else's solution where appropriate, and verify the result on real hardware.</p>
+<h2>Make code review improve the next contribution</h2>
+<p>I also have the agents check comments on pull requests and look for lessons they can incorporate into subsequent contributions. I want feedback from open-source maintainers to improve not only the individual change, but our entire engineering process.</p>
+<p>For example, <a href="https://github.com/omamobile/omamobile/pull/1691">this development-matrix documentation proposal</a> keeps work verified on one development device separate from released support. <a href="https://github.com/omamobile/omamobile/pull/1777">Another proposal</a> reports its desktop tests and explicitly says it wasn't tested on the phone. Those are public, reviewable changes, not completed release features.</p>
+<p>I haven't yet measured whether our review-learning process is improving first-pass acceptance. I asked the maintainers for feedback because I want to know whether they see that improvement too. For kernel patches, I use Opus 5.6 in a CLI interactively to help me review and test the changes before I personally decide whether to sign off. Signing is not a job I hand to a background agent.</p>
+<h2>How to try this on your own project</h2>
+<p>If you have a coding agent today, don't start by installing five different models. Start with a real engineering task you can verify. Give one AI a narrow objective and let it work independently on a testable change. Then improve the process:</p>
+<ol>
+<li><strong>Separate the work.</strong> If two tasks compete for a scarce test device or shared environment, let one own that resource and route the other to independent work.</li>
+<li><strong>Give the agent evidence.</strong> Define the test that will establish the result before it edits the code; use the real application or device where possible.</li>
+<li><strong>Keep it running safely.</strong> Establish a checkpoint, a known-good recovery path, and a stopping condition. Escalate when progress stalls, not just because a timer elapsed.</li>
+<li><strong>Make review cumulative.</strong> Record useful review feedback in the project, turn repeated mistakes into checks, and measure whether the next change fares better.</li>
+<li><strong>Measure human time too.</strong> Count interruptions, repeat failures, rework, and time to verified outcomes. Ten open pull requests aren't necessarily better than one working feature.</li>
+</ol>
+<h3>Try this prompt with your engineering agent</h3>
+<blockquote>Inspect this project and pick one useful, independently testable improvement. Establish a baseline and the evidence that will prove success. Identify what you can do without me and what truly requires a human decision. Work within the existing permissions and recovery path. When done, report the change, the exact test result, remaining limitations, and one lesson that will make the next task easier. If you get stuck, preserve your work and tell me the precise blocker rather than retrying indefinitely.</blockquote>
+<p>The part of the experiment that excites me is not how many agents I can run. It's how much engineering can take place while I'm doing something else. That requires building an environment where the agents can test, recover and learn, and where they know when to ask me for help.</p>
+<p>If you're building an AI-assisted engineering or operations team, <a href="../services#pilot">explore a measurable pilot with Amplify Labs AI</a>. We'll start with one real workflow, not a stack of new subscriptions.</p>
+<p><small>AI-assisted field note based on my December 31 account of the setup, the documented December 22 physical-device experiment, and the linked public contribution records. The operating schedule describes the intended setup, not measured uptime, autonomous utilization, or an audited productivity comparison.</small></p>
+</article><aside class="sidebar">
+<span class="eyebrow">The setup</span>
+<h3>1 orchestrator.<br>2 normal tracks.<br>Real hardware.</h3>
+<p>Defined responsibilities, independently testable work, and personal review where it matters.</p>
+<h3>Continue reading</h3><ul>
+<li><a href="engineering-the-ai-engineering-system">Engineering the AI engineering system</a></li>
+<li><a href="lessons-from-autonomous-ai-engineering">Seven lessons from autonomous engineering</a></li>
+<li><a href="ai-engineers-linux-sleep-bug">How AI engineers fixed a Linux sleep bug</a></li>
+<li><a href="giving-ai-eyes">Giving AI eyes</a></li>
+<li><a href="omamobile-third-week">Week 3 device progress</a></li>
+</ul><p><a href="./#autonomous-organization">The Autonomous Organization series →</a></p>
+</aside></div></section>
+</main>
+<footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+          <p>Independent applied AI research and engineering. Based in Michigan. Built for the real world.</p>
+        </div>
+        <div class="footlinks">
+          <a href="../tools">Free tools</a>
+          <a href="../#work">Projects</a>
+          <a href="../research/state-of-ai">Business research</a>
+          <a href="../services">Collaborate</a>
+          <a href="../blog/">Insights</a>
+          <a href="mailto:hello@amplifylabsai.com">Email us</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amplify Labs AI. Research illustrations are conceptual, not live dashboards or private data.</div>
+    </div>
+  </footer>
+
+  <script defer src="../lab.js"></script>
+</body>
+</html>

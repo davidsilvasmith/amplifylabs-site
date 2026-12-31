@@ -11,6 +11,13 @@ Insights / Field notes
 
 Practical ideas, research questions and lessons from building real systems.
 
+December 31, 2026 / The Autonomous Organization / Field notes
+
+## [How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week](https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team)
+[![The experimental phone and laptop camera used in physical device testing](https://amplifylabsai.com/assets/giving-ai-eyes-original.jpg)](https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team)
+My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.
+[Read the field note →](https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team)
+
 December 26, 2026 / Field notes / OmaMobile
 
 ## [Building a Phone With AI, Week 3 — Getting Closer to Everyday Use](https://amplifylabsai.com/blog/omamobile-third-week)
