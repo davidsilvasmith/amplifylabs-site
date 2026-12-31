@@ -5,13 +5,13 @@ url: https://amplifylabsai.com/blog/building-with-ai-2023-2026
 description: "Explore Amplify Labs AI experiments from 2023 to 2026: failed prototypes, original art and music, AI memory, engineering and practical lessons for your own work."
 ---
 
-[← All insights](https://amplifylabsai.com/blog/)Project history / 2023–2026
+[← All insights](https://amplifylabsai.com/blog/)Project history / 2023–2026 / December 9, 2026
 
 # Three years of building with AI: what survived, what failed, what changed.
 
 A research history of failed prototypes, creative experiments and increasingly persistent AI systems.
 
-By David Silva Smith · Amplify Labs AI · December 2026
+By David Silva Smith · Amplify Labs AI · December 9, 2026
 
 Our research includes an email agent that never worked. It also includes music, images, self-improving software experiments and an AI organization that can continue work across conversations. The failures matter: they reveal what had to change before a more useful system was possible.
 

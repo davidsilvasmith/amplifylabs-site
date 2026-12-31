@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Can AI Replace a $1,000-a-Month IT Service? | Amplify Labs AI</title>
+  <meta name="description" content="I use AI for everyday IT support on my own computers. Here's how it diagnosed a broken Mac feature, and how I'd start testing it in a small business.">
+  <meta name="theme-color" content="#060a36">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Can AI Replace a $1,000-a-Month IT Service?">
+  <meta property="og:description" content="I use AI for everyday IT support on my own computers. Here's how it diagnosed a broken Mac feature, and how I'd start testing it in a small business.">
+  <meta property="og:url" content="https://amplifylabsai.com/blog/can-ai-replace-managed-it-service">
+  <meta property="og:image" content="https://amplifylabsai.com/assets/field-notes/can-ai-replace-managed-it-service/it-support-ladder-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Two rows of steps: tested on-demand repair on one Mac, and a proposed untested read-only monitoring path.">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Can AI Replace a $1,000-a-Month IT Service?">
+  <meta name="twitter:description" content="I use AI for everyday IT support on my own computers. Here's how it diagnosed a broken Mac feature, and how I'd start testing it in a small business.">
+  <meta name="twitter:image" content="https://amplifylabsai.com/assets/field-notes/can-ai-replace-managed-it-service/it-support-ladder-preview.jpg">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../lab.css">
+  <link rel="canonical" href="https://amplifylabsai.com/blog/can-ai-replace-managed-it-service">
+  <script defer src="/analytics.js"></script>
+  <style>
+    .series-figure{margin:28px 0;padding:clamp(12px,2.5vw,22px);background:var(--white);border:1px solid var(--line);border-radius:8px}
+    .series-figure img{display:block;width:100%;height:auto;border-radius:6px}
+    .series-figure figcaption{font-size:.86rem;line-height:1.55;color:var(--muted);margin-top:14px}
+    .detail-copy pre{max-width:100%;overflow:auto;padding:18px;border-radius:8px;background:var(--deep);color:#fff;font-size:.85rem;line-height:1.6}
+    .detail-copy blockquote{margin:24px 0;padding:14px 18px;border-left:4px solid var(--blue);background:var(--paper)}
+    .table-scroll{overflow-x:auto;margin:22px 0}.detail-copy table{width:100%;border-collapse:collapse;font-size:.94rem}
+    .detail-copy th,.detail-copy td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}
+    .detail-copy th{background:var(--paper)}.detail-copy td:first-child{min-width:8em}
+    .detail-copy{min-width:0}
+  </style>
+<link rel="alternate" type="text/markdown" href="https://amplifylabsai.com/blog/can-ai-replace-managed-it-service.md"><script type="application/ld+json" data-generated="discovery">{"@context":"https://schema.org","@type":"Article","headline":"Can AI Replace a $1,000-a-Month IT Service?","description":"I use AI for everyday IT support on my own computers. Here's how it diagnosed a broken Mac feature, and how I'd start testing it in a small business.","author":{"@type":"Person","name":"David Silva Smith"},"publisher":{"@type":"Organization","@id":"https://amplifylabsai.com/#organization","name":"Amplify Labs AI","logo":{"@type":"ImageObject","url":"https://amplifylabsai.com/assets/brand/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://amplifylabsai.com/blog/can-ai-replace-managed-it-service"},"inLanguage":"en-US","datePublished":"2026-12-31","dateModified":"2026-12-31","image":"https://amplifylabsai.com/assets/field-notes/can-ai-replace-managed-it-service/it-support-ladder-preview.jpg"}</script><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'" data-generated="discovery"><meta name="referrer" content="strict-origin-when-cross-origin" data-generated="discovery"></head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+      <div class="links">
+        <a href="../#work">Research</a>
+        <a href="../research/state-of-ai">State of AI</a>
+        <a href="../services">Work with us</a>
+        <a href="../about">About</a>
+        <a href="../tools">Free tools</a>
+        <a href="../blog/">Insights</a>
+        <a class="navcta" href="../contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="detail-hero">
+      <div class="wrap">
+        <a class="crumb" href="./">← All insights</a>
+        <span class="eyebrow">Field Notes / Practical IT Support / December 31, 2026</span>
+        <h1>Can AI Replace a $1,000-a-Month IT Service?</h1>
+        <p>I use AI for everyday IT support on my own computers. Here's how it diagnosed a broken Mac feature, and how I'd start testing it in a small business.</p>
+        <p>By David Silva Smith · Amplify Labs AI · <time datetime="2026-12-31">December 31, 2026</time></p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap detail">
+        <article class="detail-copy">
+<p>A restaurant owner asked me on X whether AI could manage the UniFi network consoles at his five restaurants and replace a $1,000-a-month IT service. Would it watch the networks on its own, or only help when he asked?</p>
+<p>I'd start by trying it on routine IT problems. I already use AI for IT support on my own computers, but I haven't tested this on his restaurants or a UniFi monitoring setup.</p>
+<p>On December 28, Command-Space stopped opening Spotlight on my M3 MacBook Air. My AI assistant investigated.</p>
+<h2 id="what-it-did">What it did</h2>
+<p>I use an <a href="https://omarchy.org/">Omarchy</a> Linux computer with the frontier AI models on it. When I want IT help, one of them connects to my Mac over SSH and works on it. The initial setup took some effort. Now I can just tell my Dot (my AI assistant) that I want something changed or configured on my M3 Mac, and it does the work.</p>
+<p>For Spotlight, the assistant didn't start by changing things. It looked first.</p>
+<ul><li><strong>The search index was healthy.</strong> Indexing was on, and test searches found the apps it looked for. So the data was fine and the problem was elsewhere.</li><li><strong>The search window's own process was the stuck part.</strong> My Mac's search screen is drawn by a separate background process that hadn't restarted since I logged in.</li><li><strong>It performed a targeted restart of the stuck process.</strong> macOS started a fresh copy on its own. The assistant verified that the new process was running, opened the search interface and confirmed the Search control was visible. Test searches still worked.</li></ul>
+<p>It didn't need to rebuild the index, reboot, install updates or change privacy and security settings. When one shortcut for restarting the service was blocked by macOS's own protection, it left the protection alone and chose the narrower route.</p>
+<p>Then I went back to work on the Mac, so the assistant stopped. Its report says the repair worked at the system level but that it did <strong>not</strong> re-test the actual Command-Space keypress, because it didn't want to interrupt me. I appreciated that: the system-level repair was verified, but the everyday shortcut still needed its final check.</p>
+<figure class="series-figure"><img src="/assets/field-notes/can-ai-replace-managed-it-service/it-support-ladder.svg" width="1200" height="630" alt="Two rows of four steps. Top row, tested on one Mac: owner asks, authorized Linux workstation and AI, the Mac, evidence check. Bottom row, proposed and not tested on any restaurant: UniFi view-only access, scheduled read-only checks, alerts, gated changes with rollback." /><figcaption>Conceptual diagram, not a screenshot or live dashboard. The top row describes the on-demand Mac work I've done. The bottom row is a proposal I have not tested.</figcaption></figure>
+<h2 id="other-things-i-ve-asked-it-to-do">Other things I've asked it to do</h2>
+<p>This isn't the first Mac repair. In earlier experiments the assistant:</p>
+<ul><li>found that a Mac's image previews were failing because the images were cloud-only placeholders, recovered local copies, and checked that 15 images decoded and showed thumbnails. <a href="/research/cross-device-computing">More on that experiment</a>.</li><li>did a storage cleanup, where I reported about 57 GiB recovered and confirmed the services I cared about were still running. That wasn't a test of every app on the machine.</li></ul>
+<p>I also use it for settings changes and for clicking through a Mac's screens with AppleScript when there's no better command. I also ask it to troubleshoot slow apps and free up storage.</p>
+<h2 id="what-this-does-and-doesn-t-say-about-your-it-bill">What this does and doesn't say about your IT bill</h2>
+<p>$1,000 a month is $12,000 a year. That's simple arithmetic from the number the restaurant owner gave, not a saving. I don't know what his IT service includes: on-site visits, a phone line during dinner service, hardware, security, compliance, someone who answers at 9 p.m. on a Saturday. A comparison only works after you know that.</p>
+<p><strong>What I've tested:</strong> one person, one Mac I own, small repairs I asked for, with the assistant checking its work.</p>
+<p><strong>What I haven't tested:</strong> UniFi consoles. Five locations. Staff who depend on the network during service. Payment systems. An unattended assistant watching a network around the clock. A real outage.</p>
+<p>On his question about proactive versus on-demand: what I do is on-demand. Watching a network and alerting someone is a different job, and I'd treat it as a separate step.</p>
+<h2 id="if-i-were-trying-this-for-restaurants">If I were trying this for restaurants</h2>
+<p>I'd climb a ladder and stop whenever a rung doesn't hold up.</p>
+<ol><li><strong>On-demand, small, reversible.</strong> Pick one low-risk problem on one device and have the assistant diagnose it and explain what it found. Approve the one change you're comfortable with.</li><li><strong>Inspect and verify.</strong> Every repair ends with what was checked and what couldn't be. "I couldn't test X" counts as a good answer.</li><li><strong>Read-only monitoring and alerts.</strong> Give it a view-only account, no permission to change settings. Have it report what it sees on a schedule and tell you or your IT provider when something looks wrong. I haven't tried this part. It needs its own test: how often does it raise a false alarm, and does it catch the problems your provider catches?</li><li><strong>Gated changes with a rollback.</strong> Before any configuration change, require a saved backup of the current settings, a clear description of the change, your approval, and a way to undo it.</li><li><strong>Keep a human for the high-stakes work.</strong> A network down during service, a security incident, payment systems, internet-provider problems, and anything that needs someone on site should still go to a professional.</li></ol>
+<h2 id="a-safe-prompt-to-start-with">A safe prompt to start with</h2>
+<p>Use this on one non-critical computer you own. Replace the bracketed part.</p>
+<blockquote><p>I need help with a problem on one computer I own: [describe what's wrong and when it started]. Work in three steps. 1) Read-only first: identify the computer and software version, then check the settings, logs and processes related to the problem. Tell me what you found, what you think is causing it, and what evidence supports that. Change nothing. 2) Propose the smallest change that could fix it, what it affects, how to undo it, and how we'll know it worked. Wait for my OK. 3) After I approve, make only that change, then check the result. Tell me what you verified and what you couldn't verify. Don't reboot, delete files, install software, change security, privacy or permission settings, or enter passwords unless I approve each one. If you hit a login or permission prompt, stop and tell me.</p></blockquote>
+<h2 id="a-test-you-can-do-this-week">A test you can do this week</h2>
+<p>Pull the last 20 tickets from your IT provider, or the last 20 times something technical went wrong. For each, ask: could this have been diagnosed read-only? Was the fix small and reversible? Could someone confirm it worked? The ones that meet all three are candidates for an AI assistant. The ones that don't are why you keep a professional.</p>
+<p>That list tells you more about your own bill than any claim from me or any vendor.</p>
+<hr />
+<p><strong>Want more practical AI experiments like this?</strong> <a href="/newsletter">Subscribe to One Minute AI</a>. We share lessons from systems we're actually building and operating. If you're weighing AI for an operations problem like this at a business of your own, <a href="/contact">tell us what you're trying to solve</a>. Related: <a href="/research/cross-device-computing">Cross-device computer use</a>.</p>
+<p class="note"><em>Disclosure: AI-assisted article from the author's firsthand account and a verified repair report dated December 28, 2026. Image and storage results are from the linked cross-device research.</em></p>
+        </article>
+        <aside class="sidebar">
+          <span class="eyebrow">Companion &amp; Context</span>
+          <h3>AI doing real computer work</h3>
+          <ul>
+            <li><a href="/research/cross-device-computing">Cross-device computer use research</a></li>
+            <li><a href="how-i-run-my-autonomous-ai-engineering-team">My autonomous engineering setup (a separate workflow)</a></li><li><a href="prevent-surprise-api-bills">Avoiding a surprise API bill</a></li>
+            <li><a href="/newsletter">One Minute AI</a></li>
+          </ul>
+          <p><a href="./">All insights →</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../"><img src="../assets/brand/amplify-wordmark-white.png" width="205" height="30" alt="Amplify Labs AI" decoding="async"></a>
+          <p>Independent applied AI research and engineering. Based in Michigan. Built for the real world.</p>
+        </div>
+        <div class="footlinks">
+          <a href="../tools">Free tools</a>
+          <a href="../#work">Projects</a>
+          <a href="../research/state-of-ai">Business research</a>
+          <a href="../services">Collaborate</a>
+          <a href="../blog/">Insights</a>
+          <a href="mailto:hello@amplifylabsai.com">Email us</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amplify Labs AI. Research illustrations are conceptual, not live dashboards or private data.</div>
+    </div>
+  </footer>
+
+  <script defer src="../lab.js"></script>
+</body>
+</html>

@@ -11,6 +11,13 @@ Insights / Field notes
 
 Practical ideas, research questions and lessons from building real systems.
 
+December 31, 2026 / Field notes / IT support
+
+## [Can AI Replace a $1,000-a-Month IT Service?](https://amplifylabsai.com/blog/can-ai-replace-managed-it-service)
+[![A tested on-demand Mac repair workflow and a proposed read-only monitoring workflow](https://amplifylabsai.com/assets/field-notes/can-ai-replace-managed-it-service/it-support-ladder-preview.jpg)](https://amplifylabsai.com/blog/can-ai-replace-managed-it-service)
+How I use AI for real IT repairs over SSH, and how I would start a small business pilot.
+[Read the field note →](https://amplifylabsai.com/blog/can-ai-replace-managed-it-service)
+
 December 31, 2026 / The Autonomous Organization / Field notes
 
 ## [How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week](https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team)

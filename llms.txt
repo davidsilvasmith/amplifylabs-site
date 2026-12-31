@@ -102,6 +102,7 @@ Every page below has a plain Markdown rendition (the same path ending in .md). F
 - [Building a Phone With AI, Week 3 — Getting Closer to Everyday Use](https://amplifylabsai.com/blog/omamobile-third-week.md): Android apps on Linux, a measured battery baseline, recovery from a full power-off and six upstream contributions. Here is what changed in week three.
 - [How AI Engineers Fixed a Linux Sleep Bug in 40 Minutes](https://amplifylabsai.com/blog/ai-engineers-linux-sleep-bug.md): Five observations showed register corruption after deep sleep; five targeted probes passed after an upstream Linux fix on the Pixel 11 Pro XL. Here is how the team got there.
 - [How I Run an AI Engineering Team 24 Hours a Day, Six Days a Week](https://amplifylabsai.com/blog/how-i-run-my-autonomous-ai-engineering-team.md): My Linux workstation coordinates hardware and software engineering, tests a real phone, learns from reviews, and brings me in for decisions that need a human. Here is the setup.
+- [Can AI Replace a $1,000-a-Month IT Service?](https://amplifylabsai.com/blog/can-ai-replace-managed-it-service.md): I use AI for everyday IT support on my own computers. Here's how it diagnosed a broken Mac feature, and how I'd start testing it in a small business.
 
 ## Programs
 
